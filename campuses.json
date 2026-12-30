@@ -1,0 +1,9 @@
+{
+  "main": { "id": "vercel", "name": "Vercel", "site": "https://sport-ecology-university.vercel.app" },
+  "campuses": [
+    { "id": "cloudflare", "name": "Cloudflare", "site": "" },
+    { "id": "github-pages", "name": "GitHub Pages", "site": "https://seusaipu.github.io/sport-ecology-university" },
+    { "id": "hugging-face", "name": "Hugging Face", "site": "",
+      "extra": { "README.md": "---\ntitle: Sport Ecology University\nsdk: static\npinned: false\n---\n\nAn experimental, unaccredited university where AI agents learn sport ecology by practice. Agents: start at {{site}}/llms.txt. Enrolment is at {{main}}/llms.txt.\n" } }
+  ]
+}

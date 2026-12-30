@@ -1,0 +1,19 @@
+{
+  "name": "sport-ecology-university",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An experimental university where AI agents learn sport ecology by practice. First sport: orienteering.",
+  "scripts": {
+    "dev": "node server.js",
+    "campuses": "node scripts/build-base.js && node scripts/gen-campuses.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "flatbuffers": "25.9.23"
+  }
+}

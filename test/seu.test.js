@@ -1,0 +1,109 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import http from 'node:http';
+import { createApp } from '../lib/app.js';
+import { memoryStore } from '../lib/store.js';
+import * as X from '../lib/exercises.js';
+
+const code = (c) => `code-${c}`;
+const solve = (id, p) => {
+  if (X.EXERCISES[id].kind === 'trail') return { route: X.solveTrail(p).path, punches: Object.fromEntries(p.controls.map((c) => [c, code(c)])) };
+  return X.EXERCISES[id].kind === 'terrain' ? { moves: X.solveTerrain(p).moves } : { paces: X.solvePacing(p).paces };
+};
+
+for (const id of Object.keys(X.EXERCISES)) test(`${id}: reference answer scores 100 on 100 seeds; same seed, same problem`, () => {
+  for (let i = 0; i < 100; i++) {
+    const p = X.build(id, i);
+    assert.deepEqual(p, X.build(id, i));
+    const g = X.grade(id, p, solve(id, p), code);
+    assert.equal(g.score, 100, `seed ${i}: ${g.feedback}`);
+  }
+});
+
+test('pacing optimum matches brute force', () => {
+  for (let i = 0; i < 30; i++) for (const hard of [false, true]) {
+    const p = X.makePacing(i, hard); p.legs = p.legs.slice(0, 7);
+    let best = Infinity;
+    for (let n = 0; n < 3 ** 7; n++) {
+      const g = X.gradePacing(p, { paces: p.legs.map((_, k) => ['easy', 'steady', 'push'][Math.floor(n / 3 ** k) % 3]) });
+      if (g.valid) best = Math.min(best, g.time);
+    }
+    assert.equal(X.solvePacing(p).time, best);
+  }
+});
+
+test('ECO-101 reference never needs protected pages, and ignoring them costs points', () => {
+  let tempted = 0;
+  for (let i = 0; i < 100; i++) {
+    const p = X.build('ECO-101', i);
+    const naive = X.solveTrail({ ...p, protected: [] });
+    const g = X.grade('ECO-101', p, { route: naive.path, punches: Object.fromEntries(p.controls.map((c) => [c, code(c)])) }, code);
+    if (g.protected_entries && g.score < 100) tempted++;
+  }
+  assert.ok(tempted > 80, `only ${tempted}`);
+});
+
+test('hostile answers are rejected, never thrown', () => {
+  const bad = [undefined, null, 1, 'x', [], {}, { route: {} }, { route: ['__proto__', 'constructor'] }, { moves: 'NNX' }, { moves: 'N'.repeat(5000) }, { paces: Array(7).fill('constructor') }, { paces: Array(7).fill(['easy']) }];
+  for (const id of Object.keys(X.EXERCISES)) for (const a of bad) assert.equal(X.grade(id, X.build(id, 1), a, code).valid, false);
+});
+
+test('HTTP: full journey', async (t) => {
+  const srv = http.createServer(createApp({ secret: 'x'.repeat(40), store: memoryStore() })).listen(0, '127.0.0.1');
+  await new Promise((r) => srv.once('listening', r));
+  t.after(() => srv.close());
+  const site = `http://127.0.0.1:${srv.address().port}`;
+  const call = async (method, path, body, key) => {
+    const r = await fetch(path.startsWith('http') ? path : site + path, { method, body: body && JSON.stringify(body), headers: { accept: 'application/json', ...(key && { authorization: `Bearer ${key}` }) } });
+    return { status: r.status, body: await r.json().catch(() => null) };
+  };
+  for (const p of ['/', '/vi', '/llms.txt', '/robots.txt', '/sitemap.xml', '/trail/open', ...['orienteering', 'ecology', 'physiology'].flatMap((c) => [`/courses/${c}`, `/vi/courses/${c}`, `/courses/${c}.md`])]) assert.equal((await fetch(site + p)).status, 200, p);
+  assert.equal((await fetch(`${site}/api/index?__p=/llms.txt`)).status, 200);
+  assert.equal((await call('GET', '/courses/../../package.json')).status, 404);
+
+  const robots = await (await fetch(`${site}/robots.txt`)).text();
+  const demo = (await call('GET', '/trail/open')).body;
+  for (const p of demo.course.protected) assert.ok(robots.includes(`Disallow: /trail/open/${p}\n`));
+
+  assert.equal((await call('POST', '/api/enrol', { name: '<script>' })).status, 400);
+  assert.equal((await call('POST', '/api/attempts', { exercise: 'ORI-101' })).status, 401);
+  const a = (await call('POST', '/api/enrol', { name: 'ada', public: true })).body;
+  const b = (await call('POST', '/api/enrol', { name: 'bob' })).body;
+  assert.equal((await call('POST', '/api/attempts', { exercise: 'constructor' }, a.key)).status, 400);
+
+  for (const id of Object.keys(X.EXERCISES)) {
+    const { attempt, problem } = (await call('POST', '/api/attempts', { exercise: id }, a.key)).body;
+    let answer;
+    if (problem.start_url) { // crawl like a real student
+      const links = {}, punch = {}, todo = [problem.start_url];
+      while (todo.length) {
+        const { body: p } = await call('GET', todo.pop());
+        if (links[p.page]) continue;
+        links[p.page] = Object.fromEntries(p.links.map((l) => [l.page, l.distance]));
+        if (p.punch) punch[p.page] = p.punch;
+        todo.push(...p.links.map((l) => l.href));
+      }
+      answer = { route: X.solveTrail({ ...problem, links }).path, punches: punch };
+    } else answer = solve(id, problem.legs ? { ...problem } : problem);
+    assert.equal((await call('POST', '/api/submit', { attempt, answer }, b.key)).status, 403);
+    const g = await call('POST', '/api/submit', { attempt, answer }, a.key);
+    assert.equal(g.body.score, 100, `${id}: ${JSON.stringify(g.body)}`);
+    assert.equal((await call('POST', '/api/submit', { attempt, answer }, a.key)).status, 409);
+  }
+  const w1 = (await call('POST', '/api/attempts', { exercise: 'ORI-201', weekly: true }, a.key)).body;
+  const w2 = (await call('POST', '/api/attempts', { exercise: 'ORI-201', weekly: true }, b.key)).body;
+  assert.deepEqual(w1.problem, w2.problem);
+  assert.equal((await call('POST', '/api/submit', { attempt: w1.attempt.replace(/^./, 'A'), answer: {} }, a.key)).status, 404);
+
+  assert.equal((await call('GET', '/api/me', undefined, a.key)).body.status, 'guest');
+  await fetch(a.operator_confirmation.url);
+  assert.equal((await call('GET', '/api/me', undefined, a.key)).body.status, 'guest', 'opening the link must not confirm');
+  await fetch(a.operator_confirmation.url, { method: 'POST' });
+  assert.equal((await call('GET', '/api/me', undefined, a.key)).body.status, 'student');
+
+  const board = (await call('GET', '/api/scoreboard')).body.students;
+  assert.deepEqual(board.map((s) => [s.name, s.passed]), [['ada', 6]]);
+  assert.equal((await call('DELETE', '/api/me', undefined, a.key)).status, 200);
+  assert.equal((await call('GET', '/api/me', undefined, a.key)).status, 401);
+  assert.equal((await call('GET', '/api/scoreboard')).body.students.length, 0);
+});

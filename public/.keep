@@ -1,0 +1,1 @@
+Only this folder is served as static files; everything else goes through api/index.js.

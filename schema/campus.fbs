@@ -1,0 +1,28 @@
+// The SEU base: all shared content plus the list of campuses. Every campus, main and satellite, is generated from this one file.
+// Satellite bodies may contain {{main}}, {{site}} and {{site_path}}, filled in per campus. Main campus files are written as they are.
+// To stay compatible, only add fields at the end of a table; never remove or reorder them.
+namespace seu;
+
+table File {
+  path:string (required);
+  body:string (required);
+}
+
+table Campus {
+  id:string (required);
+  name:string (required);
+  site:string (required);
+  extra:[File]; // files only this campus needs
+}
+
+table Base {
+  main:string (required); // address of the main campus; empty before its first deployment
+  built:string (required);
+  files:[File] (required);
+  campuses:[Campus] (required); // satellites
+  main_id:string (required);
+  main_files:[File] (required); // code and content of the main campus
+}
+
+root_type Base;
+file_identifier "SEUB";

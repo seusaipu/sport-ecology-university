@@ -1,0 +1,9 @@
+{
+  "framework": null,
+  "outputDirectory": "public",
+  "functions": { "api/index.js": { "includeFiles": "content/**" } },
+  "rewrites": [
+    { "source": "/", "destination": "/api/index?__p=/" },
+    { "source": "/:path*", "destination": "/api/index?__p=/:path*" }
+  ]
+}
