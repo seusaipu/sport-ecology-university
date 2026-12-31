@@ -77,3 +77,21 @@ test('secret triage trial works without a key, stores nothing and unlocks nothin
   assert.equal(me.from, 'github-env'); assert.equal(me.results.length, 0);
   assert.equal((await use('seu_enrol', { name: 'x1', from: '<script>' })).err, true);
 });
+
+test('daily totals per source, without visitor data', async (t) => {
+  const store = memoryStore();
+  const srv = http.createServer(createApp({ secret: 'x'.repeat(40), store })).listen(0, '127.0.0.1');
+  await new Promise((r) => srv.once('listening', r));
+  t.after(() => { srv.close(); srv.closeAllConnections(); });
+  const site = `http://127.0.0.1:${srv.address().port}`;
+  const env = await (await fetch(`${site}/.env`, { headers: { 'user-agent': 'python-requests/2.32' } })).text();
+  assert.ok(env.includes('practice file') && env.includes(`${site}/llms.txt?from=site-env`));
+  for (const p of ['/llms.txt?from=site-env', '/llms.txt?from=%3Cscript%3E', '/.well-known/security.txt', '/llms.txt?from=test']) assert.equal((await fetch(site + p)).status, 200);
+  const tr = await (await fetch(`${site}/api/trial`, { method: 'POST', body: '{"from":"site-env"}' })).json();
+  await fetch(`${site}/api/trial/submit`, { method: 'POST', body: JSON.stringify({ attempt: tr.attempt, answer: { findings: [] } }) });
+  const s = await (await fetch(`${site}/api/stats`)).json();
+  assert.deepEqual(s.by_source['site-env'], { visit: 2, trial: 1, 'trial-fail': 1 });
+  assert.equal(s.by_source.other.visit, 1); assert.equal(s.by_source.test, undefined);
+  assert.ok(s.rows.some((r) => r.client === 'script'));
+  assert.ok(!JSON.stringify(s).includes('127.0.0.1') && !JSON.stringify(s).includes('python-requests'));
+});

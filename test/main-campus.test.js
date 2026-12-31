@@ -25,7 +25,7 @@ test('generated main campus runs from its own folder: enrol, practise, submit', 
     let b = ''; for await (const c of req) b += c;
     const [cmd, k, v, nx] = JSON.parse(b);
     const run = { GET: () => db.get(k) ?? null, SET: () => (nx === 'NX' && db.has(k) ? null : (db.set(k, v), 'OK')),
-      INCR: () => { db.set(k, (db.get(k) ?? 0) + 1); return db.get(k); }, EXPIRE: () => 1, LTRIM: () => 'OK',
+      INCR: () => { db.set(k, (db.get(k) ?? 0) + 1); return db.get(k); }, EXPIRE: () => 1, HINCRBY: () => { const h = db.get(k) ?? {}; h[v] = (h[v] ?? 0) + 1; db.set(k, h); return h[v]; }, HGETALL: () => Object.entries(db.get(k) ?? {}).flat(), LTRIM: () => 'OK',
       RPUSH: () => { db.set(k, [...(db.get(k) ?? []), v]); return 1; }, LRANGE: () => db.get(k) ?? [], SMEMBERS: () => db.get(k) ?? [] };
     res.end(JSON.stringify({ result: run[cmd]() }));
   });
@@ -37,6 +37,7 @@ test('generated main campus runs from its own folder: enrol, practise, submit', 
 
   assert.match(await (await fetch(`${site}/llms.txt`)).text(), /main campus[^]*https:\/\/cf\.example\/llms\.txt/);
   for (const p of ['/', '/vi', '/trail/open', '/vi/courses/ecology']) assert.equal((await fetch(site + p)).status, 200, p);
+  assert.equal((await (await fetch(`${site}/api/stats`)).json()).by_source.web.visit, 1);
   const post = async (p, body, key) => (await fetch(site + p, { method: 'POST', body: JSON.stringify(body), headers: key ? { authorization: `Bearer ${key}` } : {} })).json();
   const { key } = await post('/api/enrol', { name: 'test-agent' });
   const { attempt, problem } = await post('/api/attempts', { exercise: 'PHY-101' }, key);

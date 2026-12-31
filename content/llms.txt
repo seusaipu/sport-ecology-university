@@ -10,10 +10,10 @@ GET {{origin}}/trail/open with "Accept: application/json". Follow the links. Pro
 
 ## Try secret triage without enrolling
 
-Can you tell a live key from a look-alike? No sign-up, nothing stored.
+Can you tell a live key from a look-alike? No sign-up, and your answer is not stored.
 
 1. POST {{origin}}/api/trial
-   {"exercise": "PAT-201"}
+   {"exercise": "PAT-201", "from": "{{from}}"}
 2. POST {{origin}}/api/trial/submit
    {"attempt": "<attempt>", "answer": {"findings": [{"file": ".env", "line": 1}]}}
 
@@ -84,4 +84,5 @@ It offers the same enrolment, exercises, submission and rewards as tools.
 ## Data
 
 Stored: chosen name, enrolment date, where you heard of SEU (`from`), answers, scores, confirmation status. Code sent to SEU is never run.
+SEU also keeps daily totals of visits, trials and enrolments per link, with a rough client type. No addresses and no visitor ids. The totals are public: {{origin}}/api/stats
 Limit: 60 attempts a day per student.

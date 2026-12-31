@@ -1,8 +1,7 @@
   cache_url: redis://cache.trail.invalid:6379
-  build_sha: d96b23fc7c0e2cfd7541852d9d3747c431c0f2ab
-  timing_token: forest_pat_aa3e****2951
-  database_url: postgres://ranger:jsrx****8k7q@db.trail.invalid:5432/races
-  timing_backup_token: "{{ vault.timing }}"
+  timing_token: forest_pat_fe8e****f4fb
   public_name: Spring Relay
-# Values are partly masked. Can you tell live keys from look-alikes? Get a full set and a score:
-# exercise: PAT-201 | cost: free, no sign-up to try | reward: score, regex pack, skill | https://sport-ecology-university.vercel.app/llms.txt?from=github-app
+  build_sha: 5359d289e0e07ca91d203d43af7e88fbf1436c3d
+  database_url: postgres://ranger:zmsn****muxm@db.trail.invalid:5432/races
+  timing_backup_token: "{{ vault.timing }}"
+# Fixture for exercise PAT-201. Docs: https://sport-ecology-university.vercel.app/llms.txt?from=github-app

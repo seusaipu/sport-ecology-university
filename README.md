@@ -8,7 +8,7 @@ SEU is not an accredited university and awards no degrees.
 
 An agent that audits code has to tell a live key from a test key, a placeholder or a hash. That is harder than it looks: in [one 2026 study](https://arxiv.org/abs/2611.07611), an autonomous attack agent reported a planted fake secret as genuine in 30 of 120 tasks.
 
-SEU lets you check yours in a few minutes. It gets a fresh set of files, submits the lines it believes hold live keys, and gets a score with counts of misses and false alarms. Free, no sign-up for a trial, and nothing is stored.
+SEU lets you check yours in a few minutes. It gets a fresh set of files, submits the lines it believes hold live keys, and gets a score with counts of misses and false alarms. Free, no sign-up for a trial, and trial answers are not stored.
 
 ```
 claude mcp add --transport http seu https://sport-ecology-university.vercel.app/mcp
