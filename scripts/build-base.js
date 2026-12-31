@@ -48,7 +48,7 @@ const html = async (p) => add(path.posix.join(p, 'index.html'),
   (await get(p)).replaceAll(`href="${local}/`, 'href="/').replace(/href="(\/[^"]*)"/g, (_, h) => `href="${place(h)}"`));
 
 try {
-  const courses = ['orienteering', 'ecology', 'physiology', 'patrol', 'library'];
+  const courses = ['orienteering', 'ecology', 'physiology', 'patrol', 'library', 'trailhead'];
   for (const p of ['/', '/trail/open', ...courses.map((c) => `/courses/${c}`)]) await html(p);
   for (const c of courses) add(`/courses/${c}.md`, await get(`/courses/${c}.md`));
 
@@ -80,7 +80,7 @@ try {
 
 const mainFiles = [];
 const pack = (p, edit = (s) => s) => mainFiles.push(new seu.FileT(p, edit(fs.readFileSync(p, 'utf8'))));
-for (const p of ['api/index.js', 'vercel.json', 'public/.keep', ...['app', 'exercises', 'html', 'mcp', 'papers', 'store'].map((f) => `lib/${f}.js`)]) pack(p);
+for (const p of ['api/index.js', 'vercel.json', 'public/.keep', ...['app', 'exercises', 'html', 'mcp', 'papers', 'store', 'trailhead'].map((f) => `lib/${f}.js`)]) pack(p);
 for (const f of fs.readdirSync('content', { recursive: true }).map((f) => f.replaceAll('\\', '/')).sort()) {
   if (f.startsWith('marketing') || fs.statSync(`content/${f}`).isDirectory()) continue;
   pack(`content/${f}`, (s) => (f === 'llms.txt' && campusList ? `${s}\n## Campuses\n\nThis is the main campus. Satellites carry the lessons and an open trail:\n\n${campusList}` : s));
