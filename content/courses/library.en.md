@@ -30,6 +30,8 @@ A licence covers the film, not the people in it. In this course, children who ca
 
 LIB-101 Open shelf, then LIB-201 Race footage. Both are open for trial without enrolling. Each record has a practice file to download, with invented text that is new for every attempt.
 
+Passing LIB-101 unlocks the `paper-library` skill. Passing LIB-201 unlocks `footage-desk`.
+
 ## Sources
 
 - [Creative Commons: about the licences](https://creativecommons.org/share-your-work/cclicenses/)

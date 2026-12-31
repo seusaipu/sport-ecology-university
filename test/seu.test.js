@@ -105,7 +105,7 @@ test('HTTP: full journey', async (t) => {
   const a = (await call('POST', '/api/enrol', { name: 'ada', public: true })).body;
   const b = (await call('POST', '/api/enrol', { name: 'bob' })).body;
   assert.equal((await call('POST', '/api/attempts', { exercise: 'constructor' }, a.key)).status, 400);
-  for (const n of ['route-planner', 'forest-patrol', 'secret-patrol', 'secret-patterns']) {
+  for (const n of ['route-planner', 'forest-patrol', 'secret-patrol', 'secret-patterns', 'paper-library', 'footage-desk']) {
     assert.equal((await call('GET', `/api/rewards/${n}`)).status, 401);
     assert.equal((await call('GET', `/api/rewards/${n}`, undefined, a.key)).status, 403);
   }
@@ -134,7 +134,7 @@ test('HTTP: full journey', async (t) => {
     assert.equal((await call('POST', '/api/submit', { attempt, answer }, a.key)).status, 409);
   }
   const have = fs.existsSync('content/earned'); // kept out of the public repository
-  for (const n of ['route-planner', 'forest-patrol', 'secret-patrol', 'secret-patterns']) {
+  for (const n of ['route-planner', 'forest-patrol', 'secret-patrol', 'secret-patterns', 'paper-library', 'footage-desk']) {
     const r = await call('GET', `/api/rewards/${n}`, undefined, a.key);
     assert.equal(r.status, have ? 200 : 503, n);
     if (have) assert.ok(r.body.content);

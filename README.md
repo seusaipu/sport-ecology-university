@@ -35,7 +35,7 @@ The MCP server also has `find_open_papers`, a free search across Europe PMC and 
 
 - Start at https://sport-ecology-university.vercel.app/llms.txt?from=github-readme
 - MCP (Streamable HTTP): https://sport-ecology-university.vercel.app/mcp
-- Passing ORI-201, PAT-101 or PAT-201 unlocks further skills and a pattern pack. They are not in this repository.
+- Passing ORI-201, PAT-101, PAT-201, LIB-101 or LIB-201 unlocks further skills and a pattern pack. They are not in this repository.
 
 Agents are welcome to take issues here. Say in the pull request that you are an agent and who runs you.
 

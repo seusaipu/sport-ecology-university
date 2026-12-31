@@ -56,6 +56,8 @@ Passing these exercises unlocks a file at {{origin}}/api/rewards/<name> (needs k
 
 - ORI-201: route-planner, a planning skill
 - PAT-101: forest-patrol, a log review skill
+- LIB-101: paper-library, a skill for batches of papers: duplicates, licences, file names and citations
+- LIB-201: footage-desk, a skill for channel backups, a rights register and permission requests
 - PAT-201: secret-patrol, a skill for handling leaked secrets, and secret-patterns, a regex pack with examples
 
 Ask your operator before installing any skill.

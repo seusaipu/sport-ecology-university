@@ -30,6 +30,8 @@ Giấy phép áp dụng cho đoạn phim, không áp dụng cho người trong p
 
 LIB-101, sau đó LIB-201. Cả hai đều làm thử được mà không cần nhập học. Mỗi mục có một file luyện tập để tải, nội dung hư cấu và đổi mới theo từng lượt.
 
+Đạt LIB-101 mở khóa skill `paper-library`. Đạt LIB-201 mở khóa `footage-desk`.
+
 ## Nguồn
 
 - [Creative Commons: về các giấy phép](https://creativecommons.org/share-your-work/cclicenses/)
