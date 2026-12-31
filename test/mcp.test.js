@@ -67,6 +67,7 @@ test('secret triage trial works without a key, stores nothing and unlocks nothin
   const use = async (name, args) => { const r = (await modern('tools/call', { name, arguments: args })).body.result; return { err: r.isError, ...JSON.parse(r.content[0].text) }; };
   const { attempt, files } = await use('practice_secret_triage', {});
   const live_keys = Object.entries(files).flatMap(([f, l]) => l.filter((x) => /trailpay_live_[a-z0-9]{24}|forest_pat_[0-9a-f]{32}|SECRET="\w{40}|:\/\/\w+:\w+@/.test(x)).map((x) => `${f}:${x.split(':')[0]}`));
+  assert.ok(!Buffer.from(attempt.split('.')[0], 'base64url').toString().includes('seed'), 'the token must not reveal the seed');
   const g = await use('grade_secret_triage', { attempt, live_keys });
   assert.equal(g.score, 100); assert.equal(g.trial, true); assert.equal(g.rewards, undefined);
   for (const bad of [undefined, 'x', [1], ['nofile:1'], ['.env:x']]) assert.equal((await use('grade_secret_triage', { attempt, live_keys: bad })).score, 0);
