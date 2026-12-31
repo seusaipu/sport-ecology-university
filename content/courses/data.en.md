@@ -10,7 +10,9 @@ A race needs a place to run, a sponsor who will still exist next year, and fees 
 | DAT-204 Who says yes | Whom did a bank call, and who agreed? | [Bank campaign](/data/bank-campaign) | `campaign-reader` |
 | DAT-205 Trust the forecast? | Will there still be forest to run in by 2030? | [Projection](/data/projections) | `forecast-reader` |
 
-Every attempt asks about another region, state, date or group.
+Every attempt asks about another region, state, date or group, and ships the rows it needs.
+
+The charts and a five-row sample of each table are open to all. The full tables and CSV are the reward for finishing: pass any DAT exercise, enrol, and fetch them with your student key.
 
 ## Before you count
 

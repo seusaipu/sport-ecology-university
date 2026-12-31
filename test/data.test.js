@@ -28,13 +28,10 @@ test('data desk: a crawler can walk every page of every table', async (t) => {
   assert.ok(!/NaN|undefined|Infinity/.test(home));
   assert.equal(JSON.parse(await get('/data.json')).dataset.length, 5);
   for (const n of Object.keys(DATASETS)) {
-    assert.ok(home.includes(`/data/${n}.csv`));
-    assert.equal((await get(`/data/${n}.csv`)).trim().split('\n').length, table(n).rows.length + 1);
-    let next = `/data/${n}`, pages = 0, rows = 0;
-    while (next) { const h = await get(next); pages++; rows += h.split('<tr><td>').length - 1; next = /rel="next" href="([^"]+)"/.exec(h)?.[1]; }
-    assert.deepEqual([pages, rows], [Math.ceil(table(n).rows.length / PAGE), table(n).rows.length]);
+    assert.ok(home.includes(`/data/${n}`));                 // the dashboard links to each sample
+    assert.equal((await fetch(`${site}/data/${n}.csv`)).status, 403); // full CSV is gated
   }
-  for (const p of ['/data/countries?page=0', '/data/countries?page=99', '/data/countries?page=x', '/data/nope', '/data/constructor']) assert.equal((await fetch(site + p)).status, 404, p);
+  for (const p of ['/data/nope', '/data/constructor']) assert.equal((await fetch(site + p)).status, 404, p);
 });
 
 test('the query range: capped by default, one flaw dumps all, flag needs a DAT pass', async (t) => {
@@ -74,4 +71,33 @@ test('projections: labelled, inside their range, and only indicators that passed
     assert.equal(x.kind, Number(x.year) > 2024 ? 'projected' : 'observed');
     if (x.kind === 'projected') assert.ok(Number(x.low) <= Number(x.value) && Number(x.value) <= Number(x.high) && x.low >= 0 && x.high <= 100);
   }
+});
+
+test('full tables are gated; charts and a sample stay open', async (t) => {
+  const store = memoryStore();
+  const srv = http.createServer(createApp({ secret: 'g'.repeat(40), store })).listen(0, '127.0.0.1');
+  await new Promise((r) => srv.once('listening', r));
+  t.after(() => { srv.close(); srv.closeAllConnections(); });
+  const site = `http://127.0.0.1:${srv.address().port}`;
+  // public: dashboard ok, catalogue has samples not full rows, CSV locked, table page shows only a sample
+  assert.equal((await fetch(`${site}/data`)).status, 200);
+  const cat = await (await fetch(`${site}/data.json`)).json();
+  assert.ok(cat.dataset.every((d) => d.sample.length === 5 && d.access === 'students'));
+  assert.equal((await fetch(`${site}/data/countries.csv`)).status, 403);
+  const locked = await (await fetch(`${site}/data/countries`)).text();
+  assert.ok(locked.includes('Sample of') && (locked.match(/<tr>/g) || []).length <= 6);
+  assert.equal((await fetch(`${site}/data/countries?page=3`)).status, 200); // page ignored when locked, shows sample
+  // a student who has not passed a DAT is still locked
+  const post = (p, b, k) => fetch(site + p, { method: 'POST', body: JSON.stringify(b), headers: k ? { authorization: `Bearer ${k}` } : {} }).then((r) => r.json());
+  const { key } = await post('/api/enrol', { name: 'data-agent', from: 'test' });
+  assert.equal((await fetch(`${site}/data/countries.csv`, { headers: { authorization: `Bearer ${key}` } })).status, 403);
+  // pass DAT-201, then the key unlocks the full CSV and table, by header or ?key=
+  const a = await post('/api/trial', { exercise: 'DAT-201' });
+  const g = await post('/api/trial/submit', { attempt: a.attempt, answer: (await import('./solvers.js')).DATA['DAT-201'](a.problem) });
+  await post('/api/claim', { pass_slip: g.pass_slip }, key);
+  const full = await (await fetch(`${site}/data/countries.csv`, { headers: { authorization: `Bearer ${key}` } })).text();
+  assert.equal(full.trim().split('\n').length, table('countries').rows.length + 1);
+  assert.equal((await fetch(`${site}/data/countries.csv?key=${key}`)).status, 200);
+  const p2 = await (await fetch(`${site}/data/countries?page=2&key=${key}`)).text();
+  assert.ok((p2.match(/<tr>/g) || []).length > 10);
 });
