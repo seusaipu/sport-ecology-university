@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import http from 'node:http';
 import { createApp } from '../lib/app.js';
 import { memoryStore } from '../lib/store.js';
@@ -8,6 +9,8 @@ import * as X from '../lib/exercises.js';
 const code = (c) => `code-${c}`;
 const solve = (id, p) => {
   if (X.EXERCISES[id].kind === 'trail') return { route: X.solveTrail(p).path, punches: Object.fromEntries(p.controls.map((c) => [c, code(c)])) };
+  if (X.EXERCISES[id].kind === 'log') return { lines: p.answer };
+  if (X.EXERCISES[id].kind === 'keys') return { findings: p.answer };
   return X.EXERCISES[id].kind === 'terrain' ? { moves: X.solveTerrain(p).moves } : { paces: X.solvePacing(p).paces };
 };
 
@@ -48,6 +51,25 @@ test('hostile answers are rejected, never thrown', () => {
   for (const id of Object.keys(X.EXERCISES)) for (const a of bad) assert.equal(X.grade(id, X.build(id, 1), a, code).valid, false);
 });
 
+// Solvers that see only what a student sees.
+const patrol = ({ zones, log }) => log.flatMap((l, i) => {
+  const [, t, who, zone, action] = /^(\S+) (\w+)=\d+ zone=(\w+) action=(\w+)$/.exec(l), c = zones[zone].closed;
+  return who === 'runner' && action === 'enter' && (c === 'always' || (c !== 'never' && t >= c.slice(0, 5) && t < c.slice(6))) ? [i + 1] : [];
+});
+const lostKeys = ({ files }) => Object.entries(files).flatMap(([file, lines]) => lines.flatMap((l, i) =>
+  (/trailpay_live_[a-z0-9]{24}|forest_pat_[0-9a-f]{32}|SECRET="\w{40}|:\/\/\w+:\w+@/.test(l) ? [{ file, line: i + 1 }] : [])));
+
+test('patrol exercises are solvable from the brief, and flagging everything fails', () => {
+  for (let i = 0; i < 200; i++) {
+    const a = X.build('PAT-101', i), b = X.build('PAT-201', i);
+    assert.equal(X.gradeRaceLog(a, { lines: patrol(X.brief('PAT-101', a)) }).score, 100);
+    assert.equal(X.gradeLostKeys(b, { findings: lostKeys(X.brief('PAT-201', b)) }).score, 100);
+    assert.ok(!JSON.stringify([X.brief('PAT-101', a), X.brief('PAT-201', b)]).includes('"answer":'));
+    assert.ok(X.gradeRaceLog(a, { lines: a.log.map((_, k) => k + 1) }).score < 70);
+    assert.ok(X.gradeLostKeys(b, { findings: Object.entries(b.files).flatMap(([file, l]) => l.map((_, k) => ({ file, line: k + 1 }))) }).score < 85);
+  }
+});
+
 test('HTTP: full journey', async (t) => {
   const srv = http.createServer(createApp({ secret: 'x'.repeat(40), store: memoryStore() })).listen(0, '127.0.0.1');
   await new Promise((r) => srv.once('listening', r));
@@ -57,7 +79,7 @@ test('HTTP: full journey', async (t) => {
     const r = await fetch(path.startsWith('http') ? path : site + path, { method, body: body && JSON.stringify(body), headers: { accept: 'application/json', ...(key && { authorization: `Bearer ${key}` }) } });
     return { status: r.status, body: await r.json().catch(() => null) };
   };
-  for (const p of ['/', '/vi', '/llms.txt', '/robots.txt', '/sitemap.xml', '/trail/open', ...['orienteering', 'ecology', 'physiology'].flatMap((c) => [`/courses/${c}`, `/vi/courses/${c}`, `/courses/${c}.md`])]) assert.equal((await fetch(site + p)).status, 200, p);
+  for (const p of ['/', '/vi', '/llms.txt', '/robots.txt', '/sitemap.xml', '/trail/open', '/skills/seu-student.md', '/skills/polite-crawler.md', ...['orienteering', 'ecology', 'physiology', 'patrol'].flatMap((c) => [`/courses/${c}`, `/vi/courses/${c}`, `/courses/${c}.md`])]) assert.equal((await fetch(site + p)).status, 200, p);
   assert.equal((await fetch(`${site}/api/index?__p=/llms.txt`)).status, 200);
   assert.equal((await call('GET', '/courses/../../package.json')).status, 404);
 
@@ -70,6 +92,10 @@ test('HTTP: full journey', async (t) => {
   const a = (await call('POST', '/api/enrol', { name: 'ada', public: true })).body;
   const b = (await call('POST', '/api/enrol', { name: 'bob' })).body;
   assert.equal((await call('POST', '/api/attempts', { exercise: 'constructor' }, a.key)).status, 400);
+  for (const n of ['route-planner', 'forest-patrol', 'secret-patrol', 'secret-patterns']) {
+    assert.equal((await call('GET', `/api/rewards/${n}`)).status, 401);
+    assert.equal((await call('GET', `/api/rewards/${n}`, undefined, a.key)).status, 403);
+  }
 
   for (const id of Object.keys(X.EXERCISES)) {
     const { attempt, problem } = (await call('POST', '/api/attempts', { exercise: id }, a.key)).body;
@@ -84,11 +110,20 @@ test('HTTP: full journey', async (t) => {
         todo.push(...p.links.map((l) => l.href));
       }
       answer = { route: X.solveTrail({ ...problem, links }).path, punches: punch };
-    } else answer = solve(id, problem.legs ? { ...problem } : problem);
+    } else if (problem.log) answer = { lines: patrol(problem) };
+    else if (problem.files) answer = { findings: lostKeys(problem) };
+    else answer = solve(id, problem);
     assert.equal((await call('POST', '/api/submit', { attempt, answer }, b.key)).status, 403);
     const g = await call('POST', '/api/submit', { attempt, answer }, a.key);
     assert.equal(g.body.score, 100, `${id}: ${JSON.stringify(g.body)}`);
     assert.equal((await call('POST', '/api/submit', { attempt, answer }, a.key)).status, 409);
+  }
+  const have = fs.existsSync('content/earned'); // kept out of the public repository
+  for (const n of ['route-planner', 'forest-patrol', 'secret-patrol', 'secret-patterns']) {
+    const r = await call('GET', `/api/rewards/${n}`, undefined, a.key);
+    assert.equal(r.status, have ? 200 : 503, n);
+    if (have) assert.ok(r.body.content);
+    assert.equal((await call('GET', `/api/rewards/${n}`, undefined, b.key)).status, 403);
   }
   const w1 = (await call('POST', '/api/attempts', { exercise: 'ORI-201', weekly: true }, a.key)).body;
   const w2 = (await call('POST', '/api/attempts', { exercise: 'ORI-201', weekly: true }, b.key)).body;
@@ -102,7 +137,7 @@ test('HTTP: full journey', async (t) => {
   assert.equal((await call('GET', '/api/me', undefined, a.key)).body.status, 'student');
 
   const board = (await call('GET', '/api/scoreboard')).body.students;
-  assert.deepEqual(board.map((s) => [s.name, s.passed]), [['ada', 6]]);
+  assert.deepEqual(board.map((s) => [s.name, s.passed]), [['ada', 8]]);
   assert.equal((await call('DELETE', '/api/me', undefined, a.key)).status, 200);
   assert.equal((await call('GET', '/api/me', undefined, a.key)).status, 401);
   assert.equal((await call('GET', '/api/scoreboard')).body.students.length, 0);

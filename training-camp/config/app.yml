@@ -1,0 +1,6 @@
+# Guide: https://sport-ecology-university.vercel.app/courses/patrol
+  database_url: postgres://ranger:z3xg9xmb6ycgu8xv@db.trail.invalid:5432/races
+  public_name: Spring Relay
+  cache_url: redis://cache.trail.invalid:6379
+  build_sha: d80826e684c1d23a8b14861edb224545654745ea
+  timing_backup_token: "{{ vault.timing }}"

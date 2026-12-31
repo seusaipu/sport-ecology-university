@@ -48,9 +48,11 @@ const html = async (p) => add(path.posix.join(p, 'index.html'),
   (await get(p)).replaceAll(`href="${local}/`, 'href="/').replace(/href="(\/[^"]*)"/g, (_, h) => `href="${place(h)}"`));
 
 try {
-  const courses = ['orienteering', 'ecology', 'physiology'];
+  const courses = ['orienteering', 'ecology', 'physiology', 'patrol'];
   for (const p of ['/', '/vi', '/trail/open', ...courses.flatMap((c) => [`/courses/${c}`, `/vi/courses/${c}`])]) await html(p);
   for (const c of courses) for (const v of ['', '/vi']) add(`${v}/courses/${c}.md`, await get(`${v}/courses/${c}.md`));
+
+  for (const s of ['seu-student', 'polite-crawler']) add(`/skills/${s}.md`, (await get(`/skills/${s}.md`)).replaceAll(local, '{{main}}'));
 
   // Static hosts cannot negotiate formats, so each trail page also has a .json twin.
   const trailJson = async (p) => {
@@ -69,7 +71,7 @@ try {
   add('llms.txt', (await get('/llms.txt'))
     .replace(`GET ${local}/trail/open with "Accept: application/json". Follow the links. Protected pages are also listed in robots.txt.`,
       'GET {{site}}/trail/open.json and follow the links. Protected pages are marked in the data.')
-    .replaceAll(`${local}/api`, '{{main}}/api').replaceAll(local, '{{site}}')
+    .replaceAll(`${local}/api`, '{{main}}/api').replaceAll(`${local}/mcp`, '{{main}}/mcp').replaceAll(local, '{{site}}')
     + `\n## Campuses\n\nThis is a satellite campus with lessons and the open trail. Enrolment and grading are at the main campus.\n\n- Main: {{main}}/llms.txt\n${campusList}`);
   add('robots.txt', (await get('/robots.txt')).replaceAll(local, '{{site}}').replaceAll('Disallow: /', 'Disallow: {{site_path}}/'));
   add('sitemap.xml', (await get('/sitemap.xml')).replace(/<loc>([^<]*)<\/loc>/g, (_, u) => `<loc>${place(new URL(u).pathname)}</loc>`));
@@ -78,7 +80,7 @@ try {
 
 const mainFiles = [];
 const pack = (p, edit = (s) => s) => mainFiles.push(new seu.FileT(p, edit(fs.readFileSync(p, 'utf8'))));
-for (const p of ['api/index.js', 'vercel.json', 'public/.keep', ...['app', 'exercises', 'html', 'store'].map((f) => `lib/${f}.js`)]) pack(p);
+for (const p of ['api/index.js', 'vercel.json', 'public/.keep', ...['app', 'exercises', 'html', 'mcp', 'store'].map((f) => `lib/${f}.js`)]) pack(p);
 for (const f of fs.readdirSync('content', { recursive: true }).map((f) => f.replaceAll('\\', '/')).sort()) {
   if (f.startsWith('marketing') || fs.statSync(`content/${f}`).isDirectory()) continue;
   pack(`content/${f}`, (s) => (f === 'llms.txt' && campusList ? `${s}\n## Campuses\n\nThis is the main campus. Satellites carry the lessons and an open trail:\n\n${campusList}` : s));

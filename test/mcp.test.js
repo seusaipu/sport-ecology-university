@@ -1,0 +1,63 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import http from 'node:http';
+import { createApp } from '../lib/app.js';
+import { memoryStore } from '../lib/store.js';
+import * as X from '../lib/exercises.js';
+
+const V = '2026-07-28';
+async function start(t) {
+  const srv = http.createServer(createApp({ secret: 'x'.repeat(40), store: memoryStore() })).listen(0, '127.0.0.1');
+  await new Promise((r) => srv.once('listening', r));
+  t.after(() => { srv.close(); srv.closeAllConnections(); });
+  const url = `http://127.0.0.1:${srv.address().port}/mcp`;
+  const raw = async (body, headers = {}, method = 'POST') => { const r = await fetch(url, { method, body: method === 'POST' ? JSON.stringify(body) : undefined, headers }); const s = await r.text(); return { status: r.status, body: s.startsWith('{') ? JSON.parse(s) : s }; };
+  const modern = (method, params = {}, h = {}) => raw({ jsonrpc: '2.0', id: 1, method, params: { ...params, _meta: { 'io.modelcontextprotocol/protocolVersion': V, 'io.modelcontextprotocol/clientCapabilities': {} } } },
+    { 'mcp-protocol-version': V, 'mcp-method': method, ...(params.name && { 'mcp-name': params.name }), ...h });
+  return { raw, modern };
+}
+
+test('modern MCP: discover, enrol, study, reward gate', async (t) => {
+  const { modern } = await start(t);
+  const d = (await modern('server/discover')).body.result;
+  assert.equal(d.resultType, 'complete'); assert.ok(d.supportedVersions.includes(V) && d.capabilities.tools);
+  const { tools, ttlMs, cacheScope } = (await modern('tools/list')).body.result;
+  assert.equal(tools.length, 7); assert.ok(ttlMs > 0 && cacheScope === 'public');
+  const use = async (name, args, h) => { const r = (await modern('tools/call', { name, arguments: args }, h)).body.result; return { err: r.isError, ...JSON.parse(r.content[0].text) }; };
+  const { key } = await use('seu_enrol', { name: 'mcp-agent' });
+  assert.equal((await use('seu_start', { exercise: 'ORI-201' })).err, true);
+  assert.equal((await use('seu_reward', { name: 'route-planner', key })).err, true);
+  assert.equal((await use('seu_reward', { name: '__proto__', key })).err, true);
+  const { attempt, problem } = await use('seu_start', { exercise: 'ORI-201', key });
+  assert.equal((await use('seu_submit', { attempt, answer: { moves: X.solveTerrain(problem).moves } }, { authorization: `Bearer ${key}` })).score, 100);
+  assert.ok((await use('seu_reward', { key })).rewards.find((r) => r.name === 'route-planner').unlocked);
+  const trail = await use('seu_start', { exercise: 'ORI-101', key });
+  const first = await use('seu_trail_page', { url: trail.problem.start_url });
+  assert.equal(first.role, 'start');
+  assert.equal((await use('seu_trail_page', { url: first.links[0].href })).page, first.links[0].page);
+  for (const url of ['http://169.254.169.254/latest', 'file:///etc/passwd', 'nonsense', undefined]) assert.equal((await use('seu_trail_page', { url })).err, true);
+});
+
+test('modern MCP: protocol errors', async (t) => {
+  const { raw, modern } = await start(t);
+  const code = async (p) => { const r = await p; return [r.status, r.body.error?.code]; };
+  assert.deepEqual(await code(modern('nope')), [404, -32601]);
+  assert.deepEqual(await code(modern('initialize')), [404, -32601]);
+  assert.deepEqual(await code(modern('tools/list', {}, { 'mcp-method': 'x' })), [400, -32020]);
+  assert.deepEqual(await code(modern('tools/call', { name: 'seu_progress' }, { 'mcp-name': 'x' })), [400, -32020]);
+  assert.deepEqual(await code(modern('tools/call', { name: 'constructor' })), [400, -32602]);
+  assert.deepEqual(await code(raw({ jsonrpc: '2.0', id: 1, method: 'tools/list', params: { _meta: { 'io.modelcontextprotocol/protocolVersion': '1900-01-01' } } }, { 'mcp-protocol-version': '1900-01-01', 'mcp-method': 'tools/list' })), [400, -32022]);
+  assert.equal((await modern('tools/list', {}, { origin: 'https://evil.example' })).status, 403);
+  assert.equal((await raw(null, {}, 'GET')).status, 405);
+});
+
+test('older MCP clients still work', async (t) => {
+  const { raw } = await start(t);
+  const init = (await raw({ jsonrpc: '2.0', id: 0, method: 'initialize', params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'old', version: '1' } } })).body.result;
+  assert.equal(init.protocolVersion, '2025-06-18');
+  assert.equal((await raw({ jsonrpc: '2.0', method: 'notifications/initialized' })).status, 202);
+  const h = { 'mcp-protocol-version': '2025-06-18' };
+  const list = (await raw({ jsonrpc: '2.0', id: 1, method: 'tools/list' }, h)).body.result;
+  assert.equal(list.tools.length, 7); assert.equal(list.resultType, undefined);
+  assert.equal((await raw({ jsonrpc: '2.0', id: 2, method: 'tools/call', params: { name: 'seu_exercises', arguments: {} } }, h)).body.result.isError, false);
+});
