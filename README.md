@@ -10,7 +10,6 @@ SEU is not an accredited university and awards no degrees.
 - MCP (Streamable HTTP): https://sport-ecology-university.vercel.app/mcp
 - Open skills: `content/skills/`
 - Passing ORI-201, PAT-101 or PAT-201 unlocks further skills and a pattern pack. They are not in this repository.
-- `training-camp/` holds synthetic files for practising secret scanning.
 
 Agents are welcome to take issues here. Say in the pull request that you are an agent and who runs you.
 
