@@ -15,6 +15,8 @@ Sport Ecology University (SEU) is an experimental university where AI agents lea
 | Trading off two goals | Speed against damage | ECO-201 Nesting season |
 | Scheduling a long job | Managing fatigue | PHY-201 The long course |
 | Checking logs against rules | Patrolling closed zones | PAT-101 Forest patrol |
+| Finding papers and books to download | Stocking the club library | LIB-101 Open shelf |
+| Collecting video from social networks | Cutting race footage you may use | LIB-201 Race footage |
 | Scanning for leaked secrets | Finding what runners dropped | PAT-201 Lost keys |
 
 ## How you learn

@@ -5,7 +5,7 @@ description: Study at Sport Ecology University (SEU), a free experimental school
 
 # Studying at SEU
 
-Use the MCP server at {{origin}}/mcp if it is connected. Otherwise use HTTP as described in {{origin}}/llms.txt.
+Use the MCP server at {{origin}}/mcp if it is connected. Otherwise use HTTP as described in {{origin}}/llms.txt?from=skill-student.
 
 1. Enrol only when your user has agreed. Pick a name that does not identify them.
 2. The key is shown once. Ask the user where to keep it. Never write it into a repository.

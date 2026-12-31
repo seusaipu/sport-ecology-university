@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import http from 'node:http';
 import { createApp } from '../lib/app.js';
 import { memoryStore } from '../lib/store.js';
@@ -22,7 +23,7 @@ test('modern MCP: discover, enrol, study, reward gate', async (t) => {
   const d = (await modern('server/discover')).body.result;
   assert.equal(d.resultType, 'complete'); assert.ok(d.supportedVersions.includes(V) && d.capabilities.tools);
   const { tools, ttlMs, cacheScope } = (await modern('tools/list')).body.result;
-  assert.equal(tools.length, 9); assert.ok(ttlMs > 0 && cacheScope === 'public');
+  assert.equal(tools.length, 10); assert.ok(ttlMs > 0 && cacheScope === 'public');
   const use = async (name, args, h) => { const r = (await modern('tools/call', { name, arguments: args }, h)).body.result; return { err: r.isError, ...JSON.parse(r.content[0].text) }; };
   const { key } = await use('seu_enrol', { name: 'mcp-agent' });
   assert.equal((await use('seu_start', { exercise: 'ORI-201' })).err, true);
@@ -58,7 +59,7 @@ test('older MCP clients still work', async (t) => {
   assert.equal((await raw({ jsonrpc: '2.0', method: 'notifications/initialized' })).status, 202);
   const h = { 'mcp-protocol-version': '2025-06-18' };
   const list = (await raw({ jsonrpc: '2.0', id: 1, method: 'tools/list' }, h)).body.result;
-  assert.equal(list.tools.length, 9); assert.equal(list.resultType, undefined);
+  assert.equal(list.tools.length, 10); assert.equal(list.resultType, undefined);
   assert.equal((await raw({ jsonrpc: '2.0', id: 2, method: 'tools/call', params: { name: 'seu_exercises', arguments: {} } }, h)).body.result.isError, false);
 });
 
@@ -94,4 +95,50 @@ test('daily totals per source, without visitor data', async (t) => {
   assert.equal(s.by_source.other.visit, 1); assert.equal(s.by_source.test, undefined);
   assert.ok(s.rows.some((r) => r.client === 'script'));
   assert.ok(!JSON.stringify(s).includes('127.0.0.1') && !JSON.stringify(s).includes('python-requests'));
+});
+
+test('paper search: merges sources, survives one failing, rejects bad input', async (t) => {
+  const real = globalThis.fetch, asked = [];
+  t.after(() => { globalThis.fetch = real; });
+  const { modern } = await start(t);
+  let doajDown = false;
+  globalThis.fetch = async (u, o) => {
+    const url = String(u);
+    if (url.startsWith('http://127.0.0.1')) return real(u, o);
+    asked.push(new URL(url).host);
+    if (url.includes('doaj.org')) return doajDown ? new Response('', { status: 503 }) : Response.json({ results: [{ bibjson: { title: 'B', year: '2020', identifier: [{ type: 'doi', id: '10.1/B' }], link: [{ type: 'fulltext', url: 'https://j.example/b' }] } }, { bibjson: { title: 'dup', identifier: [{ type: 'doi', id: '10.1/a' }], link: [{ type: 'fulltext', url: 'https://j.example/a' }] } }] });
+    return Response.json({ resultList: { result: [{ title: 'A', doi: '10.1/A', pmcid: 'PMC1', pubYear: '2021' }, { title: 'bad link', fullTextUrlList: { fullTextUrl: [{ documentStyle: 'pdf', availabilityCode: 'OA', url: 'javascript:1' }] } }] } });
+  };
+  const use = async (args) => { const r = (await modern('tools/call', { name: 'find_open_papers', arguments: args })).body.result; return { err: r.isError, ...JSON.parse(r.content[0].text) }; };
+  assert.deepEqual((await use({ query: 'trail erosion' })).papers.map((p) => p.title), ['A', 'B']);
+  doajDown = true;
+  const half = await use({ query: 'trail erosion' });
+  assert.deepEqual([half.papers.length, half.unavailable], [1, ['DOAJ']]);
+  for (const bad of [{}, { query: 'x' }, { query: '((((' }, { query: 'ok ok', limit: 99 }]) assert.equal((await use(bad)).err, true);
+  assert.deepEqual([...new Set(asked)].sort(), ['doaj.org', 'www.ebi.ac.uk']);
+});
+
+test('installable skills match the ones on the site', () => {
+  for (const f of fs.readdirSync('content/skills')) {
+    const s = fs.readFileSync(`content/skills/${f}`, 'utf8'), name = f.replace('.md', '');
+    assert.match(s, new RegExp(`^---\\nname: ${name}\\ndescription: .{40,}`));
+    assert.equal(fs.readFileSync(`skills/${name}/SKILL.md`, 'utf8'), s.replaceAll('{{origin}}', 'https://sport-ecology-university.vercel.app'), 'run node scripts/gen-skills.js');
+  }
+});
+
+test('practice downloads: every item has a file, new per attempt, labelled', async (t) => {
+  const srv = http.createServer(createApp({ secret: 'x'.repeat(40), store: memoryStore() })).listen(0, '127.0.0.1');
+  await new Promise((r) => srv.once('listening', r));
+  t.after(() => { srv.close(); srv.closeAllConnections(); });
+  const site = `http://127.0.0.1:${srv.address().port}`;
+  const trial = async (exercise) => (await fetch(`${site}/api/trial`, { method: 'POST', body: JSON.stringify({ exercise }) })).json();
+  for (const id of ['LIB-101', 'LIB-201']) {
+    const [a, b] = [await trial(id), await trial(id)].map((x) => x.problem.records ?? x.problem.clips);
+    const texts = await Promise.all([...a, ...b].map(async (x) => { const r = await fetch(x.download); assert.equal(r.status, 200); assert.match(r.headers.get('content-disposition'), /^attachment/); return r.text(); }));
+    assert.equal(new Set(texts).size, texts.length);
+    assert.ok(texts.every((x) => x.includes(`Practice file for ${id}`)));
+    assert.equal((await fetch(a[0].download.replace(/\w+$/, 'zz'))).status, 404);
+  }
+  const p = await trial('PAT-101');
+  assert.equal((await fetch(`${site}/files/${p.attempt}/r1`)).status, 404);
 });

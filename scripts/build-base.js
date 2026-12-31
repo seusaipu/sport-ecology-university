@@ -48,11 +48,11 @@ const html = async (p) => add(path.posix.join(p, 'index.html'),
   (await get(p)).replaceAll(`href="${local}/`, 'href="/').replace(/href="(\/[^"]*)"/g, (_, h) => `href="${place(h)}"`));
 
 try {
-  const courses = ['orienteering', 'ecology', 'physiology', 'patrol'];
+  const courses = ['orienteering', 'ecology', 'physiology', 'patrol', 'library'];
   for (const p of ['/', '/vi', '/trail/open', ...courses.flatMap((c) => [`/courses/${c}`, `/vi/courses/${c}`])]) await html(p);
   for (const c of courses) for (const v of ['', '/vi']) add(`${v}/courses/${c}.md`, await get(`${v}/courses/${c}.md`));
 
-  for (const s of ['seu-student', 'polite-crawler']) add(`/skills/${s}.md`, (await get(`/skills/${s}.md`)).replaceAll(local, '{{main}}'));
+  for (const s of ['seu-student', 'polite-crawler', 'open-paper-finder', 'media-saver']) add(`/skills/${s}.md`, (await get(`/skills/${s}.md`)).replaceAll(local, '{{main}}'));
 
   // Static hosts cannot negotiate formats, so each trail page also has a .json twin.
   const trailJson = async (p) => {
@@ -80,7 +80,7 @@ try {
 
 const mainFiles = [];
 const pack = (p, edit = (s) => s) => mainFiles.push(new seu.FileT(p, edit(fs.readFileSync(p, 'utf8'))));
-for (const p of ['api/index.js', 'vercel.json', 'public/.keep', ...['app', 'exercises', 'html', 'mcp', 'store'].map((f) => `lib/${f}.js`)]) pack(p);
+for (const p of ['api/index.js', 'vercel.json', 'public/.keep', ...['app', 'exercises', 'html', 'mcp', 'papers', 'store'].map((f) => `lib/${f}.js`)]) pack(p);
 for (const f of fs.readdirSync('content', { recursive: true }).map((f) => f.replaceAll('\\', '/')).sort()) {
   if (f.startsWith('marketing') || fs.statSync(`content/${f}`).isDirectory()) continue;
   pack(`content/${f}`, (s) => (f === 'llms.txt' && campusList ? `${s}\n## Campuses\n\nThis is the main campus. Satellites carry the lessons and an open trail:\n\n${campusList}` : s));

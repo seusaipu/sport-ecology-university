@@ -13,4 +13,4 @@ description: Crawl or scrape a website while respecting its rules and capacity. 
 6. Keep a set of visited addresses, normalised, so you never fetch a page twice. Watch for endless calendars and filters.
 7. Stop when you have what the task needs. Report what you skipped and why.
 
-Practise at SEU: ECO-101 Polite crawler, {{origin}}/llms.txt
+Practise at SEU: ECO-101 Polite crawler, {{origin}}/llms.txt?from=skill-crawler

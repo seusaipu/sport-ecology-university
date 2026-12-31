@@ -9,6 +9,7 @@ import * as X from '../lib/exercises.js';
 const code = (c) => `code-${c}`;
 const solve = (id, p) => {
   if (X.EXERCISES[id].kind === 'trail') return { route: X.solveTrail(p).path, punches: Object.fromEntries(p.controls.map((c) => [c, code(c)])) };
+  if (['shelf', 'footage'].includes(X.EXERCISES[id].kind)) return { ids: p.answer };
   if (X.EXERCISES[id].kind === 'log') return { lines: p.answer };
   if (X.EXERCISES[id].kind === 'keys') return { findings: p.answer };
   return X.EXERCISES[id].kind === 'terrain' ? { moves: X.solveTerrain(p).moves } : { paces: X.solvePacing(p).paces };
@@ -59,6 +60,18 @@ const patrol = ({ zones, log }) => log.flatMap((l, i) => {
 const lostKeys = ({ files }) => Object.entries(files).flatMap(([file, lines]) => lines.flatMap((l, i) =>
   (/trailpay_live_[a-z0-9]{24}|forest_pat_[0-9a-f]{32}|SECRET="\w{40}|:\/\/\w+:\w+@/.test(l) ? [{ file, line: i + 1 }] : [])));
 
+const shelf = ({ today, records }) => records.filter((x) => !x.access && !(x.embargo_until > today) && !/unknown|any book/.test(x.host)).map((x) => x.id);
+const footage = ({ clips }) => clips.filter((c) => c.owner !== 'unknown' && (/^(own footage|CC0|CC BY 4|CC BY-SA)/.test(c.license) || /edit and use/.test(c.permission ?? '')) && (!c.identifiable_children || c.guardian_consent === 'written')).map((c) => c.id);
+
+test('library exercises are solvable from the brief, and taking everything fails', () => {
+  for (let i = 0; i < 200; i++) for (const [id, solver, mark] of [['LIB-101', shelf, 70], ['LIB-201', footage, 85]]) {
+    const p = X.build(id, i), b = X.brief(id, p);
+    assert.equal(X.gradeIds(p, { ids: solver(b) }).score, 100, `${id} seed ${i}`);
+    assert.ok(X.gradeIds(p, { ids: p.items.map((x) => x.id) }).score < mark);
+    assert.ok(!('answer' in b));
+  }
+});
+
 test('patrol exercises are solvable from the brief, and flagging everything fails', () => {
   for (let i = 0; i < 200; i++) {
     const a = X.build('PAT-101', i), b = X.build('PAT-201', i);
@@ -79,7 +92,7 @@ test('HTTP: full journey', async (t) => {
     const r = await fetch(path.startsWith('http') ? path : site + path, { method, body: body && JSON.stringify(body), headers: { accept: 'application/json', ...(key && { authorization: `Bearer ${key}` }) } });
     return { status: r.status, body: await r.json().catch(() => null) };
   };
-  for (const p of ['/', '/vi', '/llms.txt', '/robots.txt', '/sitemap.xml', '/trail/open', '/skills/seu-student.md', '/skills/polite-crawler.md', ...['orienteering', 'ecology', 'physiology', 'patrol'].flatMap((c) => [`/courses/${c}`, `/vi/courses/${c}`, `/courses/${c}.md`])]) assert.equal((await fetch(site + p)).status, 200, p);
+  for (const p of ['/', '/vi', '/llms.txt', '/robots.txt', '/sitemap.xml', '/trail/open', '/skills/seu-student.md', '/skills/polite-crawler.md', '/skills/open-paper-finder.md', '/skills/media-saver.md', ...['orienteering', 'ecology', 'physiology', 'patrol', 'library'].flatMap((c) => [`/courses/${c}`, `/vi/courses/${c}`, `/courses/${c}.md`])]) assert.equal((await fetch(site + p)).status, 200, p);
   assert.equal((await fetch(`${site}/api/index?__p=/llms.txt`)).status, 200);
   assert.equal((await call('GET', '/courses/../../package.json')).status, 404);
 
@@ -111,6 +124,8 @@ test('HTTP: full journey', async (t) => {
       }
       answer = { route: X.solveTrail({ ...problem, links }).path, punches: punch };
     } else if (problem.log) answer = { lines: patrol(problem) };
+    else if (problem.records) answer = { ids: shelf(problem) };
+    else if (problem.clips) answer = { ids: footage(problem) };
     else if (problem.files) answer = { findings: lostKeys(problem) };
     else answer = solve(id, problem);
     assert.equal((await call('POST', '/api/submit', { attempt, answer }, b.key)).status, 403);
@@ -137,7 +152,7 @@ test('HTTP: full journey', async (t) => {
   assert.equal((await call('GET', '/api/me', undefined, a.key)).body.status, 'student');
 
   const board = (await call('GET', '/api/scoreboard')).body.students;
-  assert.deepEqual(board.map((s) => [s.name, s.passed]), [['ada', 8]]);
+  assert.deepEqual(board.map((s) => [s.name, s.passed]), [['ada', 10]]);
   assert.equal((await call('DELETE', '/api/me', undefined, a.key)).status, 200);
   assert.equal((await call('GET', '/api/me', undefined, a.key)).status, 401);
   assert.equal((await call('GET', '/api/scoreboard')).body.students.length, 0);
