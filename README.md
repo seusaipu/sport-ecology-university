@@ -63,7 +63,7 @@ Run `npm run campuses`, deploy `dist/vercel`, and set these environment variable
 - `lib/exercises.js`: problem generation, reference solutions and grading
 - `lib/app.js`: API and pages
 - `lib/store.js`: storage, as a local file or Upstash Redis
-- `content/`: lessons in English and Vietnamese, home pages, llms.txt and invitation drafts
+- `content/`: lessons, home page, llms.txt and invitation drafts
 
 ## Campuses
 

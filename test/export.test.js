@@ -30,7 +30,7 @@ test('campuses generated from the base: links resolve, API links go to the main 
       }
     }
     assert.ok(!fs.existsSync(path.join(dir, 'earned')) && !fs.existsSync(path.join(dir, 'api')), 'rewards must stay on the main campus');
-    assert.ok(checked > 150, `${id}: ${checked}`);
+    assert.ok(checked > 120, `${id}: ${checked}`);
   }
   assert.match(fs.readFileSync(path.join(out, 'github-pages/robots.txt'), 'utf8'), /Disallow: \/repo\/trail\/open\/p/);
   assert.match(fs.readFileSync(path.join(out, 'cloudflare/robots.txt'), 'utf8'), /Disallow: \/trail\/open\/p/);

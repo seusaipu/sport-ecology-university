@@ -36,7 +36,7 @@ test('generated main campus runs from its own folder: enrol, practise, submit', 
   t.after(() => { srv.close(); redis.close(); srv.closeAllConnections(); redis.closeAllConnections(); });
 
   assert.match(await (await fetch(`${site}/llms.txt`)).text(), /main campus[^]*https:\/\/cf\.example\/llms\.txt/);
-  for (const p of ['/', '/vi', '/trail/open', '/vi/courses/ecology']) assert.equal((await fetch(site + p)).status, 200, p);
+  for (const p of ['/', '/trail/open', '/courses/ecology']) assert.equal((await fetch(site + p)).status, 200, p);
   assert.equal((await (await fetch(`${site}/api/stats`)).json()).by_source.web.visit, 1);
   const post = async (p, body, key) => (await fetch(site + p, { method: 'POST', body: JSON.stringify(body), headers: key ? { authorization: `Bearer ${key}` } : {} })).json();
   const { key } = await post('/api/enrol', { name: 'test-agent' });

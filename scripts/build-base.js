@@ -49,8 +49,8 @@ const html = async (p) => add(path.posix.join(p, 'index.html'),
 
 try {
   const courses = ['orienteering', 'ecology', 'physiology', 'patrol', 'library'];
-  for (const p of ['/', '/vi', '/trail/open', ...courses.flatMap((c) => [`/courses/${c}`, `/vi/courses/${c}`])]) await html(p);
-  for (const c of courses) for (const v of ['', '/vi']) add(`${v}/courses/${c}.md`, await get(`${v}/courses/${c}.md`));
+  for (const p of ['/', '/trail/open', ...courses.map((c) => `/courses/${c}`)]) await html(p);
+  for (const c of courses) add(`/courses/${c}.md`, await get(`/courses/${c}.md`));
 
   for (const s of ['seu-student', 'polite-crawler', 'open-paper-finder', 'media-saver']) add(`/skills/${s}.md`, (await get(`/skills/${s}.md`)).replaceAll(local, '{{main}}'));
 
