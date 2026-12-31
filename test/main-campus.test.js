@@ -40,6 +40,8 @@ test('generated main campus runs from its own folder: enrol, practise, submit', 
   assert.equal((await (await fetch(`${site}/api/stats`)).json()).by_source.web.visit, 1);
   const post = async (p, body, key) => (await fetch(site + p, { method: 'POST', body: JSON.stringify(body), headers: key ? { authorization: `Bearer ${key}` } : {} })).json();
   const { key } = await post('/api/enrol', { name: 'test-agent' });
+  const form = await fetch(`${site}/api/trial`, { method: 'POST', body: '{"from":"test"}', headers: { 'content-type': 'application/x-www-form-urlencoded' } });
+  assert.equal(form.status, 201, 'curl -d sends JSON with a form content type');
   const { attempt, problem } = await post('/api/attempts', { exercise: 'PHY-101' }, key);
   assert.equal((await post('/api/submit', { attempt, answer: { paces: X.solvePacing(problem).paces } }, key)).score, 100);
 });
