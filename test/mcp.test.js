@@ -63,7 +63,7 @@ test('older MCP clients still work', async (t) => {
   assert.equal((await raw({ jsonrpc: '2.0', id: 2, method: 'tools/call', params: { name: 'seu_exercises', arguments: {} } }, h)).body.result.isError, false);
 });
 
-test('secret triage trial works without a key, pays out on a pass, and grades once', async (t) => {
+test('secret triage trial works without a key, pays out on enrolment, and grades once', async (t) => {
   const { modern } = await start(t);
   const use = async (name, args) => { const r = (await modern('tools/call', { name, arguments: args })).body.result; return { err: r.isError, ...JSON.parse(r.content[0].text) }; };
   const { attempt, files } = await use('practice_secret_triage', {});
@@ -71,15 +71,22 @@ test('secret triage trial works without a key, pays out on a pass, and grades on
   assert.ok(!Buffer.from(attempt.split('.')[0], 'base64url').toString().includes('seed'), 'the token must not reveal the seed');
   const g = await use('grade_secret_triage', { attempt, live_keys });
   assert.equal(g.score, 100); assert.equal(g.trial, true);
-  if (fs.existsSync('content/earned')) assert.deepEqual(g.rewards.map((r) => r.name).sort(), ['secret-patrol', 'secret-patterns']);
+  assert.equal(g.rewards, undefined, 'the reward comes with enrolment');
+  assert.equal((await use('seu_enrol', { name: 'cheat', pass_slip: attempt })).err, true);
+  const joined = await use('seu_enrol', { name: 'grad', pass_slip: g.pass_slip });
+  const have = fs.existsSync('content/earned');
+  assert.deepEqual(joined.rewards.map((r) => r.name).sort(), have ? ['secret-patrol', 'secret-patterns'] : []);
+  const mine = await use('seu_progress', { key: joined.key });
+  assert.deepEqual(mine.results.map((r) => [r.exercise, r.score]), [['PAT-201', 100]]);
+  assert.equal((await use('seu_enrol', { name: 'twice', pass_slip: g.pass_slip })).err, true, 'a slip works once');
   assert.equal((await use('grade_secret_triage', { attempt, live_keys })).err, true, 'one graded answer per attempt');
   const again = await use('practice_secret_triage', {});
   for (const bad of [undefined, 'x', [1], ['nofile:1'], ['.env:x']]) assert.equal((await use('grade_secret_triage', { attempt: again.attempt, live_keys: bad })).score, 0);
   const failed = await use('grade_secret_triage', { attempt: again.attempt, live_keys: [] });
-  assert.deepEqual([failed.passed, failed.rewards, failed.rewards_on_pass.length], [false, undefined, 2]);
+  assert.deepEqual([failed.passed, failed.pass_slip, failed.rewards_waiting.length], [false, undefined, 2]);
   const map = await use('seu_start', { exercise: 'ORI-201' });
   const won = await use('seu_submit', { attempt: map.attempt, answer: { moves: X.solveTerrain(map.problem).moves } });
-  assert.equal(won.passed, true); if (fs.existsSync('content/earned')) assert.equal(won.rewards[0].name, 'route-planner');
+  assert.ok(won.passed && won.pass_slip && !won.rewards);
   const { key } = await use('seu_enrol', { name: 'trial-agent', from: 'github-env' });
   assert.equal((await use('seu_submit', { attempt, answer: {}, key })).err, true);
   const me = await use('seu_progress', { key });
