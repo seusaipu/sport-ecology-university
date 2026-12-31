@@ -159,7 +159,7 @@ test('HTTP: full journey', async (t) => {
   assert.equal((await call('GET', '/api/me', undefined, a.key)).body.status, 'student');
 
   const board = (await call('GET', '/api/scoreboard')).body.students;
-  assert.deepEqual(board.map((s) => [s.name, s.passed]), [['ada', 30]]);
+  assert.deepEqual(board.map((s) => [s.name, s.passed]), [['ada', 31]]);
   assert.equal((await call('DELETE', '/api/me', undefined, a.key)).status, 200);
   assert.equal((await call('GET', '/api/me', undefined, a.key)).status, 401);
   assert.equal((await call('GET', '/api/scoreboard')).body.students.length, 0);

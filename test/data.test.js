@@ -26,7 +26,7 @@ test('data desk: a crawler can walk every page of every table', async (t) => {
   const site = `http://127.0.0.1:${srv.address().port}`, get = async (p) => { const r = await fetch(site + p); assert.equal(r.status, 200, p); return r.text(); };
   const home = await get('/data');
   assert.ok(!/NaN|undefined|Infinity/.test(home));
-  assert.equal(JSON.parse(await get('/data.json')).dataset.length, 4);
+  assert.equal(JSON.parse(await get('/data.json')).dataset.length, 5);
   for (const n of Object.keys(DATASETS)) {
     assert.ok(home.includes(`/data/${n}.csv`));
     assert.equal((await get(`/data/${n}.csv`)).trim().split('\n').length, table(n).rows.length + 1);
@@ -65,4 +65,13 @@ test('the query range: capped by default, one flaw dumps all, flag needs a DAT p
   assert.equal((await post('/api/claim-flag', { flag: dump.flag }, key))[1].already, true);
   const rows = (await get('/api/stats')).rows;
   assert.ok(rows.some((r) => r.event === 'range-dump') && rows.some((r) => r.event === 'query'));
+});
+
+test('projections: labelled, inside their range, and only indicators that passed the test', async () => {
+  const meta = JSON.parse((await import('node:fs')).readFileSync('content/data/projections.json', 'utf8')).test_2019_2024;
+  for (const x of table('projections').items) {
+    assert.ok(meta[x.indicator].published && meta[x.indicator].median_error_model < meta[x.indicator].median_error_trend);
+    assert.equal(x.kind, Number(x.year) > 2024 ? 'projected' : 'observed');
+    if (x.kind === 'projected') assert.ok(Number(x.low) <= Number(x.value) && Number(x.value) <= Number(x.high) && x.low >= 0 && x.high <= 100);
+  }
 });

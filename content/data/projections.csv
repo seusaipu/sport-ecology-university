@@ -1,0 +1,3345 @@
+code,country,indicator,year,kind,value,low,high
+AFG,Afghanistan,forest_pct,2015,observed,1.85,,
+AFG,Afghanistan,forest_pct,2016,observed,1.85,,
+AFG,Afghanistan,forest_pct,2017,observed,1.85,,
+AFG,Afghanistan,forest_pct,2018,observed,1.85,,
+AFG,Afghanistan,forest_pct,2019,observed,1.85,,
+AFG,Afghanistan,forest_pct,2020,observed,1.85,,
+AFG,Afghanistan,forest_pct,2021,observed,1.85,,
+AFG,Afghanistan,forest_pct,2022,observed,1.85,,
+AFG,Afghanistan,forest_pct,2023,observed,1.85,,
+AFG,Afghanistan,forest_pct,2024,observed,1.85,,
+AFG,Afghanistan,forest_pct,2025,projected,1.85,1.85,1.86
+AFG,Afghanistan,forest_pct,2026,projected,1.85,1.84,1.87
+AFG,Afghanistan,forest_pct,2027,projected,1.85,1.84,1.87
+AFG,Afghanistan,forest_pct,2028,projected,1.85,1.84,1.87
+AFG,Afghanistan,forest_pct,2029,projected,1.86,1.83,1.88
+AFG,Afghanistan,forest_pct,2030,projected,1.85,1.83,1.89
+ALB,Albania,forest_pct,2015,observed,29.09,,
+ALB,Albania,forest_pct,2016,observed,30.14,,
+ALB,Albania,forest_pct,2017,observed,31.19,,
+ALB,Albania,forest_pct,2018,observed,32.24,,
+ALB,Albania,forest_pct,2019,observed,33.29,,
+ALB,Albania,forest_pct,2020,observed,34.34,,
+ALB,Albania,forest_pct,2021,observed,34.34,,
+ALB,Albania,forest_pct,2022,observed,34.34,,
+ALB,Albania,forest_pct,2023,observed,34.34,,
+ALB,Albania,forest_pct,2024,observed,34.34,,
+ALB,Albania,forest_pct,2025,projected,34.37,34.08,34.61
+ALB,Albania,forest_pct,2026,projected,34.39,33.91,34.88
+ALB,Albania,forest_pct,2027,projected,34.37,33.52,35.07
+ALB,Albania,forest_pct,2028,projected,34.3,33.24,35.51
+ALB,Albania,forest_pct,2029,projected,34.44,32.98,36.03
+ALB,Albania,forest_pct,2030,projected,34.6,32.77,36.69
+DZA,Algeria,forest_pct,2015,observed,0.71,,
+DZA,Algeria,forest_pct,2016,observed,0.71,,
+DZA,Algeria,forest_pct,2017,observed,0.71,,
+DZA,Algeria,forest_pct,2018,observed,0.71,,
+DZA,Algeria,forest_pct,2019,observed,0.71,,
+DZA,Algeria,forest_pct,2020,observed,0.71,,
+DZA,Algeria,forest_pct,2021,observed,0.71,,
+DZA,Algeria,forest_pct,2022,observed,0.71,,
+DZA,Algeria,forest_pct,2023,observed,0.71,,
+DZA,Algeria,forest_pct,2024,observed,0.71,,
+DZA,Algeria,forest_pct,2025,projected,0.71,0.7,0.72
+DZA,Algeria,forest_pct,2026,projected,0.71,0.7,0.72
+DZA,Algeria,forest_pct,2027,projected,0.71,0.69,0.73
+DZA,Algeria,forest_pct,2028,projected,0.71,0.69,0.73
+DZA,Algeria,forest_pct,2029,projected,0.71,0.68,0.74
+DZA,Algeria,forest_pct,2030,projected,0.71,0.67,0.75
+ASM,American Samoa,forest_pct,2015,observed,79.25,,
+ASM,American Samoa,forest_pct,2016,observed,79.25,,
+ASM,American Samoa,forest_pct,2017,observed,79.25,,
+ASM,American Samoa,forest_pct,2018,observed,79.25,,
+ASM,American Samoa,forest_pct,2019,observed,79.25,,
+ASM,American Samoa,forest_pct,2020,observed,79.25,,
+ASM,American Samoa,forest_pct,2021,observed,79.25,,
+ASM,American Samoa,forest_pct,2022,observed,79.25,,
+ASM,American Samoa,forest_pct,2023,observed,79.65,,
+ASM,American Samoa,forest_pct,2024,observed,79.65,,
+ASM,American Samoa,forest_pct,2025,projected,79.73,79.69,79.77
+ASM,American Samoa,forest_pct,2026,projected,79.86,79.77,79.93
+ASM,American Samoa,forest_pct,2027,projected,79.98,79.8,80.09
+ASM,American Samoa,forest_pct,2028,projected,80.06,79.84,80.26
+ASM,American Samoa,forest_pct,2029,projected,80.15,79.87,80.44
+ASM,American Samoa,forest_pct,2030,projected,80.24,79.84,80.61
+AND,Andorra,forest_pct,2015,observed,38.91,,
+AND,Andorra,forest_pct,2016,observed,38.85,,
+AND,Andorra,forest_pct,2017,observed,38.81,,
+AND,Andorra,forest_pct,2018,observed,38.74,,
+AND,Andorra,forest_pct,2019,observed,38.7,,
+AND,Andorra,forest_pct,2020,observed,38.64,,
+AND,Andorra,forest_pct,2021,observed,38.66,,
+AND,Andorra,forest_pct,2022,observed,38.85,,
+AND,Andorra,forest_pct,2023,observed,38.89,,
+AND,Andorra,forest_pct,2024,observed,38.91,,
+AND,Andorra,forest_pct,2025,projected,38.95,38.93,38.97
+AND,Andorra,forest_pct,2026,projected,39.01,38.95,39.04
+AND,Andorra,forest_pct,2027,projected,39.05,38.96,39.09
+AND,Andorra,forest_pct,2028,projected,39.07,38.93,39.15
+AND,Andorra,forest_pct,2029,projected,39.11,38.95,39.24
+AND,Andorra,forest_pct,2030,projected,39.15,38.96,39.31
+AGO,Angola,forest_pct,2015,observed,54.83,,
+AGO,Angola,forest_pct,2016,observed,54.43,,
+AGO,Angola,forest_pct,2017,observed,54.02,,
+AGO,Angola,forest_pct,2018,observed,53.61,,
+AGO,Angola,forest_pct,2019,observed,53.2,,
+AGO,Angola,forest_pct,2020,observed,52.79,,
+AGO,Angola,forest_pct,2021,observed,52.38,,
+AGO,Angola,forest_pct,2022,observed,51.97,,
+AGO,Angola,forest_pct,2023,observed,51.56,,
+AGO,Angola,forest_pct,2024,observed,51.15,,
+AGO,Angola,forest_pct,2025,projected,50.74,50.68,50.82
+AGO,Angola,forest_pct,2026,projected,50.33,50.22,50.48
+AGO,Angola,forest_pct,2027,projected,49.91,49.77,50.21
+AGO,Angola,forest_pct,2028,projected,49.51,49.33,50.05
+AGO,Angola,forest_pct,2029,projected,49.13,48.83,49.82
+AGO,Angola,forest_pct,2030,projected,48.74,48.32,49.68
+ATG,Antigua and Barbuda,forest_pct,2015,observed,19.2,,
+ATG,Antigua and Barbuda,forest_pct,2016,observed,19.05,,
+ATG,Antigua and Barbuda,forest_pct,2017,observed,18.91,,
+ATG,Antigua and Barbuda,forest_pct,2018,observed,18.75,,
+ATG,Antigua and Barbuda,forest_pct,2019,observed,18.61,,
+ATG,Antigua and Barbuda,forest_pct,2020,observed,18.45,,
+ATG,Antigua and Barbuda,forest_pct,2021,observed,18.3,,
+ATG,Antigua and Barbuda,forest_pct,2022,observed,18.16,,
+ATG,Antigua and Barbuda,forest_pct,2023,observed,17.99,,
+ATG,Antigua and Barbuda,forest_pct,2024,observed,17.85,,
+ATG,Antigua and Barbuda,forest_pct,2025,projected,17.71,17.68,17.75
+ATG,Antigua and Barbuda,forest_pct,2026,projected,17.56,17.52,17.66
+ATG,Antigua and Barbuda,forest_pct,2027,projected,17.41,17.36,17.59
+ATG,Antigua and Barbuda,forest_pct,2028,projected,17.27,17.19,17.6
+ATG,Antigua and Barbuda,forest_pct,2029,projected,17.14,17.02,17.61
+ATG,Antigua and Barbuda,forest_pct,2030,projected,17.01,16.84,17.58
+ARG,Argentina,forest_pct,2015,observed,17.7,,
+ARG,Argentina,forest_pct,2016,observed,17.63,,
+ARG,Argentina,forest_pct,2017,observed,17.56,,
+ARG,Argentina,forest_pct,2018,observed,17.49,,
+ARG,Argentina,forest_pct,2019,observed,17.42,,
+ARG,Argentina,forest_pct,2020,observed,17.36,,
+ARG,Argentina,forest_pct,2021,observed,17.29,,
+ARG,Argentina,forest_pct,2022,observed,17.22,,
+ARG,Argentina,forest_pct,2023,observed,17.16,,
+ARG,Argentina,forest_pct,2024,observed,17.09,,
+ARG,Argentina,forest_pct,2025,projected,17.03,17.02,17.04
+ARG,Argentina,forest_pct,2026,projected,16.96,16.94,16.98
+ARG,Argentina,forest_pct,2027,projected,16.9,16.88,16.93
+ARG,Argentina,forest_pct,2028,projected,16.83,16.81,16.9
+ARG,Argentina,forest_pct,2029,projected,16.77,16.73,16.88
+ARG,Argentina,forest_pct,2030,projected,16.71,16.66,16.84
+ARM,Armenia,forest_pct,2015,observed,11.74,,
+ARM,Armenia,forest_pct,2016,observed,11.74,,
+ARM,Armenia,forest_pct,2017,observed,11.74,,
+ARM,Armenia,forest_pct,2018,observed,11.73,,
+ARM,Armenia,forest_pct,2019,observed,11.73,,
+ARM,Armenia,forest_pct,2020,observed,11.85,,
+ARM,Armenia,forest_pct,2021,observed,11.85,,
+ARM,Armenia,forest_pct,2022,observed,11.85,,
+ARM,Armenia,forest_pct,2023,observed,11.85,,
+ARM,Armenia,forest_pct,2024,observed,11.85,,
+ARM,Armenia,forest_pct,2025,projected,11.85,11.83,11.85
+ARM,Armenia,forest_pct,2026,projected,11.84,11.82,11.85
+ARM,Armenia,forest_pct,2027,projected,11.85,11.82,11.86
+ARM,Armenia,forest_pct,2028,projected,11.85,11.82,11.87
+ARM,Armenia,forest_pct,2029,projected,11.84,11.8,11.87
+ARM,Armenia,forest_pct,2030,projected,11.85,11.79,11.89
+ABW,Aruba,forest_pct,2015,observed,2.72,,
+ABW,Aruba,forest_pct,2016,observed,2.72,,
+ABW,Aruba,forest_pct,2017,observed,2.72,,
+ABW,Aruba,forest_pct,2018,observed,2.72,,
+ABW,Aruba,forest_pct,2019,observed,2.72,,
+ABW,Aruba,forest_pct,2020,observed,2.72,,
+ABW,Aruba,forest_pct,2021,observed,2.72,,
+ABW,Aruba,forest_pct,2022,observed,2.72,,
+ABW,Aruba,forest_pct,2023,observed,2.72,,
+ABW,Aruba,forest_pct,2024,observed,2.72,,
+ABW,Aruba,forest_pct,2025,projected,2.72,2.71,2.73
+ABW,Aruba,forest_pct,2026,projected,2.72,2.71,2.73
+ABW,Aruba,forest_pct,2027,projected,2.72,2.7,2.74
+ABW,Aruba,forest_pct,2028,projected,2.72,2.7,2.74
+ABW,Aruba,forest_pct,2029,projected,2.72,2.7,2.75
+ABW,Aruba,forest_pct,2030,projected,2.73,2.69,2.76
+AUS,Australia,forest_pct,2015,observed,17.25,,
+AUS,Australia,forest_pct,2016,observed,17.25,,
+AUS,Australia,forest_pct,2017,observed,17.27,,
+AUS,Australia,forest_pct,2018,observed,17.29,,
+AUS,Australia,forest_pct,2019,observed,17.31,,
+AUS,Australia,forest_pct,2020,observed,17.33,,
+AUS,Australia,forest_pct,2021,observed,17.34,,
+AUS,Australia,forest_pct,2022,observed,17.34,,
+AUS,Australia,forest_pct,2023,observed,17.35,,
+AUS,Australia,forest_pct,2024,observed,17.37,,
+AUS,Australia,forest_pct,2025,projected,17.38,17.37,17.38
+AUS,Australia,forest_pct,2026,projected,17.39,17.37,17.4
+AUS,Australia,forest_pct,2027,projected,17.4,17.38,17.42
+AUS,Australia,forest_pct,2028,projected,17.41,17.37,17.44
+AUS,Australia,forest_pct,2029,projected,17.41,17.38,17.45
+AUS,Australia,forest_pct,2030,projected,17.42,17.37,17.47
+AUT,Austria,forest_pct,2015,observed,46.97,,
+AUT,Austria,forest_pct,2016,observed,47.0,,
+AUT,Austria,forest_pct,2017,observed,47.04,,
+AUT,Austria,forest_pct,2018,observed,47.07,,
+AUT,Austria,forest_pct,2019,observed,47.1,,
+AUT,Austria,forest_pct,2020,observed,47.14,,
+AUT,Austria,forest_pct,2021,observed,47.17,,
+AUT,Austria,forest_pct,2022,observed,47.21,,
+AUT,Austria,forest_pct,2023,observed,47.24,,
+AUT,Austria,forest_pct,2024,observed,47.27,,
+AUT,Austria,forest_pct,2025,projected,47.31,47.29,47.32
+AUT,Austria,forest_pct,2026,projected,47.34,47.32,47.36
+AUT,Austria,forest_pct,2027,projected,47.37,47.32,47.4
+AUT,Austria,forest_pct,2028,projected,47.4,47.34,47.44
+AUT,Austria,forest_pct,2029,projected,47.43,47.33,47.49
+AUT,Austria,forest_pct,2030,projected,47.46,47.34,47.53
+AZE,Azerbaijan,forest_pct,2015,observed,13.04,,
+AZE,Azerbaijan,forest_pct,2016,observed,13.24,,
+AZE,Azerbaijan,forest_pct,2017,observed,13.44,,
+AZE,Azerbaijan,forest_pct,2018,observed,13.65,,
+AZE,Azerbaijan,forest_pct,2019,observed,13.85,,
+AZE,Azerbaijan,forest_pct,2020,observed,14.05,,
+AZE,Azerbaijan,forest_pct,2021,observed,14.18,,
+AZE,Azerbaijan,forest_pct,2022,observed,14.3,,
+AZE,Azerbaijan,forest_pct,2023,observed,14.43,,
+AZE,Azerbaijan,forest_pct,2024,observed,14.56,,
+AZE,Azerbaijan,forest_pct,2025,projected,14.69,14.63,14.73
+AZE,Azerbaijan,forest_pct,2026,projected,14.81,14.72,14.91
+AZE,Azerbaijan,forest_pct,2027,projected,14.93,14.76,15.08
+AZE,Azerbaijan,forest_pct,2028,projected,15.04,14.79,15.28
+AZE,Azerbaijan,forest_pct,2029,projected,15.17,14.84,15.46
+AZE,Azerbaijan,forest_pct,2030,projected,15.3,14.89,15.73
+BHS,"Bahamas, The",forest_pct,2015,observed,50.94,,
+BHS,"Bahamas, The",forest_pct,2016,observed,50.94,,
+BHS,"Bahamas, The",forest_pct,2017,observed,50.94,,
+BHS,"Bahamas, The",forest_pct,2018,observed,50.94,,
+BHS,"Bahamas, The",forest_pct,2019,observed,50.94,,
+BHS,"Bahamas, The",forest_pct,2020,observed,50.94,,
+BHS,"Bahamas, The",forest_pct,2021,observed,50.94,,
+BHS,"Bahamas, The",forest_pct,2022,observed,50.94,,
+BHS,"Bahamas, The",forest_pct,2023,observed,50.94,,
+BHS,"Bahamas, The",forest_pct,2024,observed,50.94,,
+BHS,"Bahamas, The",forest_pct,2025,projected,50.93,50.93,50.94
+BHS,"Bahamas, The",forest_pct,2026,projected,50.94,50.93,50.95
+BHS,"Bahamas, The",forest_pct,2027,projected,50.94,50.92,50.95
+BHS,"Bahamas, The",forest_pct,2028,projected,50.93,50.92,50.96
+BHS,"Bahamas, The",forest_pct,2029,projected,50.94,50.91,50.96
+BHS,"Bahamas, The",forest_pct,2030,projected,50.94,50.9,50.97
+BHR,Bahrain,forest_pct,2015,observed,1.76,,
+BHR,Bahrain,forest_pct,2016,observed,1.91,,
+BHR,Bahrain,forest_pct,2017,observed,2.06,,
+BHR,Bahrain,forest_pct,2018,observed,2.22,,
+BHR,Bahrain,forest_pct,2019,observed,2.37,,
+BHR,Bahrain,forest_pct,2020,observed,2.51,,
+BHR,Bahrain,forest_pct,2021,observed,3.1,,
+BHR,Bahrain,forest_pct,2022,observed,3.71,,
+BHR,Bahrain,forest_pct,2023,observed,4.26,,
+BHR,Bahrain,forest_pct,2024,observed,4.86,,
+BHR,Bahrain,forest_pct,2025,projected,5.49,5.3,5.65
+BHR,Bahrain,forest_pct,2026,projected,6.09,5.72,6.45
+BHR,Bahrain,forest_pct,2027,projected,6.6,6.04,7.32
+BHR,Bahrain,forest_pct,2028,projected,7.17,6.29,8.16
+BHR,Bahrain,forest_pct,2029,projected,7.7,6.55,9.18
+BHR,Bahrain,forest_pct,2030,projected,8.13,6.66,10.13
+BGD,Bangladesh,forest_pct,2015,observed,14.47,,
+BGD,Bangladesh,forest_pct,2016,observed,14.46,,
+BGD,Bangladesh,forest_pct,2017,observed,14.45,,
+BGD,Bangladesh,forest_pct,2018,observed,14.45,,
+BGD,Bangladesh,forest_pct,2019,observed,14.44,,
+BGD,Bangladesh,forest_pct,2020,observed,14.43,,
+BGD,Bangladesh,forest_pct,2021,observed,14.42,,
+BGD,Bangladesh,forest_pct,2022,observed,14.41,,
+BGD,Bangladesh,forest_pct,2023,observed,14.41,,
+BGD,Bangladesh,forest_pct,2024,observed,14.4,,
+BGD,Bangladesh,forest_pct,2025,projected,14.39,14.39,14.4
+BGD,Bangladesh,forest_pct,2026,projected,14.39,14.37,14.4
+BGD,Bangladesh,forest_pct,2027,projected,14.38,14.36,14.4
+BGD,Bangladesh,forest_pct,2028,projected,14.38,14.35,14.4
+BGD,Bangladesh,forest_pct,2029,projected,14.37,14.34,14.4
+BGD,Bangladesh,forest_pct,2030,projected,14.37,14.32,14.4
+BRB,Barbados,forest_pct,2015,observed,14.65,,
+BRB,Barbados,forest_pct,2016,observed,14.65,,
+BRB,Barbados,forest_pct,2017,observed,14.65,,
+BRB,Barbados,forest_pct,2018,observed,14.65,,
+BRB,Barbados,forest_pct,2019,observed,14.65,,
+BRB,Barbados,forest_pct,2020,observed,14.65,,
+BRB,Barbados,forest_pct,2021,observed,14.65,,
+BRB,Barbados,forest_pct,2022,observed,14.65,,
+BRB,Barbados,forest_pct,2023,observed,14.65,,
+BRB,Barbados,forest_pct,2024,observed,14.62,,
+BRB,Barbados,forest_pct,2025,projected,14.6,14.58,14.61
+BRB,Barbados,forest_pct,2026,projected,14.58,14.56,14.59
+BRB,Barbados,forest_pct,2027,projected,14.56,14.52,14.58
+BRB,Barbados,forest_pct,2028,projected,14.55,14.5,14.58
+BRB,Barbados,forest_pct,2029,projected,14.54,14.47,14.57
+BRB,Barbados,forest_pct,2030,projected,14.54,14.42,14.58
+BLR,Belarus,forest_pct,2015,observed,42.53,,
+BLR,Belarus,forest_pct,2016,observed,42.74,,
+BLR,Belarus,forest_pct,2017,observed,42.95,,
+BLR,Belarus,forest_pct,2018,observed,43.15,,
+BLR,Belarus,forest_pct,2019,observed,43.36,,
+BLR,Belarus,forest_pct,2020,observed,43.57,,
+BLR,Belarus,forest_pct,2021,observed,43.7,,
+BLR,Belarus,forest_pct,2022,observed,43.82,,
+BLR,Belarus,forest_pct,2023,observed,43.96,,
+BLR,Belarus,forest_pct,2024,observed,44.09,,
+BLR,Belarus,forest_pct,2025,projected,44.21,44.17,44.26
+BLR,Belarus,forest_pct,2026,projected,44.35,44.24,44.44
+BLR,Belarus,forest_pct,2027,projected,44.46,44.26,44.62
+BLR,Belarus,forest_pct,2028,projected,44.57,44.29,44.84
+BLR,Belarus,forest_pct,2029,projected,44.68,44.35,45.08
+BLR,Belarus,forest_pct,2030,projected,44.8,44.39,45.27
+BEL,Belgium,forest_pct,2015,observed,22.72,,
+BEL,Belgium,forest_pct,2016,observed,22.6,,
+BEL,Belgium,forest_pct,2017,observed,22.48,,
+BEL,Belgium,forest_pct,2018,observed,22.24,,
+BEL,Belgium,forest_pct,2019,observed,22.11,,
+BEL,Belgium,forest_pct,2020,observed,21.99,,
+BEL,Belgium,forest_pct,2021,observed,21.99,,
+BEL,Belgium,forest_pct,2022,observed,21.99,,
+BEL,Belgium,forest_pct,2023,observed,21.99,,
+BEL,Belgium,forest_pct,2024,observed,21.99,,
+BEL,Belgium,forest_pct,2025,projected,21.99,21.95,22.01
+BEL,Belgium,forest_pct,2026,projected,21.99,21.94,22.02
+BEL,Belgium,forest_pct,2027,projected,21.99,21.91,22.04
+BEL,Belgium,forest_pct,2028,projected,21.98,21.89,22.05
+BEL,Belgium,forest_pct,2029,projected,21.98,21.84,22.1
+BEL,Belgium,forest_pct,2030,projected,21.99,21.82,22.15
+BLZ,Belize,forest_pct,2015,observed,60.95,,
+BLZ,Belize,forest_pct,2016,observed,60.62,,
+BLZ,Belize,forest_pct,2017,observed,60.29,,
+BLZ,Belize,forest_pct,2018,observed,59.96,,
+BLZ,Belize,forest_pct,2019,observed,59.63,,
+BLZ,Belize,forest_pct,2020,observed,59.3,,
+BLZ,Belize,forest_pct,2021,observed,58.97,,
+BLZ,Belize,forest_pct,2022,observed,58.64,,
+BLZ,Belize,forest_pct,2023,observed,58.31,,
+BLZ,Belize,forest_pct,2024,observed,57.98,,
+BLZ,Belize,forest_pct,2025,projected,57.65,57.6,57.71
+BLZ,Belize,forest_pct,2026,projected,57.31,57.23,57.43
+BLZ,Belize,forest_pct,2027,projected,56.99,56.88,57.16
+BLZ,Belize,forest_pct,2028,projected,56.67,56.52,56.97
+BLZ,Belize,forest_pct,2029,projected,56.34,56.14,56.72
+BLZ,Belize,forest_pct,2030,projected,56.01,55.76,56.58
+BEN,Benin,forest_pct,2015,observed,31.1,,
+BEN,Benin,forest_pct,2016,observed,30.77,,
+BEN,Benin,forest_pct,2017,observed,30.44,,
+BEN,Benin,forest_pct,2018,observed,30.11,,
+BEN,Benin,forest_pct,2019,observed,29.78,,
+BEN,Benin,forest_pct,2020,observed,29.44,,
+BEN,Benin,forest_pct,2021,observed,29.11,,
+BEN,Benin,forest_pct,2022,observed,28.78,,
+BEN,Benin,forest_pct,2023,observed,28.45,,
+BEN,Benin,forest_pct,2024,observed,28.12,,
+BEN,Benin,forest_pct,2025,projected,27.78,27.74,27.84
+BEN,Benin,forest_pct,2026,projected,27.45,27.38,27.54
+BEN,Benin,forest_pct,2027,projected,27.12,27.01,27.32
+BEN,Benin,forest_pct,2028,projected,26.8,26.67,27.08
+BEN,Benin,forest_pct,2029,projected,26.47,26.26,26.85
+BEN,Benin,forest_pct,2030,projected,26.16,25.89,26.6
+BMU,Bermuda,forest_pct,2015,observed,14.44,,
+BMU,Bermuda,forest_pct,2016,observed,14.44,,
+BMU,Bermuda,forest_pct,2017,observed,14.44,,
+BMU,Bermuda,forest_pct,2018,observed,14.44,,
+BMU,Bermuda,forest_pct,2019,observed,14.44,,
+BMU,Bermuda,forest_pct,2020,observed,14.44,,
+BMU,Bermuda,forest_pct,2021,observed,14.44,,
+BMU,Bermuda,forest_pct,2022,observed,14.44,,
+BMU,Bermuda,forest_pct,2023,observed,14.44,,
+BMU,Bermuda,forest_pct,2024,observed,14.44,,
+BMU,Bermuda,forest_pct,2025,projected,14.44,14.44,14.45
+BMU,Bermuda,forest_pct,2026,projected,14.45,14.43,14.46
+BMU,Bermuda,forest_pct,2027,projected,14.44,14.43,14.46
+BMU,Bermuda,forest_pct,2028,projected,14.45,14.42,14.47
+BMU,Bermuda,forest_pct,2029,projected,14.45,14.42,14.48
+BMU,Bermuda,forest_pct,2030,projected,14.45,14.41,14.49
+BTN,Bhutan,forest_pct,2015,observed,71.23,,
+BTN,Bhutan,forest_pct,2016,observed,71.19,,
+BTN,Bhutan,forest_pct,2017,observed,71.2,,
+BTN,Bhutan,forest_pct,2018,observed,71.22,,
+BTN,Bhutan,forest_pct,2019,observed,71.23,,
+BTN,Bhutan,forest_pct,2020,observed,71.24,,
+BTN,Bhutan,forest_pct,2021,observed,71.02,,
+BTN,Bhutan,forest_pct,2022,observed,70.8,,
+BTN,Bhutan,forest_pct,2023,observed,70.57,,
+BTN,Bhutan,forest_pct,2024,observed,70.35,,
+BTN,Bhutan,forest_pct,2025,projected,70.17,70.08,70.3
+BTN,Bhutan,forest_pct,2026,projected,69.98,69.81,70.29
+BTN,Bhutan,forest_pct,2027,projected,69.82,69.51,70.42
+BTN,Bhutan,forest_pct,2028,projected,69.71,69.25,70.54
+BTN,Bhutan,forest_pct,2029,projected,69.6,68.92,70.69
+BTN,Bhutan,forest_pct,2030,projected,69.49,68.51,70.74
+BOL,Bolivia,forest_pct,2015,observed,52.33,,
+BOL,Bolivia,forest_pct,2016,observed,52.12,,
+BOL,Bolivia,forest_pct,2017,observed,51.92,,
+BOL,Bolivia,forest_pct,2018,observed,51.71,,
+BOL,Bolivia,forest_pct,2019,observed,51.5,,
+BOL,Bolivia,forest_pct,2020,observed,51.3,,
+BOL,Bolivia,forest_pct,2021,observed,50.86,,
+BOL,Bolivia,forest_pct,2022,observed,50.64,,
+BOL,Bolivia,forest_pct,2023,observed,50.42,,
+BOL,Bolivia,forest_pct,2024,observed,50.19,,
+BOL,Bolivia,forest_pct,2025,projected,49.99,49.94,50.05
+BOL,Bolivia,forest_pct,2026,projected,49.75,49.68,49.91
+BOL,Bolivia,forest_pct,2027,projected,49.55,49.44,49.82
+BOL,Bolivia,forest_pct,2028,projected,49.36,49.17,49.9
+BOL,Bolivia,forest_pct,2029,projected,49.15,48.92,49.9
+BOL,Bolivia,forest_pct,2030,projected,48.97,48.64,50.03
+BIH,Bosnia and Herzegovina,forest_pct,2015,observed,42.2,,
+BIH,Bosnia and Herzegovina,forest_pct,2016,observed,42.18,,
+BIH,Bosnia and Herzegovina,forest_pct,2017,observed,42.17,,
+BIH,Bosnia and Herzegovina,forest_pct,2018,observed,42.15,,
+BIH,Bosnia and Herzegovina,forest_pct,2019,observed,42.14,,
+BIH,Bosnia and Herzegovina,forest_pct,2020,observed,42.13,,
+BIH,Bosnia and Herzegovina,forest_pct,2021,observed,42.15,,
+BIH,Bosnia and Herzegovina,forest_pct,2022,observed,42.17,,
+BIH,Bosnia and Herzegovina,forest_pct,2023,observed,42.19,,
+BIH,Bosnia and Herzegovina,forest_pct,2024,observed,42.21,,
+BIH,Bosnia and Herzegovina,forest_pct,2025,projected,42.23,42.22,42.24
+BIH,Bosnia and Herzegovina,forest_pct,2026,projected,42.25,42.24,42.26
+BIH,Bosnia and Herzegovina,forest_pct,2027,projected,42.26,42.25,42.28
+BIH,Bosnia and Herzegovina,forest_pct,2028,projected,42.28,42.25,42.31
+BIH,Bosnia and Herzegovina,forest_pct,2029,projected,42.29,42.26,42.33
+BIH,Bosnia and Herzegovina,forest_pct,2030,projected,42.31,42.26,42.36
+BWA,Botswana,forest_pct,2015,observed,27.75,,
+BWA,Botswana,forest_pct,2016,observed,27.75,,
+BWA,Botswana,forest_pct,2017,observed,27.75,,
+BWA,Botswana,forest_pct,2018,observed,27.75,,
+BWA,Botswana,forest_pct,2019,observed,27.76,,
+BWA,Botswana,forest_pct,2020,observed,27.76,,
+BWA,Botswana,forest_pct,2021,observed,27.76,,
+BWA,Botswana,forest_pct,2022,observed,27.76,,
+BWA,Botswana,forest_pct,2023,observed,27.76,,
+BWA,Botswana,forest_pct,2024,observed,27.76,,
+BWA,Botswana,forest_pct,2025,projected,27.76,27.75,27.76
+BWA,Botswana,forest_pct,2026,projected,27.76,27.74,27.77
+BWA,Botswana,forest_pct,2027,projected,27.75,27.74,27.77
+BWA,Botswana,forest_pct,2028,projected,27.75,27.73,27.78
+BWA,Botswana,forest_pct,2029,projected,27.76,27.73,27.78
+BWA,Botswana,forest_pct,2030,projected,27.76,27.71,27.79
+BRA,Brazil,forest_pct,2015,observed,61.68,,
+BRA,Brazil,forest_pct,2016,observed,61.36,,
+BRA,Brazil,forest_pct,2017,observed,61.05,,
+BRA,Brazil,forest_pct,2018,observed,60.73,,
+BRA,Brazil,forest_pct,2019,observed,60.42,,
+BRA,Brazil,forest_pct,2020,observed,60.11,,
+BRA,Brazil,forest_pct,2021,observed,59.72,,
+BRA,Brazil,forest_pct,2022,observed,59.33,,
+BRA,Brazil,forest_pct,2023,observed,58.94,,
+BRA,Brazil,forest_pct,2024,observed,58.55,,
+BRA,Brazil,forest_pct,2025,projected,58.15,58.07,58.24
+BRA,Brazil,forest_pct,2026,projected,57.76,57.64,57.94
+BRA,Brazil,forest_pct,2027,projected,57.37,57.21,57.79
+BRA,Brazil,forest_pct,2028,projected,57.01,56.72,57.65
+BRA,Brazil,forest_pct,2029,projected,56.64,56.29,57.6
+BRA,Brazil,forest_pct,2030,projected,56.29,55.81,57.64
+VGB,British Virgin Islands,forest_pct,2015,observed,66.47,,
+VGB,British Virgin Islands,forest_pct,2016,observed,66.47,,
+VGB,British Virgin Islands,forest_pct,2017,observed,66.47,,
+VGB,British Virgin Islands,forest_pct,2018,observed,66.47,,
+VGB,British Virgin Islands,forest_pct,2019,observed,66.47,,
+VGB,British Virgin Islands,forest_pct,2020,observed,66.47,,
+VGB,British Virgin Islands,forest_pct,2021,observed,66.47,,
+VGB,British Virgin Islands,forest_pct,2022,observed,66.03,,
+VGB,British Virgin Islands,forest_pct,2023,observed,66.03,,
+VGB,British Virgin Islands,forest_pct,2024,observed,66.03,,
+VGB,British Virgin Islands,forest_pct,2025,projected,66.01,65.96,66.11
+VGB,British Virgin Islands,forest_pct,2026,projected,66.0,65.92,66.24
+VGB,British Virgin Islands,forest_pct,2027,projected,65.98,65.87,66.32
+VGB,British Virgin Islands,forest_pct,2028,projected,66.02,65.84,66.51
+VGB,British Virgin Islands,forest_pct,2029,projected,66.01,65.79,66.64
+VGB,British Virgin Islands,forest_pct,2030,projected,66.01,65.73,66.85
+BRN,Brunei Darussalam,forest_pct,2015,observed,72.11,,
+BRN,Brunei Darussalam,forest_pct,2016,observed,72.11,,
+BRN,Brunei Darussalam,forest_pct,2017,observed,72.11,,
+BRN,Brunei Darussalam,forest_pct,2018,observed,72.11,,
+BRN,Brunei Darussalam,forest_pct,2019,observed,72.11,,
+BRN,Brunei Darussalam,forest_pct,2020,observed,72.11,,
+BRN,Brunei Darussalam,forest_pct,2021,observed,72.11,,
+BRN,Brunei Darussalam,forest_pct,2022,observed,72.11,,
+BRN,Brunei Darussalam,forest_pct,2023,observed,72.11,,
+BRN,Brunei Darussalam,forest_pct,2024,observed,72.11,,
+BRN,Brunei Darussalam,forest_pct,2025,projected,72.11,72.1,72.11
+BRN,Brunei Darussalam,forest_pct,2026,projected,72.11,72.1,72.12
+BRN,Brunei Darussalam,forest_pct,2027,projected,72.11,72.09,72.12
+BRN,Brunei Darussalam,forest_pct,2028,projected,72.11,72.09,72.13
+BRN,Brunei Darussalam,forest_pct,2029,projected,72.11,72.08,72.13
+BRN,Brunei Darussalam,forest_pct,2030,projected,72.11,72.07,72.14
+BGR,Bulgaria,forest_pct,2015,observed,35.31,,
+BGR,Bulgaria,forest_pct,2016,observed,35.42,,
+BGR,Bulgaria,forest_pct,2017,observed,35.54,,
+BGR,Bulgaria,forest_pct,2018,observed,35.66,,
+BGR,Bulgaria,forest_pct,2019,observed,35.77,,
+BGR,Bulgaria,forest_pct,2020,observed,35.89,,
+BGR,Bulgaria,forest_pct,2021,observed,36.0,,
+BGR,Bulgaria,forest_pct,2022,observed,36.12,,
+BGR,Bulgaria,forest_pct,2023,observed,36.24,,
+BGR,Bulgaria,forest_pct,2024,observed,36.35,,
+BGR,Bulgaria,forest_pct,2025,projected,36.47,36.44,36.5
+BGR,Bulgaria,forest_pct,2026,projected,36.58,36.52,36.64
+BGR,Bulgaria,forest_pct,2027,projected,36.69,36.57,36.79
+BGR,Bulgaria,forest_pct,2028,projected,36.79,36.61,36.98
+BGR,Bulgaria,forest_pct,2029,projected,36.9,36.63,37.16
+BGR,Bulgaria,forest_pct,2030,projected,37.0,36.66,37.32
+BFA,Burkina Faso,forest_pct,2015,observed,16.21,,
+BFA,Burkina Faso,forest_pct,2016,observed,15.77,,
+BFA,Burkina Faso,forest_pct,2017,observed,15.34,,
+BFA,Burkina Faso,forest_pct,2018,observed,14.9,,
+BFA,Burkina Faso,forest_pct,2019,observed,14.46,,
+BFA,Burkina Faso,forest_pct,2020,observed,14.02,,
+BFA,Burkina Faso,forest_pct,2021,observed,13.58,,
+BFA,Burkina Faso,forest_pct,2022,observed,13.15,,
+BFA,Burkina Faso,forest_pct,2023,observed,12.71,,
+BFA,Burkina Faso,forest_pct,2024,observed,12.27,,
+BFA,Burkina Faso,forest_pct,2025,projected,11.83,11.75,11.92
+BFA,Burkina Faso,forest_pct,2026,projected,11.38,11.28,11.55
+BFA,Burkina Faso,forest_pct,2027,projected,10.94,10.78,11.18
+BFA,Burkina Faso,forest_pct,2028,projected,10.51,10.27,10.92
+BFA,Burkina Faso,forest_pct,2029,projected,10.09,9.75,10.71
+BFA,Burkina Faso,forest_pct,2030,projected,9.68,9.24,10.48
+BDI,Burundi,forest_pct,2015,observed,10.89,,
+BDI,Burundi,forest_pct,2016,observed,10.89,,
+BDI,Burundi,forest_pct,2017,observed,10.89,,
+BDI,Burundi,forest_pct,2018,observed,10.89,,
+BDI,Burundi,forest_pct,2019,observed,10.89,,
+BDI,Burundi,forest_pct,2020,observed,10.89,,
+BDI,Burundi,forest_pct,2021,observed,10.89,,
+BDI,Burundi,forest_pct,2022,observed,10.89,,
+BDI,Burundi,forest_pct,2023,observed,10.89,,
+BDI,Burundi,forest_pct,2024,observed,10.89,,
+BDI,Burundi,forest_pct,2025,projected,10.89,10.88,10.9
+BDI,Burundi,forest_pct,2026,projected,10.89,10.88,10.9
+BDI,Burundi,forest_pct,2027,projected,10.89,10.87,10.91
+BDI,Burundi,forest_pct,2028,projected,10.89,10.86,10.91
+BDI,Burundi,forest_pct,2029,projected,10.89,10.86,10.92
+BDI,Burundi,forest_pct,2030,projected,10.89,10.86,10.93
+CPV,Cabo Verde,forest_pct,2015,observed,11.13,,
+CPV,Cabo Verde,forest_pct,2016,observed,11.29,,
+CPV,Cabo Verde,forest_pct,2017,observed,11.44,,
+CPV,Cabo Verde,forest_pct,2018,observed,11.59,,
+CPV,Cabo Verde,forest_pct,2019,observed,11.75,,
+CPV,Cabo Verde,forest_pct,2020,observed,11.9,,
+CPV,Cabo Verde,forest_pct,2021,observed,12.05,,
+CPV,Cabo Verde,forest_pct,2022,observed,12.21,,
+CPV,Cabo Verde,forest_pct,2023,observed,12.36,,
+CPV,Cabo Verde,forest_pct,2024,observed,12.52,,
+CPV,Cabo Verde,forest_pct,2025,projected,12.66,12.62,12.7
+CPV,Cabo Verde,forest_pct,2026,projected,12.81,12.72,12.88
+CPV,Cabo Verde,forest_pct,2027,projected,12.95,12.8,13.07
+CPV,Cabo Verde,forest_pct,2028,projected,13.07,12.85,13.26
+CPV,Cabo Verde,forest_pct,2029,projected,13.22,12.89,13.48
+CPV,Cabo Verde,forest_pct,2030,projected,13.33,12.96,13.69
+KHM,Cambodia,forest_pct,2015,observed,50.12,,
+KHM,Cambodia,forest_pct,2016,observed,49.02,,
+KHM,Cambodia,forest_pct,2017,observed,47.92,,
+KHM,Cambodia,forest_pct,2018,observed,46.82,,
+KHM,Cambodia,forest_pct,2019,observed,45.72,,
+KHM,Cambodia,forest_pct,2020,observed,44.62,,
+KHM,Cambodia,forest_pct,2021,observed,42.87,,
+KHM,Cambodia,forest_pct,2022,observed,41.12,,
+KHM,Cambodia,forest_pct,2023,observed,39.38,,
+KHM,Cambodia,forest_pct,2024,observed,37.63,,
+KHM,Cambodia,forest_pct,2025,projected,35.92,35.53,36.3
+KHM,Cambodia,forest_pct,2026,projected,34.17,33.57,35.04
+KHM,Cambodia,forest_pct,2027,projected,32.38,31.3,33.71
+KHM,Cambodia,forest_pct,2028,projected,30.86,28.98,32.84
+KHM,Cambodia,forest_pct,2029,projected,29.28,26.72,31.97
+KHM,Cambodia,forest_pct,2030,projected,27.74,24.28,31.45
+CMR,Cameroon,forest_pct,2015,observed,43.62,,
+CMR,Cameroon,forest_pct,2016,observed,43.24,,
+CMR,Cameroon,forest_pct,2017,observed,42.87,,
+CMR,Cameroon,forest_pct,2018,observed,42.49,,
+CMR,Cameroon,forest_pct,2019,observed,42.11,,
+CMR,Cameroon,forest_pct,2020,observed,41.73,,
+CMR,Cameroon,forest_pct,2021,observed,41.49,,
+CMR,Cameroon,forest_pct,2022,observed,41.24,,
+CMR,Cameroon,forest_pct,2023,observed,40.99,,
+CMR,Cameroon,forest_pct,2024,observed,40.74,,
+CMR,Cameroon,forest_pct,2025,projected,40.5,40.43,40.56
+CMR,Cameroon,forest_pct,2026,projected,40.25,40.15,40.39
+CMR,Cameroon,forest_pct,2027,projected,40.01,39.88,40.24
+CMR,Cameroon,forest_pct,2028,projected,39.76,39.57,40.15
+CMR,Cameroon,forest_pct,2029,projected,39.52,39.3,40.18
+CMR,Cameroon,forest_pct,2030,projected,39.29,38.93,40.19
+CAN,Canada,forest_pct,2015,observed,41.05,,
+CAN,Canada,forest_pct,2016,observed,41.06,,
+CAN,Canada,forest_pct,2017,observed,41.08,,
+CAN,Canada,forest_pct,2018,observed,41.1,,
+CAN,Canada,forest_pct,2019,observed,41.12,,
+CAN,Canada,forest_pct,2020,observed,41.14,,
+CAN,Canada,forest_pct,2021,observed,41.97,,
+CAN,Canada,forest_pct,2022,observed,41.97,,
+CAN,Canada,forest_pct,2023,observed,41.97,,
+CAN,Canada,forest_pct,2024,observed,41.97,,
+CAN,Canada,forest_pct,2025,projected,41.96,41.87,42.04
+CAN,Canada,forest_pct,2026,projected,41.96,41.79,42.08
+CAN,Canada,forest_pct,2027,projected,41.99,41.73,42.12
+CAN,Canada,forest_pct,2028,projected,42.04,41.68,42.23
+CAN,Canada,forest_pct,2029,projected,42.04,41.64,42.26
+CAN,Canada,forest_pct,2030,projected,41.99,41.5,42.27
+CYM,Cayman Islands,forest_pct,2015,observed,53.0,,
+CYM,Cayman Islands,forest_pct,2016,observed,53.0,,
+CYM,Cayman Islands,forest_pct,2017,observed,53.0,,
+CYM,Cayman Islands,forest_pct,2018,observed,53.0,,
+CYM,Cayman Islands,forest_pct,2019,observed,53.0,,
+CYM,Cayman Islands,forest_pct,2020,observed,53.0,,
+CYM,Cayman Islands,forest_pct,2021,observed,53.0,,
+CYM,Cayman Islands,forest_pct,2022,observed,53.0,,
+CYM,Cayman Islands,forest_pct,2023,observed,53.0,,
+CYM,Cayman Islands,forest_pct,2024,observed,53.0,,
+CYM,Cayman Islands,forest_pct,2025,projected,53.0,52.99,53.01
+CYM,Cayman Islands,forest_pct,2026,projected,53.0,52.99,53.01
+CYM,Cayman Islands,forest_pct,2027,projected,53.0,52.98,53.02
+CYM,Cayman Islands,forest_pct,2028,projected,53.0,52.98,53.02
+CYM,Cayman Islands,forest_pct,2029,projected,53.0,52.98,53.03
+CYM,Cayman Islands,forest_pct,2030,projected,53.0,52.96,53.03
+CAF,Central African Republic,forest_pct,2015,observed,73.13,,
+CAF,Central African Republic,forest_pct,2016,observed,73.06,,
+CAF,Central African Republic,forest_pct,2017,observed,72.98,,
+CAF,Central African Republic,forest_pct,2018,observed,72.91,,
+CAF,Central African Republic,forest_pct,2019,observed,72.83,,
+CAF,Central African Republic,forest_pct,2020,observed,72.76,,
+CAF,Central African Republic,forest_pct,2021,observed,72.68,,
+CAF,Central African Republic,forest_pct,2022,observed,72.61,,
+CAF,Central African Republic,forest_pct,2023,observed,72.54,,
+CAF,Central African Republic,forest_pct,2024,observed,72.46,,
+CAF,Central African Republic,forest_pct,2025,projected,72.38,72.37,72.4
+CAF,Central African Republic,forest_pct,2026,projected,72.31,72.29,72.33
+CAF,Central African Republic,forest_pct,2027,projected,72.23,72.21,72.27
+CAF,Central African Republic,forest_pct,2028,projected,72.16,72.13,72.23
+CAF,Central African Republic,forest_pct,2029,projected,72.09,72.04,72.2
+CAF,Central African Republic,forest_pct,2030,projected,72.01,71.95,72.15
+TCD,Chad,forest_pct,2015,observed,3.88,,
+TCD,Chad,forest_pct,2016,observed,3.78,,
+TCD,Chad,forest_pct,2017,observed,3.68,,
+TCD,Chad,forest_pct,2018,observed,3.58,,
+TCD,Chad,forest_pct,2019,observed,3.48,,
+TCD,Chad,forest_pct,2020,observed,3.38,,
+TCD,Chad,forest_pct,2021,observed,3.27,,
+TCD,Chad,forest_pct,2022,observed,3.17,,
+TCD,Chad,forest_pct,2023,observed,3.07,,
+TCD,Chad,forest_pct,2024,observed,2.97,,
+TCD,Chad,forest_pct,2025,projected,2.87,2.85,2.88
+TCD,Chad,forest_pct,2026,projected,2.76,2.74,2.8
+TCD,Chad,forest_pct,2027,projected,2.66,2.62,2.74
+TCD,Chad,forest_pct,2028,projected,2.57,2.51,2.71
+TCD,Chad,forest_pct,2029,projected,2.46,2.4,2.67
+TCD,Chad,forest_pct,2030,projected,2.37,2.28,2.64
+CHL,Chile,forest_pct,2015,observed,24.56,,
+CHL,Chile,forest_pct,2016,observed,24.53,,
+CHL,Chile,forest_pct,2017,observed,24.53,,
+CHL,Chile,forest_pct,2018,observed,24.52,,
+CHL,Chile,forest_pct,2019,observed,24.49,,
+CHL,Chile,forest_pct,2020,observed,24.48,,
+CHL,Chile,forest_pct,2021,observed,24.47,,
+CHL,Chile,forest_pct,2022,observed,24.47,,
+CHL,Chile,forest_pct,2023,observed,24.46,,
+CHL,Chile,forest_pct,2024,observed,24.48,,
+CHL,Chile,forest_pct,2025,projected,24.5,24.49,24.5
+CHL,Chile,forest_pct,2026,projected,24.5,24.49,24.52
+CHL,Chile,forest_pct,2027,projected,24.51,24.49,24.54
+CHL,Chile,forest_pct,2028,projected,24.52,24.5,24.58
+CHL,Chile,forest_pct,2029,projected,24.53,24.5,24.61
+CHL,Chile,forest_pct,2030,projected,24.54,24.49,24.66
+CHN,China,forest_pct,2015,observed,22.4,,
+CHN,China,forest_pct,2016,observed,22.59,,
+CHN,China,forest_pct,2017,observed,22.77,,
+CHN,China,forest_pct,2018,observed,22.96,,
+CHN,China,forest_pct,2019,observed,23.15,,
+CHN,China,forest_pct,2020,observed,23.34,,
+CHN,China,forest_pct,2021,observed,23.51,,
+CHN,China,forest_pct,2022,observed,23.68,,
+CHN,China,forest_pct,2023,observed,23.85,,
+CHN,China,forest_pct,2024,observed,24.02,,
+CHN,China,forest_pct,2025,projected,24.2,24.14,24.25
+CHN,China,forest_pct,2026,projected,24.36,24.25,24.48
+CHN,China,forest_pct,2027,projected,24.52,24.36,24.69
+CHN,China,forest_pct,2028,projected,24.68,24.42,25.0
+CHN,China,forest_pct,2029,projected,24.84,24.48,25.33
+CHN,China,forest_pct,2030,projected,24.99,24.5,25.73
+COL,Colombia,forest_pct,2015,observed,54.95,,
+COL,Colombia,forest_pct,2016,observed,54.8,,
+COL,Colombia,forest_pct,2017,observed,54.64,,
+COL,Colombia,forest_pct,2018,observed,54.49,,
+COL,Colombia,forest_pct,2019,observed,54.34,,
+COL,Colombia,forest_pct,2020,observed,54.19,,
+COL,Colombia,forest_pct,2021,observed,54.07,,
+COL,Colombia,forest_pct,2022,observed,53.95,,
+COL,Colombia,forest_pct,2023,observed,53.83,,
+COL,Colombia,forest_pct,2024,observed,53.71,,
+COL,Colombia,forest_pct,2025,projected,53.59,53.57,53.62
+COL,Colombia,forest_pct,2026,projected,53.47,53.43,53.52
+COL,Colombia,forest_pct,2027,projected,53.35,53.3,53.48
+COL,Colombia,forest_pct,2028,projected,53.23,53.17,53.44
+COL,Colombia,forest_pct,2029,projected,53.12,53.02,53.47
+COL,Colombia,forest_pct,2030,projected,53.0,52.88,53.45
+COM,Comoros,forest_pct,2015,observed,18.57,,
+COM,Comoros,forest_pct,2016,observed,18.39,,
+COM,Comoros,forest_pct,2017,observed,18.21,,
+COM,Comoros,forest_pct,2018,observed,18.03,,
+COM,Comoros,forest_pct,2019,observed,17.85,,
+COM,Comoros,forest_pct,2020,observed,17.66,,
+COM,Comoros,forest_pct,2021,observed,17.72,,
+COM,Comoros,forest_pct,2022,observed,17.77,,
+COM,Comoros,forest_pct,2023,observed,17.82,,
+COM,Comoros,forest_pct,2024,observed,17.79,,
+COM,Comoros,forest_pct,2025,projected,17.8,17.76,17.82
+COM,Comoros,forest_pct,2026,projected,17.81,17.76,17.85
+COM,Comoros,forest_pct,2027,projected,17.81,17.74,17.86
+COM,Comoros,forest_pct,2028,projected,17.8,17.72,17.87
+COM,Comoros,forest_pct,2029,projected,17.8,17.71,17.89
+COM,Comoros,forest_pct,2030,projected,17.81,17.69,17.93
+COD,"Congo, Dem. Rep.",forest_pct,2015,observed,62.64,,
+COD,"Congo, Dem. Rep.",forest_pct,2016,observed,62.52,,
+COD,"Congo, Dem. Rep.",forest_pct,2017,observed,62.39,,
+COD,"Congo, Dem. Rep.",forest_pct,2018,observed,62.27,,
+COD,"Congo, Dem. Rep.",forest_pct,2019,observed,62.15,,
+COD,"Congo, Dem. Rep.",forest_pct,2020,observed,62.02,,
+COD,"Congo, Dem. Rep.",forest_pct,2021,observed,61.9,,
+COD,"Congo, Dem. Rep.",forest_pct,2022,observed,61.77,,
+COD,"Congo, Dem. Rep.",forest_pct,2023,observed,61.65,,
+COD,"Congo, Dem. Rep.",forest_pct,2024,observed,61.52,,
+COD,"Congo, Dem. Rep.",forest_pct,2025,projected,61.4,61.38,61.42
+COD,"Congo, Dem. Rep.",forest_pct,2026,projected,61.27,61.24,61.31
+COD,"Congo, Dem. Rep.",forest_pct,2027,projected,61.14,61.1,61.22
+COD,"Congo, Dem. Rep.",forest_pct,2028,projected,61.02,60.98,61.12
+COD,"Congo, Dem. Rep.",forest_pct,2029,projected,60.9,60.83,61.06
+COD,"Congo, Dem. Rep.",forest_pct,2030,projected,60.78,60.69,61.06
+COG,"Congo, Rep.",forest_pct,2015,observed,64.17,,
+COG,"Congo, Rep.",forest_pct,2016,observed,64.09,,
+COG,"Congo, Rep.",forest_pct,2017,observed,64.02,,
+COG,"Congo, Rep.",forest_pct,2018,observed,63.94,,
+COG,"Congo, Rep.",forest_pct,2019,observed,63.86,,
+COG,"Congo, Rep.",forest_pct,2020,observed,63.79,,
+COG,"Congo, Rep.",forest_pct,2021,observed,63.83,,
+COG,"Congo, Rep.",forest_pct,2022,observed,63.87,,
+COG,"Congo, Rep.",forest_pct,2023,observed,63.91,,
+COG,"Congo, Rep.",forest_pct,2024,observed,63.95,,
+COG,"Congo, Rep.",forest_pct,2025,projected,63.99,63.97,64.01
+COG,"Congo, Rep.",forest_pct,2026,projected,64.04,64.0,64.07
+COG,"Congo, Rep.",forest_pct,2027,projected,64.06,64.01,64.12
+COG,"Congo, Rep.",forest_pct,2028,projected,64.09,64.02,64.21
+COG,"Congo, Rep.",forest_pct,2029,projected,64.12,64.02,64.32
+COG,"Congo, Rep.",forest_pct,2030,projected,64.14,64.02,64.48
+CRI,Costa Rica,forest_pct,2015,observed,57.86,,
+CRI,Costa Rica,forest_pct,2016,observed,57.93,,
+CRI,Costa Rica,forest_pct,2017,observed,58.0,,
+CRI,Costa Rica,forest_pct,2018,observed,58.07,,
+CRI,Costa Rica,forest_pct,2019,observed,58.14,,
+CRI,Costa Rica,forest_pct,2020,observed,58.21,,
+CRI,Costa Rica,forest_pct,2021,observed,58.85,,
+CRI,Costa Rica,forest_pct,2022,observed,58.92,,
+CRI,Costa Rica,forest_pct,2023,observed,58.99,,
+CRI,Costa Rica,forest_pct,2024,observed,59.06,,
+CRI,Costa Rica,forest_pct,2025,projected,59.12,59.0,59.19
+CRI,Costa Rica,forest_pct,2026,projected,59.17,58.93,59.29
+CRI,Costa Rica,forest_pct,2027,projected,59.23,58.97,59.41
+CRI,Costa Rica,forest_pct,2028,projected,59.31,58.95,59.56
+CRI,Costa Rica,forest_pct,2029,projected,59.35,58.84,59.68
+CRI,Costa Rica,forest_pct,2030,projected,59.38,58.77,59.69
+CIV,Cote d'Ivoire,forest_pct,2015,observed,13.99,,
+CIV,Cote d'Ivoire,forest_pct,2016,observed,13.82,,
+CIV,Cote d'Ivoire,forest_pct,2017,observed,13.65,,
+CIV,Cote d'Ivoire,forest_pct,2018,observed,13.48,,
+CIV,Cote d'Ivoire,forest_pct,2019,observed,13.31,,
+CIV,Cote d'Ivoire,forest_pct,2020,observed,13.14,,
+CIV,Cote d'Ivoire,forest_pct,2021,observed,12.88,,
+CIV,Cote d'Ivoire,forest_pct,2022,observed,12.63,,
+CIV,Cote d'Ivoire,forest_pct,2023,observed,12.38,,
+CIV,Cote d'Ivoire,forest_pct,2024,observed,12.12,,
+CIV,Cote d'Ivoire,forest_pct,2025,projected,11.87,11.82,11.98
+CIV,Cote d'Ivoire,forest_pct,2026,projected,11.62,11.53,11.87
+CIV,Cote d'Ivoire,forest_pct,2027,projected,11.38,11.23,11.77
+CIV,Cote d'Ivoire,forest_pct,2028,projected,11.16,11.0,11.81
+CIV,Cote d'Ivoire,forest_pct,2029,projected,10.95,10.7,11.84
+CIV,Cote d'Ivoire,forest_pct,2030,projected,10.73,10.45,11.84
+HRV,Croatia,forest_pct,2015,observed,34.34,,
+HRV,Croatia,forest_pct,2016,observed,34.41,,
+HRV,Croatia,forest_pct,2017,observed,34.47,,
+HRV,Croatia,forest_pct,2018,observed,34.53,,
+HRV,Croatia,forest_pct,2019,observed,34.6,,
+HRV,Croatia,forest_pct,2020,observed,34.66,,
+HRV,Croatia,forest_pct,2021,observed,34.68,,
+HRV,Croatia,forest_pct,2022,observed,34.71,,
+HRV,Croatia,forest_pct,2023,observed,34.73,,
+HRV,Croatia,forest_pct,2024,observed,34.75,,
+HRV,Croatia,forest_pct,2025,projected,34.78,34.76,34.79
+HRV,Croatia,forest_pct,2026,projected,34.8,34.77,34.83
+HRV,Croatia,forest_pct,2027,projected,34.82,34.76,34.87
+HRV,Croatia,forest_pct,2028,projected,34.84,34.74,34.91
+HRV,Croatia,forest_pct,2029,projected,34.87,34.74,34.95
+HRV,Croatia,forest_pct,2030,projected,34.89,34.74,35.02
+CUB,Cuba,forest_pct,2015,observed,33.8,,
+CUB,Cuba,forest_pct,2016,observed,34.0,,
+CUB,Cuba,forest_pct,2017,observed,34.26,,
+CUB,Cuba,forest_pct,2018,observed,34.44,,
+CUB,Cuba,forest_pct,2019,observed,34.61,,
+CUB,Cuba,forest_pct,2020,observed,34.79,,
+CUB,Cuba,forest_pct,2021,observed,34.81,,
+CUB,Cuba,forest_pct,2022,observed,34.83,,
+CUB,Cuba,forest_pct,2023,observed,34.86,,
+CUB,Cuba,forest_pct,2024,observed,34.88,,
+CUB,Cuba,forest_pct,2025,projected,34.9,34.85,34.94
+CUB,Cuba,forest_pct,2026,projected,34.92,34.83,35.0
+CUB,Cuba,forest_pct,2027,projected,34.93,34.78,35.08
+CUB,Cuba,forest_pct,2028,projected,34.94,34.69,35.17
+CUB,Cuba,forest_pct,2029,projected,34.97,34.62,35.27
+CUB,Cuba,forest_pct,2030,projected,35.0,34.57,35.43
+CUW,Curacao,forest_pct,2015,observed,0.16,,
+CUW,Curacao,forest_pct,2016,observed,0.16,,
+CUW,Curacao,forest_pct,2017,observed,0.16,,
+CUW,Curacao,forest_pct,2018,observed,0.16,,
+CUW,Curacao,forest_pct,2019,observed,0.16,,
+CUW,Curacao,forest_pct,2020,observed,0.16,,
+CUW,Curacao,forest_pct,2021,observed,0.16,,
+CUW,Curacao,forest_pct,2022,observed,0.16,,
+CUW,Curacao,forest_pct,2023,observed,0.16,,
+CUW,Curacao,forest_pct,2024,observed,0.16,,
+CUW,Curacao,forest_pct,2025,projected,0.16,0.15,0.16
+CUW,Curacao,forest_pct,2026,projected,0.16,0.15,0.17
+CUW,Curacao,forest_pct,2027,projected,0.16,0.14,0.17
+CUW,Curacao,forest_pct,2028,projected,0.16,0.14,0.18
+CUW,Curacao,forest_pct,2029,projected,0.16,0.14,0.18
+CUW,Curacao,forest_pct,2030,projected,0.16,0.13,0.19
+CYP,Cyprus,forest_pct,2015,observed,18.69,,
+CYP,Cyprus,forest_pct,2016,observed,18.69,,
+CYP,Cyprus,forest_pct,2017,observed,18.68,,
+CYP,Cyprus,forest_pct,2018,observed,18.68,,
+CYP,Cyprus,forest_pct,2019,observed,18.68,,
+CYP,Cyprus,forest_pct,2020,observed,18.67,,
+CYP,Cyprus,forest_pct,2021,observed,18.65,,
+CYP,Cyprus,forest_pct,2022,observed,18.64,,
+CYP,Cyprus,forest_pct,2023,observed,18.62,,
+CYP,Cyprus,forest_pct,2024,observed,18.6,,
+CYP,Cyprus,forest_pct,2025,projected,18.58,18.57,18.59
+CYP,Cyprus,forest_pct,2026,projected,18.57,18.55,18.59
+CYP,Cyprus,forest_pct,2027,projected,18.55,18.53,18.58
+CYP,Cyprus,forest_pct,2028,projected,18.54,18.51,18.58
+CYP,Cyprus,forest_pct,2029,projected,18.53,18.48,18.57
+CYP,Cyprus,forest_pct,2030,projected,18.52,18.46,18.58
+CZE,Czechia,forest_pct,2015,observed,37.47,,
+CZE,Czechia,forest_pct,2016,observed,37.55,,
+CZE,Czechia,forest_pct,2017,observed,37.62,,
+CZE,Czechia,forest_pct,2018,observed,37.7,,
+CZE,Czechia,forest_pct,2019,observed,37.78,,
+CZE,Czechia,forest_pct,2020,observed,37.87,,
+CZE,Czechia,forest_pct,2021,observed,37.99,,
+CZE,Czechia,forest_pct,2022,observed,38.11,,
+CZE,Czechia,forest_pct,2023,observed,38.23,,
+CZE,Czechia,forest_pct,2024,observed,38.36,,
+CZE,Czechia,forest_pct,2025,projected,38.48,38.45,38.52
+CZE,Czechia,forest_pct,2026,projected,38.6,38.53,38.67
+CZE,Czechia,forest_pct,2027,projected,38.71,38.57,38.83
+CZE,Czechia,forest_pct,2028,projected,38.83,38.62,39.05
+CZE,Czechia,forest_pct,2029,projected,38.95,38.67,39.22
+CZE,Czechia,forest_pct,2030,projected,39.03,38.7,39.37
+DNK,Denmark,forest_pct,2015,observed,15.61,,
+DNK,Denmark,forest_pct,2016,observed,15.65,,
+DNK,Denmark,forest_pct,2017,observed,15.69,,
+DNK,Denmark,forest_pct,2018,observed,15.73,,
+DNK,Denmark,forest_pct,2019,observed,15.78,,
+DNK,Denmark,forest_pct,2020,observed,15.82,,
+DNK,Denmark,forest_pct,2021,observed,15.87,,
+DNK,Denmark,forest_pct,2022,observed,15.92,,
+DNK,Denmark,forest_pct,2023,observed,15.97,,
+DNK,Denmark,forest_pct,2024,observed,16.01,,
+DNK,Denmark,forest_pct,2025,projected,16.06,16.05,16.08
+DNK,Denmark,forest_pct,2026,projected,16.11,16.09,16.14
+DNK,Denmark,forest_pct,2027,projected,16.16,16.11,16.2
+DNK,Denmark,forest_pct,2028,projected,16.2,16.13,16.27
+DNK,Denmark,forest_pct,2029,projected,16.25,16.15,16.36
+DNK,Denmark,forest_pct,2030,projected,16.29,16.18,16.43
+DJI,Djibouti,forest_pct,2015,observed,0.24,,
+DJI,Djibouti,forest_pct,2016,observed,0.25,,
+DJI,Djibouti,forest_pct,2017,observed,0.25,,
+DJI,Djibouti,forest_pct,2018,observed,0.25,,
+DJI,Djibouti,forest_pct,2019,observed,0.25,,
+DJI,Djibouti,forest_pct,2020,observed,0.25,,
+DJI,Djibouti,forest_pct,2021,observed,0.25,,
+DJI,Djibouti,forest_pct,2022,observed,0.25,,
+DJI,Djibouti,forest_pct,2023,observed,0.25,,
+DJI,Djibouti,forest_pct,2024,observed,0.26,,
+DJI,Djibouti,forest_pct,2025,projected,0.26,0.25,0.27
+DJI,Djibouti,forest_pct,2026,projected,0.26,0.24,0.27
+DJI,Djibouti,forest_pct,2027,projected,0.26,0.24,0.27
+DJI,Djibouti,forest_pct,2028,projected,0.26,0.23,0.28
+DJI,Djibouti,forest_pct,2029,projected,0.26,0.23,0.29
+DJI,Djibouti,forest_pct,2030,projected,0.26,0.23,0.31
+DMA,Dominica,forest_pct,2015,observed,77.07,,
+DMA,Dominica,forest_pct,2016,observed,77.0,,
+DMA,Dominica,forest_pct,2017,observed,76.95,,
+DMA,Dominica,forest_pct,2018,observed,76.88,,
+DMA,Dominica,forest_pct,2019,observed,76.83,,
+DMA,Dominica,forest_pct,2020,observed,76.76,,
+DMA,Dominica,forest_pct,2021,observed,76.71,,
+DMA,Dominica,forest_pct,2022,observed,76.64,,
+DMA,Dominica,forest_pct,2023,observed,76.48,,
+DMA,Dominica,forest_pct,2024,observed,76.42,,
+DMA,Dominica,forest_pct,2025,projected,76.34,76.31,76.37
+DMA,Dominica,forest_pct,2026,projected,76.24,76.21,76.34
+DMA,Dominica,forest_pct,2027,projected,76.15,76.09,76.31
+DMA,Dominica,forest_pct,2028,projected,76.07,75.98,76.32
+DMA,Dominica,forest_pct,2029,projected,75.98,75.86,76.39
+DMA,Dominica,forest_pct,2030,projected,75.9,75.74,76.43
+DOM,Dominican Republic,forest_pct,2015,observed,45.85,,
+DOM,Dominican Republic,forest_pct,2016,observed,45.89,,
+DOM,Dominican Republic,forest_pct,2017,observed,45.93,,
+DOM,Dominican Republic,forest_pct,2018,observed,45.96,,
+DOM,Dominican Republic,forest_pct,2019,observed,46.11,,
+DOM,Dominican Republic,forest_pct,2020,observed,46.15,,
+DOM,Dominican Republic,forest_pct,2021,observed,46.29,,
+DOM,Dominican Republic,forest_pct,2022,observed,46.42,,
+DOM,Dominican Republic,forest_pct,2023,observed,46.56,,
+DOM,Dominican Republic,forest_pct,2024,observed,46.7,,
+DOM,Dominican Republic,forest_pct,2025,projected,46.84,46.8,46.87
+DOM,Dominican Republic,forest_pct,2026,projected,46.97,46.89,47.05
+DOM,Dominican Republic,forest_pct,2027,projected,47.09,46.91,47.24
+DOM,Dominican Republic,forest_pct,2028,projected,47.2,46.94,47.42
+DOM,Dominican Republic,forest_pct,2029,projected,47.32,46.95,47.62
+DOM,Dominican Republic,forest_pct,2030,projected,47.41,46.93,47.8
+ECU,Ecuador,forest_pct,2015,observed,51.62,,
+ECU,Ecuador,forest_pct,2016,observed,51.33,,
+ECU,Ecuador,forest_pct,2017,observed,51.04,,
+ECU,Ecuador,forest_pct,2018,observed,50.75,,
+ECU,Ecuador,forest_pct,2019,observed,50.46,,
+ECU,Ecuador,forest_pct,2020,observed,50.17,,
+ECU,Ecuador,forest_pct,2021,observed,50.05,,
+ECU,Ecuador,forest_pct,2022,observed,49.93,,
+ECU,Ecuador,forest_pct,2023,observed,49.81,,
+ECU,Ecuador,forest_pct,2024,observed,49.69,,
+ECU,Ecuador,forest_pct,2025,projected,49.57,49.53,49.62
+ECU,Ecuador,forest_pct,2026,projected,49.46,49.4,49.55
+ECU,Ecuador,forest_pct,2027,projected,49.34,49.25,49.48
+ECU,Ecuador,forest_pct,2028,projected,49.25,49.1,49.45
+ECU,Ecuador,forest_pct,2029,projected,49.15,48.96,49.51
+ECU,Ecuador,forest_pct,2030,projected,49.04,48.79,49.58
+EGY,"Egypt, Arab Rep.",forest_pct,2015,observed,0.0,,
+EGY,"Egypt, Arab Rep.",forest_pct,2016,observed,0.0,,
+EGY,"Egypt, Arab Rep.",forest_pct,2017,observed,0.0,,
+EGY,"Egypt, Arab Rep.",forest_pct,2018,observed,0.0,,
+EGY,"Egypt, Arab Rep.",forest_pct,2019,observed,0.0,,
+EGY,"Egypt, Arab Rep.",forest_pct,2020,observed,0.0,,
+EGY,"Egypt, Arab Rep.",forest_pct,2021,observed,0.0,,
+EGY,"Egypt, Arab Rep.",forest_pct,2022,observed,0.0,,
+EGY,"Egypt, Arab Rep.",forest_pct,2023,observed,0.0,,
+EGY,"Egypt, Arab Rep.",forest_pct,2024,observed,0.0,,
+EGY,"Egypt, Arab Rep.",forest_pct,2025,projected,0.0,0.0,0.01
+EGY,"Egypt, Arab Rep.",forest_pct,2026,projected,0.01,0.0,0.02
+EGY,"Egypt, Arab Rep.",forest_pct,2027,projected,0.0,0.0,0.02
+EGY,"Egypt, Arab Rep.",forest_pct,2028,projected,0.0,0.0,0.02
+EGY,"Egypt, Arab Rep.",forest_pct,2029,projected,0.0,0.0,0.03
+EGY,"Egypt, Arab Rep.",forest_pct,2030,projected,0.01,0.0,0.04
+SLV,El Salvador,forest_pct,2015,observed,32.65,,
+SLV,El Salvador,forest_pct,2016,observed,32.69,,
+SLV,El Salvador,forest_pct,2017,observed,32.73,,
+SLV,El Salvador,forest_pct,2018,observed,32.77,,
+SLV,El Salvador,forest_pct,2019,observed,32.81,,
+SLV,El Salvador,forest_pct,2020,observed,32.85,,
+SLV,El Salvador,forest_pct,2021,observed,32.89,,
+SLV,El Salvador,forest_pct,2022,observed,32.93,,
+SLV,El Salvador,forest_pct,2023,observed,32.97,,
+SLV,El Salvador,forest_pct,2024,observed,33.01,,
+SLV,El Salvador,forest_pct,2025,projected,33.05,33.04,33.06
+SLV,El Salvador,forest_pct,2026,projected,33.09,33.07,33.11
+SLV,El Salvador,forest_pct,2027,projected,33.13,33.09,33.16
+SLV,El Salvador,forest_pct,2028,projected,33.17,33.1,33.22
+SLV,El Salvador,forest_pct,2029,projected,33.2,33.11,33.28
+SLV,El Salvador,forest_pct,2030,projected,33.24,33.12,33.36
+GNQ,Equatorial Guinea,forest_pct,2015,observed,88.78,,
+GNQ,Equatorial Guinea,forest_pct,2016,observed,88.48,,
+GNQ,Equatorial Guinea,forest_pct,2017,observed,88.18,,
+GNQ,Equatorial Guinea,forest_pct,2018,observed,87.88,,
+GNQ,Equatorial Guinea,forest_pct,2019,observed,87.59,,
+GNQ,Equatorial Guinea,forest_pct,2020,observed,87.29,,
+GNQ,Equatorial Guinea,forest_pct,2021,observed,86.99,,
+GNQ,Equatorial Guinea,forest_pct,2022,observed,86.69,,
+GNQ,Equatorial Guinea,forest_pct,2023,observed,86.39,,
+GNQ,Equatorial Guinea,forest_pct,2024,observed,86.09,,
+GNQ,Equatorial Guinea,forest_pct,2025,projected,85.8,85.74,85.85
+GNQ,Equatorial Guinea,forest_pct,2026,projected,85.5,85.42,85.59
+GNQ,Equatorial Guinea,forest_pct,2027,projected,85.2,85.08,85.36
+GNQ,Equatorial Guinea,forest_pct,2028,projected,84.91,84.75,85.13
+GNQ,Equatorial Guinea,forest_pct,2029,projected,84.62,84.41,84.9
+GNQ,Equatorial Guinea,forest_pct,2030,projected,84.34,84.02,84.71
+ERI,Eritrea,forest_pct,2015,observed,12.43,,
+ERI,Eritrea,forest_pct,2016,observed,12.38,,
+ERI,Eritrea,forest_pct,2017,observed,12.33,,
+ERI,Eritrea,forest_pct,2018,observed,12.28,,
+ERI,Eritrea,forest_pct,2019,observed,12.23,,
+ERI,Eritrea,forest_pct,2020,observed,12.18,,
+ERI,Eritrea,forest_pct,2021,observed,12.14,,
+ERI,Eritrea,forest_pct,2022,observed,12.09,,
+ERI,Eritrea,forest_pct,2023,observed,12.04,,
+ERI,Eritrea,forest_pct,2024,observed,11.99,,
+ERI,Eritrea,forest_pct,2025,projected,11.94,11.93,11.95
+ERI,Eritrea,forest_pct,2026,projected,11.89,11.88,11.91
+ERI,Eritrea,forest_pct,2027,projected,11.84,11.82,11.91
+ERI,Eritrea,forest_pct,2028,projected,11.79,11.77,11.91
+ERI,Eritrea,forest_pct,2029,projected,11.74,11.71,11.91
+ERI,Eritrea,forest_pct,2030,projected,11.69,11.66,11.93
+EST,Estonia,forest_pct,2015,observed,55.7,,
+EST,Estonia,forest_pct,2016,observed,55.81,,
+EST,Estonia,forest_pct,2017,observed,56.85,,
+EST,Estonia,forest_pct,2018,observed,56.96,,
+EST,Estonia,forest_pct,2019,observed,57.06,,
+EST,Estonia,forest_pct,2020,observed,57.17,,
+EST,Estonia,forest_pct,2021,observed,57.18,,
+EST,Estonia,forest_pct,2022,observed,57.22,,
+EST,Estonia,forest_pct,2023,observed,57.23,,
+EST,Estonia,forest_pct,2024,observed,57.25,,
+EST,Estonia,forest_pct,2025,projected,57.27,57.14,57.35
+EST,Estonia,forest_pct,2026,projected,57.26,57.06,57.43
+EST,Estonia,forest_pct,2027,projected,57.31,56.98,57.57
+EST,Estonia,forest_pct,2028,projected,57.34,56.81,57.69
+EST,Estonia,forest_pct,2029,projected,57.32,56.67,57.83
+EST,Estonia,forest_pct,2030,projected,57.41,56.52,58.0
+SWZ,Eswatini,forest_pct,2015,observed,26.05,,
+SWZ,Eswatini,forest_pct,2016,observed,25.96,,
+SWZ,Eswatini,forest_pct,2017,observed,25.88,,
+SWZ,Eswatini,forest_pct,2018,observed,25.79,,
+SWZ,Eswatini,forest_pct,2019,observed,25.7,,
+SWZ,Eswatini,forest_pct,2020,observed,25.61,,
+SWZ,Eswatini,forest_pct,2021,observed,25.53,,
+SWZ,Eswatini,forest_pct,2022,observed,25.44,,
+SWZ,Eswatini,forest_pct,2023,observed,25.35,,
+SWZ,Eswatini,forest_pct,2024,observed,25.27,,
+SWZ,Eswatini,forest_pct,2025,projected,25.18,25.17,25.19
+SWZ,Eswatini,forest_pct,2026,projected,25.09,25.07,25.14
+SWZ,Eswatini,forest_pct,2027,projected,25.0,24.97,25.11
+SWZ,Eswatini,forest_pct,2028,projected,24.92,24.88,25.11
+SWZ,Eswatini,forest_pct,2029,projected,24.84,24.79,25.08
+SWZ,Eswatini,forest_pct,2030,projected,24.76,24.68,25.06
+ETH,Ethiopia,forest_pct,2015,observed,23.85,,
+ETH,Ethiopia,forest_pct,2016,observed,23.85,,
+ETH,Ethiopia,forest_pct,2017,observed,23.85,,
+ETH,Ethiopia,forest_pct,2018,observed,23.84,,
+ETH,Ethiopia,forest_pct,2019,observed,23.84,,
+ETH,Ethiopia,forest_pct,2020,observed,23.84,,
+ETH,Ethiopia,forest_pct,2021,observed,23.84,,
+ETH,Ethiopia,forest_pct,2022,observed,23.84,,
+ETH,Ethiopia,forest_pct,2023,observed,23.84,,
+ETH,Ethiopia,forest_pct,2024,observed,23.84,,
+ETH,Ethiopia,forest_pct,2025,projected,23.84,23.83,23.85
+ETH,Ethiopia,forest_pct,2026,projected,23.84,23.83,23.85
+ETH,Ethiopia,forest_pct,2027,projected,23.84,23.82,23.85
+ETH,Ethiopia,forest_pct,2028,projected,23.84,23.81,23.86
+ETH,Ethiopia,forest_pct,2029,projected,23.84,23.81,23.86
+ETH,Ethiopia,forest_pct,2030,projected,23.84,23.8,23.88
+FRO,Faroe Islands,forest_pct,2015,observed,0.06,,
+FRO,Faroe Islands,forest_pct,2016,observed,0.06,,
+FRO,Faroe Islands,forest_pct,2017,observed,0.06,,
+FRO,Faroe Islands,forest_pct,2018,observed,0.06,,
+FRO,Faroe Islands,forest_pct,2019,observed,0.06,,
+FRO,Faroe Islands,forest_pct,2020,observed,0.06,,
+FRO,Faroe Islands,forest_pct,2021,observed,0.06,,
+FRO,Faroe Islands,forest_pct,2022,observed,0.06,,
+FRO,Faroe Islands,forest_pct,2023,observed,0.06,,
+FRO,Faroe Islands,forest_pct,2024,observed,0.06,,
+FRO,Faroe Islands,forest_pct,2025,projected,0.06,0.05,0.07
+FRO,Faroe Islands,forest_pct,2026,projected,0.06,0.05,0.07
+FRO,Faroe Islands,forest_pct,2027,projected,0.06,0.04,0.07
+FRO,Faroe Islands,forest_pct,2028,projected,0.06,0.04,0.08
+FRO,Faroe Islands,forest_pct,2029,projected,0.06,0.03,0.09
+FRO,Faroe Islands,forest_pct,2030,projected,0.06,0.03,0.09
+FJI,Fiji,forest_pct,2015,observed,59.68,,
+FJI,Fiji,forest_pct,2016,observed,59.93,,
+FJI,Fiji,forest_pct,2017,observed,60.18,,
+FJI,Fiji,forest_pct,2018,observed,60.44,,
+FJI,Fiji,forest_pct,2019,observed,60.69,,
+FJI,Fiji,forest_pct,2020,observed,60.94,,
+FJI,Fiji,forest_pct,2021,observed,61.2,,
+FJI,Fiji,forest_pct,2022,observed,61.45,,
+FJI,Fiji,forest_pct,2023,observed,61.7,,
+FJI,Fiji,forest_pct,2024,observed,61.74,,
+FJI,Fiji,forest_pct,2025,projected,61.85,61.76,61.91
+FJI,Fiji,forest_pct,2026,projected,61.98,61.76,62.08
+FJI,Fiji,forest_pct,2027,projected,62.06,61.71,62.24
+FJI,Fiji,forest_pct,2028,projected,62.19,61.65,62.41
+FJI,Fiji,forest_pct,2029,projected,62.3,61.63,62.62
+FJI,Fiji,forest_pct,2030,projected,62.37,61.62,62.82
+FIN,Finland,forest_pct,2015,observed,73.74,,
+FIN,Finland,forest_pct,2016,observed,73.82,,
+FIN,Finland,forest_pct,2017,observed,73.91,,
+FIN,Finland,forest_pct,2018,observed,74.0,,
+FIN,Finland,forest_pct,2019,observed,74.08,,
+FIN,Finland,forest_pct,2020,observed,74.17,,
+FIN,Finland,forest_pct,2021,observed,74.17,,
+FIN,Finland,forest_pct,2022,observed,74.17,,
+FIN,Finland,forest_pct,2023,observed,74.16,,
+FIN,Finland,forest_pct,2024,observed,74.15,,
+FIN,Finland,forest_pct,2025,projected,74.15,74.12,74.17
+FIN,Finland,forest_pct,2026,projected,74.14,74.08,74.19
+FIN,Finland,forest_pct,2027,projected,74.13,74.03,74.2
+FIN,Finland,forest_pct,2028,projected,74.12,73.94,74.24
+FIN,Finland,forest_pct,2029,projected,74.13,73.9,74.29
+FIN,Finland,forest_pct,2030,projected,74.14,73.85,74.34
+FRA,France,forest_pct,2015,observed,31.24,,
+FRA,France,forest_pct,2016,observed,31.43,,
+FRA,France,forest_pct,2017,observed,31.62,,
+FRA,France,forest_pct,2018,observed,31.81,,
+FRA,France,forest_pct,2019,observed,32.0,,
+FRA,France,forest_pct,2020,observed,32.19,,
+FRA,France,forest_pct,2021,observed,32.35,,
+FRA,France,forest_pct,2022,observed,32.52,,
+FRA,France,forest_pct,2023,observed,32.69,,
+FRA,France,forest_pct,2024,observed,32.85,,
+FRA,France,forest_pct,2025,projected,33.01,32.97,33.06
+FRA,France,forest_pct,2026,projected,33.17,33.06,33.24
+FRA,France,forest_pct,2027,projected,33.32,33.09,33.44
+FRA,France,forest_pct,2028,projected,33.45,33.12,33.64
+FRA,France,forest_pct,2029,projected,33.61,33.16,33.87
+FRA,France,forest_pct,2030,projected,33.74,33.21,34.1
+PYF,French Polynesia,forest_pct,2015,observed,43.06,,
+PYF,French Polynesia,forest_pct,2016,observed,43.06,,
+PYF,French Polynesia,forest_pct,2017,observed,43.06,,
+PYF,French Polynesia,forest_pct,2018,observed,43.06,,
+PYF,French Polynesia,forest_pct,2019,observed,43.06,,
+PYF,French Polynesia,forest_pct,2020,observed,43.06,,
+PYF,French Polynesia,forest_pct,2021,observed,43.06,,
+PYF,French Polynesia,forest_pct,2022,observed,43.06,,
+PYF,French Polynesia,forest_pct,2023,observed,43.06,,
+PYF,French Polynesia,forest_pct,2024,observed,42.45,,
+PYF,French Polynesia,forest_pct,2025,projected,42.0,41.38,42.15
+PYF,French Polynesia,forest_pct,2026,projected,41.59,40.07,41.89
+PYF,French Polynesia,forest_pct,2027,projected,41.21,39.35,41.69
+PYF,French Polynesia,forest_pct,2028,projected,40.98,38.27,41.64
+PYF,French Polynesia,forest_pct,2029,projected,40.77,37.53,41.69
+PYF,French Polynesia,forest_pct,2030,projected,40.58,36.68,41.58
+GAB,Gabon,forest_pct,2015,observed,91.68,,
+GAB,Gabon,forest_pct,2016,observed,91.65,,
+GAB,Gabon,forest_pct,2017,observed,91.63,,
+GAB,Gabon,forest_pct,2018,observed,91.6,,
+GAB,Gabon,forest_pct,2019,observed,91.57,,
+GAB,Gabon,forest_pct,2020,observed,91.55,,
+GAB,Gabon,forest_pct,2021,observed,91.52,,
+GAB,Gabon,forest_pct,2022,observed,91.49,,
+GAB,Gabon,forest_pct,2023,observed,91.47,,
+GAB,Gabon,forest_pct,2024,observed,91.44,,
+GAB,Gabon,forest_pct,2025,projected,91.42,91.41,91.43
+GAB,Gabon,forest_pct,2026,projected,91.39,91.38,91.41
+GAB,Gabon,forest_pct,2027,projected,91.37,91.35,91.4
+GAB,Gabon,forest_pct,2028,projected,91.35,91.32,91.39
+GAB,Gabon,forest_pct,2029,projected,91.33,91.29,91.4
+GAB,Gabon,forest_pct,2030,projected,91.31,91.26,91.41
+GMB,"Gambia, The",forest_pct,2015,observed,26.79,,
+GMB,"Gambia, The",forest_pct,2016,observed,26.21,,
+GMB,"Gambia, The",forest_pct,2017,observed,25.64,,
+GMB,"Gambia, The",forest_pct,2018,observed,25.07,,
+GMB,"Gambia, The",forest_pct,2019,observed,24.5,,
+GMB,"Gambia, The",forest_pct,2020,observed,23.93,,
+GMB,"Gambia, The",forest_pct,2021,observed,23.28,,
+GMB,"Gambia, The",forest_pct,2022,observed,22.64,,
+GMB,"Gambia, The",forest_pct,2023,observed,21.99,,
+GMB,"Gambia, The",forest_pct,2024,observed,21.34,,
+GMB,"Gambia, The",forest_pct,2025,projected,20.7,20.57,20.83
+GMB,"Gambia, The",forest_pct,2026,projected,20.02,19.86,20.36
+GMB,"Gambia, The",forest_pct,2027,projected,19.38,19.12,20.17
+GMB,"Gambia, The",forest_pct,2028,projected,18.78,18.32,20.49
+GMB,"Gambia, The",forest_pct,2029,projected,18.2,17.36,20.63
+GMB,"Gambia, The",forest_pct,2030,projected,17.61,16.45,20.62
+GEO,Georgia,forest_pct,2015,observed,44.62,,
+GEO,Georgia,forest_pct,2016,observed,44.62,,
+GEO,Georgia,forest_pct,2017,observed,44.62,,
+GEO,Georgia,forest_pct,2018,observed,44.62,,
+GEO,Georgia,forest_pct,2019,observed,44.62,,
+GEO,Georgia,forest_pct,2020,observed,44.62,,
+GEO,Georgia,forest_pct,2021,observed,44.62,,
+GEO,Georgia,forest_pct,2022,observed,44.62,,
+GEO,Georgia,forest_pct,2023,observed,44.62,,
+GEO,Georgia,forest_pct,2024,observed,44.62,,
+GEO,Georgia,forest_pct,2025,projected,44.62,44.61,44.63
+GEO,Georgia,forest_pct,2026,projected,44.62,44.61,44.63
+GEO,Georgia,forest_pct,2027,projected,44.62,44.6,44.63
+GEO,Georgia,forest_pct,2028,projected,44.62,44.6,44.64
+GEO,Georgia,forest_pct,2029,projected,44.62,44.59,44.64
+GEO,Georgia,forest_pct,2030,projected,44.62,44.59,44.66
+DEU,Germany,forest_pct,2015,observed,32.77,,
+DEU,Germany,forest_pct,2016,observed,32.74,,
+DEU,Germany,forest_pct,2017,observed,32.75,,
+DEU,Germany,forest_pct,2018,observed,32.77,,
+DEU,Germany,forest_pct,2019,observed,32.78,,
+DEU,Germany,forest_pct,2020,observed,32.79,,
+DEU,Germany,forest_pct,2021,observed,32.81,,
+DEU,Germany,forest_pct,2022,observed,32.82,,
+DEU,Germany,forest_pct,2023,observed,32.83,,
+DEU,Germany,forest_pct,2024,observed,32.84,,
+DEU,Germany,forest_pct,2025,projected,32.85,32.85,32.86
+DEU,Germany,forest_pct,2026,projected,32.87,32.85,32.88
+DEU,Germany,forest_pct,2027,projected,32.87,32.85,32.9
+DEU,Germany,forest_pct,2028,projected,32.88,32.85,32.91
+DEU,Germany,forest_pct,2029,projected,32.89,32.85,32.94
+DEU,Germany,forest_pct,2030,projected,32.89,32.85,32.96
+GHA,Ghana,forest_pct,2015,observed,29.44,,
+GHA,Ghana,forest_pct,2016,observed,29.6,,
+GHA,Ghana,forest_pct,2017,observed,29.76,,
+GHA,Ghana,forest_pct,2018,observed,29.91,,
+GHA,Ghana,forest_pct,2019,observed,30.07,,
+GHA,Ghana,forest_pct,2020,observed,30.23,,
+GHA,Ghana,forest_pct,2021,observed,30.38,,
+GHA,Ghana,forest_pct,2022,observed,30.54,,
+GHA,Ghana,forest_pct,2023,observed,30.7,,
+GHA,Ghana,forest_pct,2024,observed,30.86,,
+GHA,Ghana,forest_pct,2025,projected,31.01,30.96,31.05
+GHA,Ghana,forest_pct,2026,projected,31.16,31.08,31.23
+GHA,Ghana,forest_pct,2027,projected,31.31,31.16,31.43
+GHA,Ghana,forest_pct,2028,projected,31.45,31.2,31.68
+GHA,Ghana,forest_pct,2029,projected,31.6,31.28,31.89
+GHA,Ghana,forest_pct,2030,projected,31.73,31.34,32.09
+GRC,Greece,forest_pct,2015,observed,31.79,,
+GRC,Greece,forest_pct,2016,observed,32.82,,
+GRC,Greece,forest_pct,2017,observed,33.86,,
+GRC,Greece,forest_pct,2018,observed,34.89,,
+GRC,Greece,forest_pct,2019,observed,35.92,,
+GRC,Greece,forest_pct,2020,observed,36.95,,
+GRC,Greece,forest_pct,2021,observed,36.95,,
+GRC,Greece,forest_pct,2022,observed,36.95,,
+GRC,Greece,forest_pct,2023,observed,36.95,,
+GRC,Greece,forest_pct,2024,observed,36.95,,
+GRC,Greece,forest_pct,2025,projected,36.97,36.67,37.25
+GRC,Greece,forest_pct,2026,projected,36.99,36.48,37.61
+GRC,Greece,forest_pct,2027,projected,36.88,35.97,37.88
+GRC,Greece,forest_pct,2028,projected,36.81,35.46,38.3
+GRC,Greece,forest_pct,2029,projected,36.84,34.8,38.79
+GRC,Greece,forest_pct,2030,projected,37.04,34.55,39.53
+GRL,Greenland,forest_pct,2015,observed,0.0,,
+GRL,Greenland,forest_pct,2016,observed,0.0,,
+GRL,Greenland,forest_pct,2017,observed,0.0,,
+GRL,Greenland,forest_pct,2018,observed,0.0,,
+GRL,Greenland,forest_pct,2019,observed,0.0,,
+GRL,Greenland,forest_pct,2020,observed,0.0,,
+GRL,Greenland,forest_pct,2021,observed,0.0,,
+GRL,Greenland,forest_pct,2022,observed,0.0,,
+GRL,Greenland,forest_pct,2023,observed,0.0,,
+GRL,Greenland,forest_pct,2024,observed,0.0,,
+GRL,Greenland,forest_pct,2025,projected,0.0,0.0,0.01
+GRL,Greenland,forest_pct,2026,projected,0.0,0.0,0.01
+GRL,Greenland,forest_pct,2027,projected,0.0,0.0,0.02
+GRL,Greenland,forest_pct,2028,projected,0.0,0.0,0.03
+GRL,Greenland,forest_pct,2029,projected,0.0,0.0,0.03
+GRL,Greenland,forest_pct,2030,projected,0.0,0.0,0.05
+GRD,Grenada,forest_pct,2015,observed,52.06,,
+GRD,Grenada,forest_pct,2016,observed,52.06,,
+GRD,Grenada,forest_pct,2017,observed,52.06,,
+GRD,Grenada,forest_pct,2018,observed,52.06,,
+GRD,Grenada,forest_pct,2019,observed,52.06,,
+GRD,Grenada,forest_pct,2020,observed,52.06,,
+GRD,Grenada,forest_pct,2021,observed,52.06,,
+GRD,Grenada,forest_pct,2022,observed,52.06,,
+GRD,Grenada,forest_pct,2023,observed,51.45,,
+GRD,Grenada,forest_pct,2024,observed,51.45,,
+GRD,Grenada,forest_pct,2025,projected,51.33,51.26,51.43
+GRD,Grenada,forest_pct,2026,projected,51.16,51.01,51.35
+GRD,Grenada,forest_pct,2027,projected,51.0,50.78,51.38
+GRD,Grenada,forest_pct,2028,projected,50.89,50.59,51.43
+GRD,Grenada,forest_pct,2029,projected,50.82,50.35,51.57
+GRD,Grenada,forest_pct,2030,projected,50.71,50.1,51.59
+GUM,Guam,forest_pct,2015,observed,52.35,,
+GUM,Guam,forest_pct,2016,observed,52.35,,
+GUM,Guam,forest_pct,2017,observed,52.35,,
+GUM,Guam,forest_pct,2018,observed,52.35,,
+GUM,Guam,forest_pct,2019,observed,52.35,,
+GUM,Guam,forest_pct,2020,observed,52.35,,
+GUM,Guam,forest_pct,2021,observed,52.35,,
+GUM,Guam,forest_pct,2022,observed,52.35,,
+GUM,Guam,forest_pct,2023,observed,52.26,,
+GUM,Guam,forest_pct,2024,observed,52.26,,
+GUM,Guam,forest_pct,2025,projected,52.24,52.22,52.25
+GUM,Guam,forest_pct,2026,projected,52.21,52.18,52.24
+GUM,Guam,forest_pct,2027,projected,52.18,52.13,52.22
+GUM,Guam,forest_pct,2028,projected,52.17,52.1,52.23
+GUM,Guam,forest_pct,2029,projected,52.15,52.05,52.24
+GUM,Guam,forest_pct,2030,projected,52.13,52.01,52.23
+GTM,Guatemala,forest_pct,2015,observed,34.26,,
+GTM,Guatemala,forest_pct,2016,observed,34.13,,
+GTM,Guatemala,forest_pct,2017,observed,34.0,,
+GTM,Guatemala,forest_pct,2018,observed,33.87,,
+GTM,Guatemala,forest_pct,2019,observed,33.74,,
+GTM,Guatemala,forest_pct,2020,observed,33.61,,
+GTM,Guatemala,forest_pct,2021,observed,33.49,,
+GTM,Guatemala,forest_pct,2022,observed,33.36,,
+GTM,Guatemala,forest_pct,2023,observed,33.24,,
+GTM,Guatemala,forest_pct,2024,observed,33.12,,
+GTM,Guatemala,forest_pct,2025,projected,33.0,32.98,33.02
+GTM,Guatemala,forest_pct,2026,projected,32.87,32.84,32.9
+GTM,Guatemala,forest_pct,2027,projected,32.75,32.71,32.81
+GTM,Guatemala,forest_pct,2028,projected,32.63,32.57,32.73
+GTM,Guatemala,forest_pct,2029,projected,32.51,32.41,32.64
+GTM,Guatemala,forest_pct,2030,projected,32.39,32.26,32.58
+GIN,Guinea,forest_pct,2015,observed,22.49,,
+GIN,Guinea,forest_pct,2016,observed,22.22,,
+GIN,Guinea,forest_pct,2017,observed,21.95,,
+GIN,Guinea,forest_pct,2018,observed,21.68,,
+GIN,Guinea,forest_pct,2019,observed,21.4,,
+GIN,Guinea,forest_pct,2020,observed,21.13,,
+GIN,Guinea,forest_pct,2021,observed,20.86,,
+GIN,Guinea,forest_pct,2022,observed,20.59,,
+GIN,Guinea,forest_pct,2023,observed,20.31,,
+GIN,Guinea,forest_pct,2024,observed,20.04,,
+GIN,Guinea,forest_pct,2025,projected,19.77,19.73,19.82
+GIN,Guinea,forest_pct,2026,projected,19.49,19.42,19.57
+GIN,Guinea,forest_pct,2027,projected,19.21,19.12,19.36
+GIN,Guinea,forest_pct,2028,projected,18.95,18.79,19.18
+GIN,Guinea,forest_pct,2029,projected,18.68,18.43,19.01
+GIN,Guinea,forest_pct,2030,projected,18.41,18.09,18.83
+GNB,Guinea-Bissau,forest_pct,2015,observed,76.17,,
+GNB,Guinea-Bissau,forest_pct,2016,observed,76.02,,
+GNB,Guinea-Bissau,forest_pct,2017,observed,75.87,,
+GNB,Guinea-Bissau,forest_pct,2018,observed,75.72,,
+GNB,Guinea-Bissau,forest_pct,2019,observed,75.57,,
+GNB,Guinea-Bissau,forest_pct,2020,observed,75.42,,
+GNB,Guinea-Bissau,forest_pct,2021,observed,75.27,,
+GNB,Guinea-Bissau,forest_pct,2022,observed,75.12,,
+GNB,Guinea-Bissau,forest_pct,2023,observed,74.97,,
+GNB,Guinea-Bissau,forest_pct,2024,observed,74.82,,
+GNB,Guinea-Bissau,forest_pct,2025,projected,74.66,74.64,74.69
+GNB,Guinea-Bissau,forest_pct,2026,projected,74.51,74.47,74.54
+GNB,Guinea-Bissau,forest_pct,2027,projected,74.36,74.31,74.42
+GNB,Guinea-Bissau,forest_pct,2028,projected,74.22,74.15,74.31
+GNB,Guinea-Bissau,forest_pct,2029,projected,74.07,73.98,74.2
+GNB,Guinea-Bissau,forest_pct,2030,projected,73.93,73.81,74.15
+GUY,Guyana,forest_pct,2015,observed,93.78,,
+GUY,Guyana,forest_pct,2016,observed,93.74,,
+GUY,Guyana,forest_pct,2017,observed,93.69,,
+GUY,Guyana,forest_pct,2018,observed,93.64,,
+GUY,Guyana,forest_pct,2019,observed,93.6,,
+GUY,Guyana,forest_pct,2020,observed,87.23,,
+GUY,Guyana,forest_pct,2021,observed,87.18,,
+GUY,Guyana,forest_pct,2022,observed,87.15,,
+GUY,Guyana,forest_pct,2023,observed,87.11,,
+GUY,Guyana,forest_pct,2024,observed,87.07,,
+GUY,Guyana,forest_pct,2025,projected,87.29,86.89,87.84
+GUY,Guyana,forest_pct,2026,projected,87.42,86.63,88.59
+GUY,Guyana,forest_pct,2027,projected,87.43,86.49,89.14
+GUY,Guyana,forest_pct,2028,projected,87.69,86.23,90.35
+GUY,Guyana,forest_pct,2029,projected,87.86,85.97,91.25
+GUY,Guyana,forest_pct,2030,projected,87.62,85.06,92.08
+HTI,Haiti,forest_pct,2015,observed,13.22,,
+HTI,Haiti,forest_pct,2016,observed,13.22,,
+HTI,Haiti,forest_pct,2017,observed,13.23,,
+HTI,Haiti,forest_pct,2018,observed,13.24,,
+HTI,Haiti,forest_pct,2019,observed,13.24,,
+HTI,Haiti,forest_pct,2020,observed,13.25,,
+HTI,Haiti,forest_pct,2021,observed,13.3,,
+HTI,Haiti,forest_pct,2022,observed,13.35,,
+HTI,Haiti,forest_pct,2023,observed,13.4,,
+HTI,Haiti,forest_pct,2024,observed,13.45,,
+HTI,Haiti,forest_pct,2025,projected,13.5,13.49,13.52
+HTI,Haiti,forest_pct,2026,projected,13.56,13.52,13.6
+HTI,Haiti,forest_pct,2027,projected,13.61,13.54,13.71
+HTI,Haiti,forest_pct,2028,projected,13.65,13.56,13.84
+HTI,Haiti,forest_pct,2029,projected,13.7,13.56,13.9
+HTI,Haiti,forest_pct,2030,projected,13.74,13.56,13.98
+HND,Honduras,forest_pct,2015,observed,58.33,,
+HND,Honduras,forest_pct,2016,observed,57.59,,
+HND,Honduras,forest_pct,2017,observed,56.85,,
+HND,Honduras,forest_pct,2018,observed,56.11,,
+HND,Honduras,forest_pct,2019,observed,55.37,,
+HND,Honduras,forest_pct,2020,observed,54.63,,
+HND,Honduras,forest_pct,2021,observed,54.18,,
+HND,Honduras,forest_pct,2022,observed,53.73,,
+HND,Honduras,forest_pct,2023,observed,53.28,,
+HND,Honduras,forest_pct,2024,observed,52.83,,
+HND,Honduras,forest_pct,2025,projected,52.38,52.28,52.51
+HND,Honduras,forest_pct,2026,projected,51.94,51.76,52.18
+HND,Honduras,forest_pct,2027,projected,51.49,51.26,51.98
+HND,Honduras,forest_pct,2028,projected,51.08,50.69,51.83
+HND,Honduras,forest_pct,2029,projected,50.6,50.1,51.8
+HND,Honduras,forest_pct,2030,projected,50.17,49.49,51.75
+HUN,Hungary,forest_pct,2015,observed,22.58,,
+HUN,Hungary,forest_pct,2016,observed,22.57,,
+HUN,Hungary,forest_pct,2017,observed,22.57,,
+HUN,Hungary,forest_pct,2018,observed,22.56,,
+HUN,Hungary,forest_pct,2019,observed,22.55,,
+HUN,Hungary,forest_pct,2020,observed,22.54,,
+HUN,Hungary,forest_pct,2021,observed,22.61,,
+HUN,Hungary,forest_pct,2022,observed,22.67,,
+HUN,Hungary,forest_pct,2023,observed,22.74,,
+HUN,Hungary,forest_pct,2024,observed,22.81,,
+HUN,Hungary,forest_pct,2025,projected,22.88,22.86,22.9
+HUN,Hungary,forest_pct,2026,projected,22.95,22.89,23.01
+HUN,Hungary,forest_pct,2027,projected,23.02,22.9,23.11
+HUN,Hungary,forest_pct,2028,projected,23.08,22.91,23.23
+HUN,Hungary,forest_pct,2029,projected,23.14,22.93,23.35
+HUN,Hungary,forest_pct,2030,projected,23.19,22.95,23.51
+ISL,Iceland,forest_pct,2015,observed,0.53,,
+ISL,Iceland,forest_pct,2016,observed,0.54,,
+ISL,Iceland,forest_pct,2017,observed,0.54,,
+ISL,Iceland,forest_pct,2018,observed,0.55,,
+ISL,Iceland,forest_pct,2019,observed,0.56,,
+ISL,Iceland,forest_pct,2020,observed,0.56,,
+ISL,Iceland,forest_pct,2021,observed,0.57,,
+ISL,Iceland,forest_pct,2022,observed,0.58,,
+ISL,Iceland,forest_pct,2023,observed,0.59,,
+ISL,Iceland,forest_pct,2024,observed,0.6,,
+ISL,Iceland,forest_pct,2025,projected,0.61,0.6,0.62
+ISL,Iceland,forest_pct,2026,projected,0.62,0.6,0.63
+ISL,Iceland,forest_pct,2027,projected,0.63,0.6,0.65
+ISL,Iceland,forest_pct,2028,projected,0.63,0.6,0.68
+ISL,Iceland,forest_pct,2029,projected,0.64,0.6,0.72
+ISL,Iceland,forest_pct,2030,projected,0.64,0.6,0.78
+IND,India,forest_pct,2015,observed,23.82,,
+IND,India,forest_pct,2016,observed,23.92,,
+IND,India,forest_pct,2017,observed,24.02,,
+IND,India,forest_pct,2018,observed,24.12,,
+IND,India,forest_pct,2019,observed,24.22,,
+IND,India,forest_pct,2020,observed,24.32,,
+IND,India,forest_pct,2021,observed,24.35,,
+IND,India,forest_pct,2022,observed,24.38,,
+IND,India,forest_pct,2023,observed,24.41,,
+IND,India,forest_pct,2024,observed,24.44,,
+IND,India,forest_pct,2025,projected,24.46,24.44,24.49
+IND,India,forest_pct,2026,projected,24.49,24.44,24.53
+IND,India,forest_pct,2027,projected,24.51,24.42,24.58
+IND,India,forest_pct,2028,projected,24.53,24.39,24.64
+IND,India,forest_pct,2029,projected,24.56,24.36,24.72
+IND,India,forest_pct,2030,projected,24.6,24.37,24.79
+IDN,Indonesia,forest_pct,2015,observed,50.61,,
+IDN,Indonesia,forest_pct,2016,observed,50.67,,
+IDN,Indonesia,forest_pct,2017,observed,50.73,,
+IDN,Indonesia,forest_pct,2018,observed,50.78,,
+IDN,Indonesia,forest_pct,2019,observed,50.84,,
+IDN,Indonesia,forest_pct,2020,observed,50.9,,
+IDN,Indonesia,forest_pct,2021,observed,50.54,,
+IDN,Indonesia,forest_pct,2022,observed,50.58,,
+IDN,Indonesia,forest_pct,2023,observed,50.63,,
+IDN,Indonesia,forest_pct,2024,observed,50.67,,
+IDN,Indonesia,forest_pct,2025,projected,50.71,50.69,50.75
+IDN,Indonesia,forest_pct,2026,projected,50.75,50.7,50.84
+IDN,Indonesia,forest_pct,2027,projected,50.8,50.73,50.99
+IDN,Indonesia,forest_pct,2028,projected,50.83,50.72,51.13
+IDN,Indonesia,forest_pct,2029,projected,50.89,50.75,51.26
+IDN,Indonesia,forest_pct,2030,projected,50.94,50.76,51.38
+IRN,"Iran, Islamic Rep.",forest_pct,2015,observed,6.6,,
+IRN,"Iran, Islamic Rep.",forest_pct,2016,observed,6.6,,
+IRN,"Iran, Islamic Rep.",forest_pct,2017,observed,6.63,,
+IRN,"Iran, Islamic Rep.",forest_pct,2018,observed,6.63,,
+IRN,"Iran, Islamic Rep.",forest_pct,2019,observed,6.63,,
+IRN,"Iran, Islamic Rep.",forest_pct,2020,observed,6.63,,
+IRN,"Iran, Islamic Rep.",forest_pct,2021,observed,6.63,,
+IRN,"Iran, Islamic Rep.",forest_pct,2022,observed,6.63,,
+IRN,"Iran, Islamic Rep.",forest_pct,2023,observed,6.63,,
+IRN,"Iran, Islamic Rep.",forest_pct,2024,observed,6.63,,
+IRN,"Iran, Islamic Rep.",forest_pct,2025,projected,6.63,6.62,6.64
+IRN,"Iran, Islamic Rep.",forest_pct,2026,projected,6.63,6.61,6.64
+IRN,"Iran, Islamic Rep.",forest_pct,2027,projected,6.63,6.61,6.64
+IRN,"Iran, Islamic Rep.",forest_pct,2028,projected,6.63,6.6,6.65
+IRN,"Iran, Islamic Rep.",forest_pct,2029,projected,6.63,6.6,6.65
+IRN,"Iran, Islamic Rep.",forest_pct,2030,projected,6.63,6.59,6.66
+IRQ,Iraq,forest_pct,2015,observed,1.75,,
+IRQ,Iraq,forest_pct,2016,observed,1.73,,
+IRQ,Iraq,forest_pct,2017,observed,1.72,,
+IRQ,Iraq,forest_pct,2018,observed,1.7,,
+IRQ,Iraq,forest_pct,2019,observed,1.69,,
+IRQ,Iraq,forest_pct,2020,observed,1.67,,
+IRQ,Iraq,forest_pct,2021,observed,1.66,,
+IRQ,Iraq,forest_pct,2022,observed,1.64,,
+IRQ,Iraq,forest_pct,2023,observed,1.63,,
+IRQ,Iraq,forest_pct,2024,observed,1.61,,
+IRQ,Iraq,forest_pct,2025,projected,1.6,1.59,1.6
+IRQ,Iraq,forest_pct,2026,projected,1.58,1.57,1.6
+IRQ,Iraq,forest_pct,2027,projected,1.57,1.55,1.59
+IRQ,Iraq,forest_pct,2028,projected,1.56,1.53,1.59
+IRQ,Iraq,forest_pct,2029,projected,1.55,1.51,1.59
+IRQ,Iraq,forest_pct,2030,projected,1.54,1.49,1.59
+IRL,Ireland,forest_pct,2015,observed,10.95,,
+IRL,Ireland,forest_pct,2016,observed,11.07,,
+IRL,Ireland,forest_pct,2017,observed,11.18,,
+IRL,Ireland,forest_pct,2018,observed,11.29,,
+IRL,Ireland,forest_pct,2019,observed,11.4,,
+IRL,Ireland,forest_pct,2020,observed,11.52,,
+IRL,Ireland,forest_pct,2021,observed,11.63,,
+IRL,Ireland,forest_pct,2022,observed,11.75,,
+IRL,Ireland,forest_pct,2023,observed,11.86,,
+IRL,Ireland,forest_pct,2024,observed,11.97,,
+IRL,Ireland,forest_pct,2025,projected,12.09,12.05,12.12
+IRL,Ireland,forest_pct,2026,projected,12.2,12.12,12.26
+IRL,Ireland,forest_pct,2027,projected,12.3,12.19,12.4
+IRL,Ireland,forest_pct,2028,projected,12.4,12.23,12.57
+IRL,Ireland,forest_pct,2029,projected,12.52,12.27,12.73
+IRL,Ireland,forest_pct,2030,projected,12.61,12.32,12.9
+IMN,Isle of Man,forest_pct,2015,observed,6.37,,
+IMN,Isle of Man,forest_pct,2016,observed,6.39,,
+IMN,Isle of Man,forest_pct,2017,observed,6.4,,
+IMN,Isle of Man,forest_pct,2018,observed,6.4,,
+IMN,Isle of Man,forest_pct,2019,observed,6.42,,
+IMN,Isle of Man,forest_pct,2020,observed,6.44,,
+IMN,Isle of Man,forest_pct,2021,observed,6.44,,
+IMN,Isle of Man,forest_pct,2022,observed,6.44,,
+IMN,Isle of Man,forest_pct,2023,observed,6.42,,
+IMN,Isle of Man,forest_pct,2024,observed,6.41,,
+IMN,Isle of Man,forest_pct,2025,projected,6.4,6.39,6.41
+IMN,Isle of Man,forest_pct,2026,projected,6.4,6.38,6.41
+IMN,Isle of Man,forest_pct,2027,projected,6.39,6.37,6.41
+IMN,Isle of Man,forest_pct,2028,projected,6.38,6.34,6.41
+IMN,Isle of Man,forest_pct,2029,projected,6.38,6.33,6.42
+IMN,Isle of Man,forest_pct,2030,projected,6.38,6.32,6.42
+ISR,Israel,forest_pct,2015,observed,7.62,,
+ISR,Israel,forest_pct,2016,observed,7.39,,
+ISR,Israel,forest_pct,2017,observed,7.16,,
+ISR,Israel,forest_pct,2018,observed,6.93,,
+ISR,Israel,forest_pct,2019,observed,6.7,,
+ISR,Israel,forest_pct,2020,observed,6.47,,
+ISR,Israel,forest_pct,2021,observed,6.56,,
+ISR,Israel,forest_pct,2022,observed,6.65,,
+ISR,Israel,forest_pct,2023,observed,6.75,,
+ISR,Israel,forest_pct,2024,observed,6.84,,
+ISR,Israel,forest_pct,2025,projected,6.94,6.89,6.99
+ISR,Israel,forest_pct,2026,projected,7.04,6.95,7.13
+ISR,Israel,forest_pct,2027,projected,7.1,6.97,7.33
+ISR,Israel,forest_pct,2028,projected,7.15,6.93,7.46
+ISR,Israel,forest_pct,2029,projected,7.22,6.9,7.71
+ISR,Israel,forest_pct,2030,projected,7.28,6.91,7.94
+ITA,Italy,forest_pct,2015,observed,30.12,,
+ITA,Italy,forest_pct,2016,observed,30.43,,
+ITA,Italy,forest_pct,2017,observed,30.73,,
+ITA,Italy,forest_pct,2018,observed,31.04,,
+ITA,Italy,forest_pct,2019,observed,31.34,,
+ITA,Italy,forest_pct,2020,observed,31.65,,
+ITA,Italy,forest_pct,2021,observed,31.69,,
+ITA,Italy,forest_pct,2022,observed,31.73,,
+ITA,Italy,forest_pct,2023,observed,31.78,,
+ITA,Italy,forest_pct,2024,observed,31.82,,
+ITA,Italy,forest_pct,2025,projected,31.87,31.78,31.94
+ITA,Italy,forest_pct,2026,projected,31.91,31.79,32.04
+ITA,Italy,forest_pct,2027,projected,31.93,31.72,32.21
+ITA,Italy,forest_pct,2028,projected,31.94,31.68,32.32
+ITA,Italy,forest_pct,2029,projected,31.98,31.58,32.51
+ITA,Italy,forest_pct,2030,projected,32.05,31.49,32.72
+JAM,Jamaica,forest_pct,2015,observed,53.32,,
+JAM,Jamaica,forest_pct,2016,observed,53.68,,
+JAM,Jamaica,forest_pct,2017,observed,54.04,,
+JAM,Jamaica,forest_pct,2018,observed,54.4,,
+JAM,Jamaica,forest_pct,2019,observed,54.75,,
+JAM,Jamaica,forest_pct,2020,observed,55.11,,
+JAM,Jamaica,forest_pct,2021,observed,55.47,,
+JAM,Jamaica,forest_pct,2022,observed,55.83,,
+JAM,Jamaica,forest_pct,2023,observed,56.19,,
+JAM,Jamaica,forest_pct,2024,observed,56.55,,
+JAM,Jamaica,forest_pct,2025,projected,56.91,56.8,57.0
+JAM,Jamaica,forest_pct,2026,projected,57.25,57.06,57.4
+JAM,Jamaica,forest_pct,2027,projected,57.58,57.17,57.86
+JAM,Jamaica,forest_pct,2028,projected,57.91,57.28,58.36
+JAM,Jamaica,forest_pct,2029,projected,58.24,57.4,58.93
+JAM,Jamaica,forest_pct,2030,projected,58.56,57.52,59.54
+JPN,Japan,forest_pct,2015,observed,68.43,,
+JPN,Japan,forest_pct,2016,observed,68.42,,
+JPN,Japan,forest_pct,2017,observed,68.41,,
+JPN,Japan,forest_pct,2018,observed,68.39,,
+JPN,Japan,forest_pct,2019,observed,68.38,,
+JPN,Japan,forest_pct,2020,observed,68.36,,
+JPN,Japan,forest_pct,2021,observed,68.36,,
+JPN,Japan,forest_pct,2022,observed,68.35,,
+JPN,Japan,forest_pct,2023,observed,68.35,,
+JPN,Japan,forest_pct,2024,observed,68.34,,
+JPN,Japan,forest_pct,2025,projected,68.33,68.33,68.34
+JPN,Japan,forest_pct,2026,projected,68.33,68.32,68.34
+JPN,Japan,forest_pct,2027,projected,68.33,68.31,68.34
+JPN,Japan,forest_pct,2028,projected,68.32,68.3,68.34
+JPN,Japan,forest_pct,2029,projected,68.32,68.29,68.35
+JPN,Japan,forest_pct,2030,projected,68.31,68.27,68.36
+JOR,Jordan,forest_pct,2015,observed,0.8,,
+JOR,Jordan,forest_pct,2016,observed,0.8,,
+JOR,Jordan,forest_pct,2017,observed,0.8,,
+JOR,Jordan,forest_pct,2018,observed,0.8,,
+JOR,Jordan,forest_pct,2019,observed,0.8,,
+JOR,Jordan,forest_pct,2020,observed,0.8,,
+JOR,Jordan,forest_pct,2021,observed,0.8,,
+JOR,Jordan,forest_pct,2022,observed,0.8,,
+JOR,Jordan,forest_pct,2023,observed,0.8,,
+JOR,Jordan,forest_pct,2024,observed,0.8,,
+JOR,Jordan,forest_pct,2025,projected,0.8,0.79,0.8
+JOR,Jordan,forest_pct,2026,projected,0.8,0.78,0.81
+JOR,Jordan,forest_pct,2027,projected,0.8,0.78,0.81
+JOR,Jordan,forest_pct,2028,projected,0.8,0.77,0.82
+JOR,Jordan,forest_pct,2029,projected,0.8,0.77,0.83
+JOR,Jordan,forest_pct,2030,projected,0.8,0.76,0.83
+KAZ,Kazakhstan,forest_pct,2015,observed,1.23,,
+KAZ,Kazakhstan,forest_pct,2016,observed,1.24,,
+KAZ,Kazakhstan,forest_pct,2017,observed,1.25,,
+KAZ,Kazakhstan,forest_pct,2018,observed,1.26,,
+KAZ,Kazakhstan,forest_pct,2019,observed,1.27,,
+KAZ,Kazakhstan,forest_pct,2020,observed,1.28,,
+KAZ,Kazakhstan,forest_pct,2021,observed,1.28,,
+KAZ,Kazakhstan,forest_pct,2022,observed,1.29,,
+KAZ,Kazakhstan,forest_pct,2023,observed,1.29,,
+KAZ,Kazakhstan,forest_pct,2024,observed,1.3,,
+KAZ,Kazakhstan,forest_pct,2025,projected,1.3,1.29,1.31
+KAZ,Kazakhstan,forest_pct,2026,projected,1.31,1.3,1.32
+KAZ,Kazakhstan,forest_pct,2027,projected,1.31,1.3,1.34
+KAZ,Kazakhstan,forest_pct,2028,projected,1.32,1.29,1.35
+KAZ,Kazakhstan,forest_pct,2029,projected,1.32,1.29,1.36
+KAZ,Kazakhstan,forest_pct,2030,projected,1.33,1.29,1.4
+KEN,Kenya,forest_pct,2015,observed,5.93,,
+KEN,Kenya,forest_pct,2016,observed,5.98,,
+KEN,Kenya,forest_pct,2017,observed,6.03,,
+KEN,Kenya,forest_pct,2018,observed,6.08,,
+KEN,Kenya,forest_pct,2019,observed,6.13,,
+KEN,Kenya,forest_pct,2020,observed,6.18,,
+KEN,Kenya,forest_pct,2021,observed,6.29,,
+KEN,Kenya,forest_pct,2022,observed,6.4,,
+KEN,Kenya,forest_pct,2023,observed,6.52,,
+KEN,Kenya,forest_pct,2024,observed,6.63,,
+KEN,Kenya,forest_pct,2025,projected,6.74,6.71,6.77
+KEN,Kenya,forest_pct,2026,projected,6.85,6.78,6.9
+KEN,Kenya,forest_pct,2027,projected,6.95,6.83,7.04
+KEN,Kenya,forest_pct,2028,projected,7.05,6.87,7.18
+KEN,Kenya,forest_pct,2029,projected,7.14,6.91,7.41
+KEN,Kenya,forest_pct,2030,projected,7.22,6.92,7.53
+KIR,Kiribati,forest_pct,2015,observed,1.32,,
+KIR,Kiribati,forest_pct,2016,observed,1.32,,
+KIR,Kiribati,forest_pct,2017,observed,1.32,,
+KIR,Kiribati,forest_pct,2018,observed,1.32,,
+KIR,Kiribati,forest_pct,2019,observed,1.32,,
+KIR,Kiribati,forest_pct,2020,observed,1.32,,
+KIR,Kiribati,forest_pct,2021,observed,1.32,,
+KIR,Kiribati,forest_pct,2022,observed,1.32,,
+KIR,Kiribati,forest_pct,2023,observed,1.32,,
+KIR,Kiribati,forest_pct,2024,observed,1.32,,
+KIR,Kiribati,forest_pct,2025,projected,1.32,1.31,1.33
+KIR,Kiribati,forest_pct,2026,projected,1.32,1.31,1.33
+KIR,Kiribati,forest_pct,2027,projected,1.32,1.3,1.34
+KIR,Kiribati,forest_pct,2028,projected,1.32,1.3,1.34
+KIR,Kiribati,forest_pct,2029,projected,1.32,1.29,1.35
+KIR,Kiribati,forest_pct,2030,projected,1.32,1.29,1.36
+PRK,"Korea, Dem. People's Rep.",forest_pct,2015,observed,63.24,,
+PRK,"Korea, Dem. People's Rep.",forest_pct,2016,observed,63.33,,
+PRK,"Korea, Dem. People's Rep.",forest_pct,2017,observed,63.43,,
+PRK,"Korea, Dem. People's Rep.",forest_pct,2018,observed,63.52,,
+PRK,"Korea, Dem. People's Rep.",forest_pct,2019,observed,63.61,,
+PRK,"Korea, Dem. People's Rep.",forest_pct,2020,observed,63.71,,
+PRK,"Korea, Dem. People's Rep.",forest_pct,2021,observed,63.8,,
+PRK,"Korea, Dem. People's Rep.",forest_pct,2022,observed,63.9,,
+PRK,"Korea, Dem. People's Rep.",forest_pct,2023,observed,63.99,,
+PRK,"Korea, Dem. People's Rep.",forest_pct,2024,observed,64.09,,
+PRK,"Korea, Dem. People's Rep.",forest_pct,2025,projected,64.18,64.15,64.2
+PRK,"Korea, Dem. People's Rep.",forest_pct,2026,projected,64.27,64.21,64.31
+PRK,"Korea, Dem. People's Rep.",forest_pct,2027,projected,64.36,64.27,64.42
+PRK,"Korea, Dem. People's Rep.",forest_pct,2028,projected,64.43,64.28,64.55
+PRK,"Korea, Dem. People's Rep.",forest_pct,2029,projected,64.52,64.29,64.69
+PRK,"Korea, Dem. People's Rep.",forest_pct,2030,projected,64.59,64.32,64.83
+KOR,"Korea, Rep.",forest_pct,2015,observed,65.03,,
+KOR,"Korea, Rep.",forest_pct,2016,observed,64.92,,
+KOR,"Korea, Rep.",forest_pct,2017,observed,64.83,,
+KOR,"Korea, Rep.",forest_pct,2018,observed,64.74,,
+KOR,"Korea, Rep.",forest_pct,2019,observed,64.61,,
+KOR,"Korea, Rep.",forest_pct,2020,observed,64.53,,
+KOR,"Korea, Rep.",forest_pct,2021,observed,64.49,,
+KOR,"Korea, Rep.",forest_pct,2022,observed,64.45,,
+KOR,"Korea, Rep.",forest_pct,2023,observed,64.41,,
+KOR,"Korea, Rep.",forest_pct,2024,observed,64.37,,
+KOR,"Korea, Rep.",forest_pct,2025,projected,64.34,64.32,64.35
+KOR,"Korea, Rep.",forest_pct,2026,projected,64.3,64.27,64.33
+KOR,"Korea, Rep.",forest_pct,2027,projected,64.26,64.22,64.31
+KOR,"Korea, Rep.",forest_pct,2028,projected,64.23,64.17,64.31
+KOR,"Korea, Rep.",forest_pct,2029,projected,64.19,64.12,64.31
+KOR,"Korea, Rep.",forest_pct,2030,projected,64.15,64.06,64.31
+KWT,Kuwait,forest_pct,2015,observed,0.34,,
+KWT,Kuwait,forest_pct,2016,observed,0.34,,
+KWT,Kuwait,forest_pct,2017,observed,0.35,,
+KWT,Kuwait,forest_pct,2018,observed,0.35,,
+KWT,Kuwait,forest_pct,2019,observed,0.35,,
+KWT,Kuwait,forest_pct,2020,observed,0.35,,
+KWT,Kuwait,forest_pct,2021,observed,0.35,,
+KWT,Kuwait,forest_pct,2022,observed,0.35,,
+KWT,Kuwait,forest_pct,2023,observed,0.35,,
+KWT,Kuwait,forest_pct,2024,observed,0.35,,
+KWT,Kuwait,forest_pct,2025,projected,0.35,0.34,0.36
+KWT,Kuwait,forest_pct,2026,projected,0.35,0.34,0.37
+KWT,Kuwait,forest_pct,2027,projected,0.35,0.34,0.37
+KWT,Kuwait,forest_pct,2028,projected,0.35,0.33,0.38
+KWT,Kuwait,forest_pct,2029,projected,0.35,0.33,0.38
+KWT,Kuwait,forest_pct,2030,projected,0.35,0.32,0.39
+KGZ,Kyrgyz Republic,forest_pct,2015,observed,6.5,,
+KGZ,Kyrgyz Republic,forest_pct,2016,observed,6.51,,
+KGZ,Kyrgyz Republic,forest_pct,2017,observed,6.52,,
+KGZ,Kyrgyz Republic,forest_pct,2018,observed,6.53,,
+KGZ,Kyrgyz Republic,forest_pct,2019,observed,6.54,,
+KGZ,Kyrgyz Republic,forest_pct,2020,observed,6.54,,
+KGZ,Kyrgyz Republic,forest_pct,2021,observed,6.54,,
+KGZ,Kyrgyz Republic,forest_pct,2022,observed,6.54,,
+KGZ,Kyrgyz Republic,forest_pct,2023,observed,6.55,,
+KGZ,Kyrgyz Republic,forest_pct,2024,observed,6.55,,
+KGZ,Kyrgyz Republic,forest_pct,2025,projected,6.55,6.54,6.55
+KGZ,Kyrgyz Republic,forest_pct,2026,projected,6.55,6.54,6.56
+KGZ,Kyrgyz Republic,forest_pct,2027,projected,6.55,6.53,6.57
+KGZ,Kyrgyz Republic,forest_pct,2028,projected,6.55,6.53,6.57
+KGZ,Kyrgyz Republic,forest_pct,2029,projected,6.55,6.53,6.58
+KGZ,Kyrgyz Republic,forest_pct,2030,projected,6.56,6.52,6.59
+LAO,Lao PDR,forest_pct,2015,observed,57.93,,
+LAO,Lao PDR,forest_pct,2016,observed,57.79,,
+LAO,Lao PDR,forest_pct,2017,observed,57.65,,
+LAO,Lao PDR,forest_pct,2018,observed,57.52,,
+LAO,Lao PDR,forest_pct,2019,observed,57.38,,
+LAO,Lao PDR,forest_pct,2020,observed,57.25,,
+LAO,Lao PDR,forest_pct,2021,observed,57.09,,
+LAO,Lao PDR,forest_pct,2022,observed,56.94,,
+LAO,Lao PDR,forest_pct,2023,observed,56.79,,
+LAO,Lao PDR,forest_pct,2024,observed,56.64,,
+LAO,Lao PDR,forest_pct,2025,projected,56.49,56.45,56.52
+LAO,Lao PDR,forest_pct,2026,projected,56.33,56.29,56.39
+LAO,Lao PDR,forest_pct,2027,projected,56.17,56.12,56.28
+LAO,Lao PDR,forest_pct,2028,projected,56.03,55.95,56.2
+LAO,Lao PDR,forest_pct,2029,projected,55.89,55.78,56.13
+LAO,Lao PDR,forest_pct,2030,projected,55.74,55.6,56.12
+LVA,Latvia,forest_pct,2015,observed,54.62,,
+LVA,Latvia,forest_pct,2016,observed,54.73,,
+LVA,Latvia,forest_pct,2017,observed,54.84,,
+LVA,Latvia,forest_pct,2018,observed,54.96,,
+LVA,Latvia,forest_pct,2019,observed,55.07,,
+LVA,Latvia,forest_pct,2020,observed,55.18,,
+LVA,Latvia,forest_pct,2021,observed,55.29,,
+LVA,Latvia,forest_pct,2022,observed,55.4,,
+LVA,Latvia,forest_pct,2023,observed,55.5,,
+LVA,Latvia,forest_pct,2024,observed,55.61,,
+LVA,Latvia,forest_pct,2025,projected,55.71,55.68,55.74
+LVA,Latvia,forest_pct,2026,projected,55.82,55.76,55.88
+LVA,Latvia,forest_pct,2027,projected,55.91,55.83,56.02
+LVA,Latvia,forest_pct,2028,projected,56.02,55.86,56.18
+LVA,Latvia,forest_pct,2029,projected,56.12,55.89,56.36
+LVA,Latvia,forest_pct,2030,projected,56.22,55.93,56.54
+LBN,Lebanon,forest_pct,2015,observed,13.72,,
+LBN,Lebanon,forest_pct,2016,observed,13.73,,
+LBN,Lebanon,forest_pct,2017,observed,13.74,,
+LBN,Lebanon,forest_pct,2018,observed,13.75,,
+LBN,Lebanon,forest_pct,2019,observed,13.76,,
+LBN,Lebanon,forest_pct,2020,observed,13.77,,
+LBN,Lebanon,forest_pct,2021,observed,13.78,,
+LBN,Lebanon,forest_pct,2022,observed,13.79,,
+LBN,Lebanon,forest_pct,2023,observed,13.8,,
+LBN,Lebanon,forest_pct,2024,observed,13.8,,
+LBN,Lebanon,forest_pct,2025,projected,13.81,13.8,13.82
+LBN,Lebanon,forest_pct,2026,projected,13.82,13.8,13.84
+LBN,Lebanon,forest_pct,2027,projected,13.83,13.8,13.85
+LBN,Lebanon,forest_pct,2028,projected,13.83,13.8,13.86
+LBN,Lebanon,forest_pct,2029,projected,13.84,13.8,13.88
+LBN,Lebanon,forest_pct,2030,projected,13.84,13.8,13.9
+LSO,Lesotho,forest_pct,2015,observed,1.14,,
+LSO,Lesotho,forest_pct,2016,observed,1.14,,
+LSO,Lesotho,forest_pct,2017,observed,1.14,,
+LSO,Lesotho,forest_pct,2018,observed,1.14,,
+LSO,Lesotho,forest_pct,2019,observed,1.14,,
+LSO,Lesotho,forest_pct,2020,observed,1.14,,
+LSO,Lesotho,forest_pct,2021,observed,1.14,,
+LSO,Lesotho,forest_pct,2022,observed,1.14,,
+LSO,Lesotho,forest_pct,2023,observed,1.14,,
+LSO,Lesotho,forest_pct,2024,observed,1.14,,
+LSO,Lesotho,forest_pct,2025,projected,1.14,1.13,1.15
+LSO,Lesotho,forest_pct,2026,projected,1.14,1.13,1.15
+LSO,Lesotho,forest_pct,2027,projected,1.14,1.12,1.16
+LSO,Lesotho,forest_pct,2028,projected,1.14,1.12,1.16
+LSO,Lesotho,forest_pct,2029,projected,1.14,1.11,1.17
+LSO,Lesotho,forest_pct,2030,projected,1.14,1.11,1.18
+LBR,Liberia,forest_pct,2015,observed,73.05,,
+LBR,Liberia,forest_pct,2016,observed,72.0,,
+LBR,Liberia,forest_pct,2017,observed,70.95,,
+LBR,Liberia,forest_pct,2018,observed,69.89,,
+LBR,Liberia,forest_pct,2019,observed,68.84,,
+LBR,Liberia,forest_pct,2020,observed,67.79,,
+LBR,Liberia,forest_pct,2021,observed,67.37,,
+LBR,Liberia,forest_pct,2022,observed,66.95,,
+LBR,Liberia,forest_pct,2023,observed,66.52,,
+LBR,Liberia,forest_pct,2024,observed,66.1,,
+LBR,Liberia,forest_pct,2025,projected,65.7,65.53,65.87
+LBR,Liberia,forest_pct,2026,projected,65.3,65.06,65.62
+LBR,Liberia,forest_pct,2027,projected,64.89,64.57,65.34
+LBR,Liberia,forest_pct,2028,projected,64.54,63.97,65.16
+LBR,Liberia,forest_pct,2029,projected,64.17,63.47,65.0
+LBR,Liberia,forest_pct,2030,projected,63.8,62.77,65.06
+LBY,Libya,forest_pct,2015,observed,0.12,,
+LBY,Libya,forest_pct,2016,observed,0.12,,
+LBY,Libya,forest_pct,2017,observed,0.12,,
+LBY,Libya,forest_pct,2018,observed,0.12,,
+LBY,Libya,forest_pct,2019,observed,0.12,,
+LBY,Libya,forest_pct,2020,observed,0.12,,
+LBY,Libya,forest_pct,2021,observed,0.12,,
+LBY,Libya,forest_pct,2022,observed,0.12,,
+LBY,Libya,forest_pct,2023,observed,0.12,,
+LBY,Libya,forest_pct,2024,observed,0.12,,
+LBY,Libya,forest_pct,2025,projected,0.12,0.11,0.12
+LBY,Libya,forest_pct,2026,projected,0.12,0.1,0.13
+LBY,Libya,forest_pct,2027,projected,0.12,0.1,0.13
+LBY,Libya,forest_pct,2028,projected,0.12,0.1,0.13
+LBY,Libya,forest_pct,2029,projected,0.12,0.09,0.14
+LBY,Libya,forest_pct,2030,projected,0.12,0.08,0.15
+LIE,Liechtenstein,forest_pct,2015,observed,34.69,,
+LIE,Liechtenstein,forest_pct,2016,observed,34.69,,
+LIE,Liechtenstein,forest_pct,2017,observed,34.69,,
+LIE,Liechtenstein,forest_pct,2018,observed,34.69,,
+LIE,Liechtenstein,forest_pct,2019,observed,34.69,,
+LIE,Liechtenstein,forest_pct,2020,observed,34.69,,
+LIE,Liechtenstein,forest_pct,2021,observed,35.25,,
+LIE,Liechtenstein,forest_pct,2022,observed,35.75,,
+LIE,Liechtenstein,forest_pct,2023,observed,36.31,,
+LIE,Liechtenstein,forest_pct,2024,observed,36.81,,
+LIE,Liechtenstein,forest_pct,2025,projected,37.35,37.08,37.51
+LIE,Liechtenstein,forest_pct,2026,projected,37.89,37.34,38.2
+LIE,Liechtenstein,forest_pct,2027,projected,38.38,37.55,39.02
+LIE,Liechtenstein,forest_pct,2028,projected,38.81,37.67,40.02
+LIE,Liechtenstein,forest_pct,2029,projected,39.24,37.77,40.8
+LIE,Liechtenstein,forest_pct,2030,projected,39.59,37.74,41.81
+LTU,Lithuania,forest_pct,2015,observed,34.91,,
+LTU,Lithuania,forest_pct,2016,observed,34.96,,
+LTU,Lithuania,forest_pct,2017,observed,35.01,,
+LTU,Lithuania,forest_pct,2018,observed,35.06,,
+LTU,Lithuania,forest_pct,2019,observed,35.12,,
+LTU,Lithuania,forest_pct,2020,observed,35.17,,
+LTU,Lithuania,forest_pct,2021,observed,35.22,,
+LTU,Lithuania,forest_pct,2022,observed,35.27,,
+LTU,Lithuania,forest_pct,2023,observed,35.31,,
+LTU,Lithuania,forest_pct,2024,observed,35.37,,
+LTU,Lithuania,forest_pct,2025,projected,35.41,35.4,35.43
+LTU,Lithuania,forest_pct,2026,projected,35.46,35.43,35.49
+LTU,Lithuania,forest_pct,2027,projected,35.51,35.45,35.55
+LTU,Lithuania,forest_pct,2028,projected,35.55,35.46,35.63
+LTU,Lithuania,forest_pct,2029,projected,35.6,35.48,35.72
+LTU,Lithuania,forest_pct,2030,projected,35.65,35.51,35.8
+LUX,Luxembourg,forest_pct,2015,observed,34.45,,
+LUX,Luxembourg,forest_pct,2016,observed,34.45,,
+LUX,Luxembourg,forest_pct,2017,observed,34.45,,
+LUX,Luxembourg,forest_pct,2018,observed,34.45,,
+LUX,Luxembourg,forest_pct,2019,observed,34.45,,
+LUX,Luxembourg,forest_pct,2020,observed,34.45,,
+LUX,Luxembourg,forest_pct,2021,observed,34.45,,
+LUX,Luxembourg,forest_pct,2022,observed,34.45,,
+LUX,Luxembourg,forest_pct,2023,observed,34.45,,
+LUX,Luxembourg,forest_pct,2024,observed,34.45,,
+LUX,Luxembourg,forest_pct,2025,projected,34.45,34.45,34.46
+LUX,Luxembourg,forest_pct,2026,projected,34.46,34.45,34.47
+LUX,Luxembourg,forest_pct,2027,projected,34.45,34.44,34.47
+LUX,Luxembourg,forest_pct,2028,projected,34.46,34.43,34.47
+LUX,Luxembourg,forest_pct,2029,projected,34.45,34.43,34.48
+LUX,Luxembourg,forest_pct,2030,projected,34.45,34.42,34.48
+MDG,Madagascar,forest_pct,2015,observed,19.16,,
+MDG,Madagascar,forest_pct,2016,observed,18.95,,
+MDG,Madagascar,forest_pct,2017,observed,18.74,,
+MDG,Madagascar,forest_pct,2018,observed,18.54,,
+MDG,Madagascar,forest_pct,2019,observed,18.33,,
+MDG,Madagascar,forest_pct,2020,observed,18.12,,
+MDG,Madagascar,forest_pct,2021,observed,17.91,,
+MDG,Madagascar,forest_pct,2022,observed,17.69,,
+MDG,Madagascar,forest_pct,2023,observed,17.48,,
+MDG,Madagascar,forest_pct,2024,observed,17.27,,
+MDG,Madagascar,forest_pct,2025,projected,17.05,17.02,17.09
+MDG,Madagascar,forest_pct,2026,projected,16.83,16.79,16.91
+MDG,Madagascar,forest_pct,2027,projected,16.62,16.55,16.75
+MDG,Madagascar,forest_pct,2028,projected,16.42,16.32,16.59
+MDG,Madagascar,forest_pct,2029,projected,16.21,16.07,16.46
+MDG,Madagascar,forest_pct,2030,projected,16.0,15.81,16.38
+MWI,Malawi,forest_pct,2015,observed,26.0,,
+MWI,Malawi,forest_pct,2016,observed,25.56,,
+MWI,Malawi,forest_pct,2017,observed,25.11,,
+MWI,Malawi,forest_pct,2018,observed,24.67,,
+MWI,Malawi,forest_pct,2019,observed,24.22,,
+MWI,Malawi,forest_pct,2020,observed,23.78,,
+MWI,Malawi,forest_pct,2021,observed,23.33,,
+MWI,Malawi,forest_pct,2022,observed,22.89,,
+MWI,Malawi,forest_pct,2023,observed,22.44,,
+MWI,Malawi,forest_pct,2024,observed,22.0,,
+MWI,Malawi,forest_pct,2025,projected,21.54,21.47,21.63
+MWI,Malawi,forest_pct,2026,projected,21.09,20.97,21.22
+MWI,Malawi,forest_pct,2027,projected,20.64,20.44,20.94
+MWI,Malawi,forest_pct,2028,projected,20.2,19.91,20.7
+MWI,Malawi,forest_pct,2029,projected,19.76,19.33,20.43
+MWI,Malawi,forest_pct,2030,projected,19.32,18.68,20.27
+MYS,Malaysia,forest_pct,2015,observed,59.24,,
+MYS,Malaysia,forest_pct,2016,observed,59.07,,
+MYS,Malaysia,forest_pct,2017,observed,58.9,,
+MYS,Malaysia,forest_pct,2018,observed,58.73,,
+MYS,Malaysia,forest_pct,2019,observed,58.56,,
+MYS,Malaysia,forest_pct,2020,observed,58.39,,
+MYS,Malaysia,forest_pct,2021,observed,58.21,,
+MYS,Malaysia,forest_pct,2022,observed,58.03,,
+MYS,Malaysia,forest_pct,2023,observed,57.84,,
+MYS,Malaysia,forest_pct,2024,observed,57.66,,
+MYS,Malaysia,forest_pct,2025,projected,57.48,57.45,57.52
+MYS,Malaysia,forest_pct,2026,projected,57.29,57.25,57.37
+MYS,Malaysia,forest_pct,2027,projected,57.11,57.04,57.23
+MYS,Malaysia,forest_pct,2028,projected,56.93,56.84,57.19
+MYS,Malaysia,forest_pct,2029,projected,56.76,56.63,57.13
+MYS,Malaysia,forest_pct,2030,projected,56.58,56.41,57.07
+MDV,Maldives,forest_pct,2015,observed,12.4,,
+MDV,Maldives,forest_pct,2016,observed,12.4,,
+MDV,Maldives,forest_pct,2017,observed,12.4,,
+MDV,Maldives,forest_pct,2018,observed,12.4,,
+MDV,Maldives,forest_pct,2019,observed,12.4,,
+MDV,Maldives,forest_pct,2020,observed,12.4,,
+MDV,Maldives,forest_pct,2021,observed,12.4,,
+MDV,Maldives,forest_pct,2022,observed,12.4,,
+MDV,Maldives,forest_pct,2023,observed,12.48,,
+MDV,Maldives,forest_pct,2024,observed,12.48,,
+MDV,Maldives,forest_pct,2025,projected,12.5,12.49,12.51
+MDV,Maldives,forest_pct,2026,projected,12.52,12.51,12.54
+MDV,Maldives,forest_pct,2027,projected,12.55,12.51,12.57
+MDV,Maldives,forest_pct,2028,projected,12.56,12.51,12.61
+MDV,Maldives,forest_pct,2029,projected,12.58,12.52,12.64
+MDV,Maldives,forest_pct,2030,projected,12.59,12.52,12.68
+MLI,Mali,forest_pct,2015,observed,9.41,,
+MLI,Mali,forest_pct,2016,observed,9.33,,
+MLI,Mali,forest_pct,2017,observed,9.25,,
+MLI,Mali,forest_pct,2018,observed,9.17,,
+MLI,Mali,forest_pct,2019,observed,9.08,,
+MLI,Mali,forest_pct,2020,observed,9.0,,
+MLI,Mali,forest_pct,2021,observed,8.92,,
+MLI,Mali,forest_pct,2022,observed,8.84,,
+MLI,Mali,forest_pct,2023,observed,8.75,,
+MLI,Mali,forest_pct,2024,observed,8.67,,
+MLI,Mali,forest_pct,2025,projected,8.59,8.57,8.6
+MLI,Mali,forest_pct,2026,projected,8.5,8.48,8.53
+MLI,Mali,forest_pct,2027,projected,8.42,8.38,8.47
+MLI,Mali,forest_pct,2028,projected,8.35,8.3,8.42
+MLI,Mali,forest_pct,2029,projected,8.26,8.2,8.36
+MLI,Mali,forest_pct,2030,projected,8.19,8.09,8.33
+MLT,Malta,forest_pct,2015,observed,1.09,,
+MLT,Malta,forest_pct,2016,observed,1.16,,
+MLT,Malta,forest_pct,2017,observed,1.22,,
+MLT,Malta,forest_pct,2018,observed,1.31,,
+MLT,Malta,forest_pct,2019,observed,1.38,,
+MLT,Malta,forest_pct,2020,observed,1.44,,
+MLT,Malta,forest_pct,2021,observed,1.46,,
+MLT,Malta,forest_pct,2022,observed,1.46,,
+MLT,Malta,forest_pct,2023,observed,1.49,,
+MLT,Malta,forest_pct,2024,observed,1.49,,
+MLT,Malta,forest_pct,2025,projected,1.5,1.48,1.51
+MLT,Malta,forest_pct,2026,projected,1.51,1.47,1.54
+MLT,Malta,forest_pct,2027,projected,1.51,1.46,1.56
+MLT,Malta,forest_pct,2028,projected,1.52,1.43,1.6
+MLT,Malta,forest_pct,2029,projected,1.53,1.42,1.63
+MLT,Malta,forest_pct,2030,projected,1.54,1.39,1.67
+MHL,Marshall Islands,forest_pct,2015,observed,52.22,,
+MHL,Marshall Islands,forest_pct,2016,observed,52.56,,
+MHL,Marshall Islands,forest_pct,2017,observed,52.89,,
+MHL,Marshall Islands,forest_pct,2018,observed,53.28,,
+MHL,Marshall Islands,forest_pct,2019,observed,53.61,,
+MHL,Marshall Islands,forest_pct,2020,observed,53.94,,
+MHL,Marshall Islands,forest_pct,2021,observed,53.94,,
+MHL,Marshall Islands,forest_pct,2022,observed,53.94,,
+MHL,Marshall Islands,forest_pct,2023,observed,53.65,,
+MHL,Marshall Islands,forest_pct,2024,observed,53.65,,
+MHL,Marshall Islands,forest_pct,2025,projected,53.61,53.49,53.73
+MHL,Marshall Islands,forest_pct,2026,projected,53.56,53.35,53.77
+MHL,Marshall Islands,forest_pct,2027,projected,53.48,53.2,53.86
+MHL,Marshall Islands,forest_pct,2028,projected,53.45,53.03,54.03
+MHL,Marshall Islands,forest_pct,2029,projected,53.43,52.85,54.21
+MHL,Marshall Islands,forest_pct,2030,projected,53.45,52.76,54.56
+MRT,Mauritania,forest_pct,2015,observed,0.96,,
+MRT,Mauritania,forest_pct,2016,observed,0.97,,
+MRT,Mauritania,forest_pct,2017,observed,0.97,,
+MRT,Mauritania,forest_pct,2018,observed,0.97,,
+MRT,Mauritania,forest_pct,2019,observed,0.97,,
+MRT,Mauritania,forest_pct,2020,observed,0.98,,
+MRT,Mauritania,forest_pct,2021,observed,0.98,,
+MRT,Mauritania,forest_pct,2022,observed,0.98,,
+MRT,Mauritania,forest_pct,2023,observed,0.98,,
+MRT,Mauritania,forest_pct,2024,observed,0.99,,
+MRT,Mauritania,forest_pct,2025,projected,0.99,0.98,1.0
+MRT,Mauritania,forest_pct,2026,projected,0.99,0.98,1.0
+MRT,Mauritania,forest_pct,2027,projected,0.99,0.98,1.01
+MRT,Mauritania,forest_pct,2028,projected,0.99,0.97,1.02
+MRT,Mauritania,forest_pct,2029,projected,1.0,0.97,1.03
+MRT,Mauritania,forest_pct,2030,projected,1.0,0.96,1.05
+MUS,Mauritius,forest_pct,2015,observed,19.15,,
+MUS,Mauritius,forest_pct,2016,observed,19.15,,
+MUS,Mauritius,forest_pct,2017,observed,19.15,,
+MUS,Mauritius,forest_pct,2018,observed,19.14,,
+MUS,Mauritius,forest_pct,2019,observed,19.14,,
+MUS,Mauritius,forest_pct,2020,observed,19.14,,
+MUS,Mauritius,forest_pct,2021,observed,19.14,,
+MUS,Mauritius,forest_pct,2022,observed,19.14,,
+MUS,Mauritius,forest_pct,2023,observed,19.14,,
+MUS,Mauritius,forest_pct,2024,observed,19.14,,
+MUS,Mauritius,forest_pct,2025,projected,19.14,19.14,19.15
+MUS,Mauritius,forest_pct,2026,projected,19.15,19.13,19.16
+MUS,Mauritius,forest_pct,2027,projected,19.15,19.13,19.16
+MUS,Mauritius,forest_pct,2028,projected,19.15,19.12,19.17
+MUS,Mauritius,forest_pct,2029,projected,19.14,19.11,19.17
+MUS,Mauritius,forest_pct,2030,projected,19.15,19.1,19.18
+MEX,Mexico,forest_pct,2015,observed,34.75,,
+MEX,Mexico,forest_pct,2016,observed,34.68,,
+MEX,Mexico,forest_pct,2017,observed,34.61,,
+MEX,Mexico,forest_pct,2018,observed,34.55,,
+MEX,Mexico,forest_pct,2019,observed,34.48,,
+MEX,Mexico,forest_pct,2020,observed,34.42,,
+MEX,Mexico,forest_pct,2021,observed,34.35,,
+MEX,Mexico,forest_pct,2022,observed,34.29,,
+MEX,Mexico,forest_pct,2023,observed,34.22,,
+MEX,Mexico,forest_pct,2024,observed,34.15,,
+MEX,Mexico,forest_pct,2025,projected,34.09,34.08,34.1
+MEX,Mexico,forest_pct,2026,projected,34.02,34.0,34.05
+MEX,Mexico,forest_pct,2027,projected,33.96,33.93,34.0
+MEX,Mexico,forest_pct,2028,projected,33.89,33.86,33.96
+MEX,Mexico,forest_pct,2029,projected,33.83,33.78,33.92
+MEX,Mexico,forest_pct,2030,projected,33.77,33.7,33.9
+FSM,"Micronesia, Fed. Sts.",forest_pct,2015,observed,91.81,,
+FSM,"Micronesia, Fed. Sts.",forest_pct,2016,observed,91.86,,
+FSM,"Micronesia, Fed. Sts.",forest_pct,2017,observed,91.9,,
+FSM,"Micronesia, Fed. Sts.",forest_pct,2018,observed,91.94,,
+FSM,"Micronesia, Fed. Sts.",forest_pct,2019,observed,91.99,,
+FSM,"Micronesia, Fed. Sts.",forest_pct,2020,observed,92.03,,
+FSM,"Micronesia, Fed. Sts.",forest_pct,2021,observed,92.07,,
+FSM,"Micronesia, Fed. Sts.",forest_pct,2022,observed,92.11,,
+FSM,"Micronesia, Fed. Sts.",forest_pct,2023,observed,92.03,,
+FSM,"Micronesia, Fed. Sts.",forest_pct,2024,observed,92.07,,
+FSM,"Micronesia, Fed. Sts.",forest_pct,2025,projected,92.08,92.07,92.1
+FSM,"Micronesia, Fed. Sts.",forest_pct,2026,projected,92.08,92.05,92.11
+FSM,"Micronesia, Fed. Sts.",forest_pct,2027,projected,92.08,92.05,92.13
+FSM,"Micronesia, Fed. Sts.",forest_pct,2028,projected,92.09,92.04,92.16
+FSM,"Micronesia, Fed. Sts.",forest_pct,2029,projected,92.1,92.02,92.2
+FSM,"Micronesia, Fed. Sts.",forest_pct,2030,projected,92.1,92.0,92.24
+MDA,Moldova,forest_pct,2015,observed,11.75,,
+MDA,Moldova,forest_pct,2016,observed,11.67,,
+MDA,Moldova,forest_pct,2017,observed,11.59,,
+MDA,Moldova,forest_pct,2018,observed,11.51,,
+MDA,Moldova,forest_pct,2019,observed,11.43,,
+MDA,Moldova,forest_pct,2020,observed,11.35,,
+MDA,Moldova,forest_pct,2021,observed,11.33,,
+MDA,Moldova,forest_pct,2022,observed,11.32,,
+MDA,Moldova,forest_pct,2023,observed,11.28,,
+MDA,Moldova,forest_pct,2024,observed,11.26,,
+MDA,Moldova,forest_pct,2025,projected,11.24,11.22,11.25
+MDA,Moldova,forest_pct,2026,projected,11.22,11.19,11.24
+MDA,Moldova,forest_pct,2027,projected,11.19,11.16,11.23
+MDA,Moldova,forest_pct,2028,projected,11.18,11.13,11.23
+MDA,Moldova,forest_pct,2029,projected,11.16,11.08,11.23
+MDA,Moldova,forest_pct,2030,projected,11.14,11.04,11.25
+MNG,Mongolia,forest_pct,2015,observed,9.1,,
+MNG,Mongolia,forest_pct,2016,observed,9.1,,
+MNG,Mongolia,forest_pct,2017,observed,9.1,,
+MNG,Mongolia,forest_pct,2018,observed,9.1,,
+MNG,Mongolia,forest_pct,2019,observed,9.1,,
+MNG,Mongolia,forest_pct,2020,observed,9.1,,
+MNG,Mongolia,forest_pct,2021,observed,9.1,,
+MNG,Mongolia,forest_pct,2022,observed,9.1,,
+MNG,Mongolia,forest_pct,2023,observed,9.1,,
+MNG,Mongolia,forest_pct,2024,observed,9.1,,
+MNG,Mongolia,forest_pct,2025,projected,9.1,9.09,9.1
+MNG,Mongolia,forest_pct,2026,projected,9.1,9.09,9.11
+MNG,Mongolia,forest_pct,2027,projected,9.09,9.07,9.11
+MNG,Mongolia,forest_pct,2028,projected,9.09,9.07,9.12
+MNG,Mongolia,forest_pct,2029,projected,9.09,9.06,9.12
+MNG,Mongolia,forest_pct,2030,projected,9.09,9.05,9.14
+MNE,Montenegro,forest_pct,2015,observed,61.49,,
+MNE,Montenegro,forest_pct,2016,observed,61.49,,
+MNE,Montenegro,forest_pct,2017,observed,61.49,,
+MNE,Montenegro,forest_pct,2018,observed,61.49,,
+MNE,Montenegro,forest_pct,2019,observed,61.49,,
+MNE,Montenegro,forest_pct,2020,observed,61.49,,
+MNE,Montenegro,forest_pct,2021,observed,61.49,,
+MNE,Montenegro,forest_pct,2022,observed,61.49,,
+MNE,Montenegro,forest_pct,2023,observed,61.49,,
+MNE,Montenegro,forest_pct,2024,observed,61.49,,
+MNE,Montenegro,forest_pct,2025,projected,61.49,61.48,61.5
+MNE,Montenegro,forest_pct,2026,projected,61.49,61.48,61.5
+MNE,Montenegro,forest_pct,2027,projected,61.49,61.47,61.5
+MNE,Montenegro,forest_pct,2028,projected,61.49,61.47,61.51
+MNE,Montenegro,forest_pct,2029,projected,61.49,61.46,61.51
+MNE,Montenegro,forest_pct,2030,projected,61.49,61.46,61.53
+MAR,Morocco,forest_pct,2015,observed,12.75,,
+MAR,Morocco,forest_pct,2016,observed,12.75,,
+MAR,Morocco,forest_pct,2017,observed,12.75,,
+MAR,Morocco,forest_pct,2018,observed,12.75,,
+MAR,Morocco,forest_pct,2019,observed,12.76,,
+MAR,Morocco,forest_pct,2020,observed,12.76,,
+MAR,Morocco,forest_pct,2021,observed,12.76,,
+MAR,Morocco,forest_pct,2022,observed,12.76,,
+MAR,Morocco,forest_pct,2023,observed,12.76,,
+MAR,Morocco,forest_pct,2024,observed,12.76,,
+MAR,Morocco,forest_pct,2025,projected,12.76,12.75,12.77
+MAR,Morocco,forest_pct,2026,projected,12.76,12.75,12.78
+MAR,Morocco,forest_pct,2027,projected,12.76,12.74,12.78
+MAR,Morocco,forest_pct,2028,projected,12.76,12.74,12.79
+MAR,Morocco,forest_pct,2029,projected,12.77,12.73,12.8
+MAR,Morocco,forest_pct,2030,projected,12.77,12.73,12.81
+MOZ,Mozambique,forest_pct,2015,observed,44.4,,
+MOZ,Mozambique,forest_pct,2016,observed,44.06,,
+MOZ,Mozambique,forest_pct,2017,observed,43.72,,
+MOZ,Mozambique,forest_pct,2018,observed,43.38,,
+MOZ,Mozambique,forest_pct,2019,observed,43.04,,
+MOZ,Mozambique,forest_pct,2020,observed,42.7,,
+MOZ,Mozambique,forest_pct,2021,observed,42.36,,
+MOZ,Mozambique,forest_pct,2022,observed,42.02,,
+MOZ,Mozambique,forest_pct,2023,observed,41.68,,
+MOZ,Mozambique,forest_pct,2024,observed,41.34,,
+MOZ,Mozambique,forest_pct,2025,projected,41.0,40.94,41.06
+MOZ,Mozambique,forest_pct,2026,projected,40.64,40.56,40.77
+MOZ,Mozambique,forest_pct,2027,projected,40.3,40.18,40.54
+MOZ,Mozambique,forest_pct,2028,projected,39.97,39.82,40.33
+MOZ,Mozambique,forest_pct,2029,projected,39.65,39.41,40.25
+MOZ,Mozambique,forest_pct,2030,projected,39.33,39.04,40.19
+MMR,Myanmar,forest_pct,2015,observed,45.92,,
+MMR,Myanmar,forest_pct,2016,observed,45.5,,
+MMR,Myanmar,forest_pct,2017,observed,45.06,,
+MMR,Myanmar,forest_pct,2018,observed,44.62,,
+MMR,Myanmar,forest_pct,2019,observed,44.18,,
+MMR,Myanmar,forest_pct,2020,observed,43.73,,
+MMR,Myanmar,forest_pct,2021,observed,43.29,,
+MMR,Myanmar,forest_pct,2022,observed,42.85,,
+MMR,Myanmar,forest_pct,2023,observed,42.4,,
+MMR,Myanmar,forest_pct,2024,observed,41.96,,
+MMR,Myanmar,forest_pct,2025,projected,41.52,41.47,41.58
+MMR,Myanmar,forest_pct,2026,projected,41.07,40.96,41.22
+MMR,Myanmar,forest_pct,2027,projected,40.62,40.48,40.95
+MMR,Myanmar,forest_pct,2028,projected,40.19,40.02,40.76
+MMR,Myanmar,forest_pct,2029,projected,39.76,39.53,40.63
+MMR,Myanmar,forest_pct,2030,projected,39.36,39.02,40.56
+NAM,Namibia,forest_pct,2015,observed,9.78,,
+NAM,Namibia,forest_pct,2016,observed,9.78,,
+NAM,Namibia,forest_pct,2017,observed,9.78,,
+NAM,Namibia,forest_pct,2018,observed,9.77,,
+NAM,Namibia,forest_pct,2019,observed,9.77,,
+NAM,Namibia,forest_pct,2020,observed,9.77,,
+NAM,Namibia,forest_pct,2021,observed,9.77,,
+NAM,Namibia,forest_pct,2022,observed,9.77,,
+NAM,Namibia,forest_pct,2023,observed,9.77,,
+NAM,Namibia,forest_pct,2024,observed,9.77,,
+NAM,Namibia,forest_pct,2025,projected,9.77,9.76,9.78
+NAM,Namibia,forest_pct,2026,projected,9.77,9.76,9.78
+NAM,Namibia,forest_pct,2027,projected,9.77,9.75,9.78
+NAM,Namibia,forest_pct,2028,projected,9.77,9.75,9.79
+NAM,Namibia,forest_pct,2029,projected,9.77,9.74,9.8
+NAM,Namibia,forest_pct,2030,projected,9.77,9.74,9.81
+NPL,Nepal,forest_pct,2015,observed,42.56,,
+NPL,Nepal,forest_pct,2016,observed,42.67,,
+NPL,Nepal,forest_pct,2017,observed,42.79,,
+NPL,Nepal,forest_pct,2018,observed,42.9,,
+NPL,Nepal,forest_pct,2019,observed,43.02,,
+NPL,Nepal,forest_pct,2020,observed,43.13,,
+NPL,Nepal,forest_pct,2021,observed,43.25,,
+NPL,Nepal,forest_pct,2022,observed,43.37,,
+NPL,Nepal,forest_pct,2023,observed,43.48,,
+NPL,Nepal,forest_pct,2024,observed,43.6,,
+NPL,Nepal,forest_pct,2025,projected,43.71,43.68,43.74
+NPL,Nepal,forest_pct,2026,projected,43.82,43.75,43.88
+NPL,Nepal,forest_pct,2027,projected,43.93,43.8,44.02
+NPL,Nepal,forest_pct,2028,projected,44.02,43.81,44.15
+NPL,Nepal,forest_pct,2029,projected,44.13,43.87,44.32
+NPL,Nepal,forest_pct,2030,projected,44.21,43.87,44.48
+NLD,Netherlands,forest_pct,2015,observed,10.84,,
+NLD,Netherlands,forest_pct,2016,observed,10.85,,
+NLD,Netherlands,forest_pct,2017,observed,10.86,,
+NLD,Netherlands,forest_pct,2018,observed,10.88,,
+NLD,Netherlands,forest_pct,2019,observed,10.89,,
+NLD,Netherlands,forest_pct,2020,observed,10.9,,
+NLD,Netherlands,forest_pct,2021,observed,10.92,,
+NLD,Netherlands,forest_pct,2022,observed,10.93,,
+NLD,Netherlands,forest_pct,2023,observed,10.94,,
+NLD,Netherlands,forest_pct,2024,observed,10.96,,
+NLD,Netherlands,forest_pct,2025,projected,10.97,10.96,10.98
+NLD,Netherlands,forest_pct,2026,projected,10.98,10.97,11.0
+NLD,Netherlands,forest_pct,2027,projected,10.99,10.97,11.01
+NLD,Netherlands,forest_pct,2028,projected,11.0,10.96,11.03
+NLD,Netherlands,forest_pct,2029,projected,11.01,10.96,11.05
+NLD,Netherlands,forest_pct,2030,projected,11.02,10.95,11.07
+NCL,New Caledonia,forest_pct,2015,observed,48.83,,
+NCL,New Caledonia,forest_pct,2016,observed,48.83,,
+NCL,New Caledonia,forest_pct,2017,observed,48.83,,
+NCL,New Caledonia,forest_pct,2018,observed,48.83,,
+NCL,New Caledonia,forest_pct,2019,observed,48.83,,
+NCL,New Caledonia,forest_pct,2020,observed,48.83,,
+NCL,New Caledonia,forest_pct,2021,observed,48.05,,
+NCL,New Caledonia,forest_pct,2022,observed,48.05,,
+NCL,New Caledonia,forest_pct,2023,observed,48.05,,
+NCL,New Caledonia,forest_pct,2024,observed,48.05,,
+NCL,New Caledonia,forest_pct,2025,projected,48.05,48.0,48.15
+NCL,New Caledonia,forest_pct,2026,projected,48.07,47.96,48.24
+NCL,New Caledonia,forest_pct,2027,projected,48.11,47.95,48.4
+NCL,New Caledonia,forest_pct,2028,projected,48.15,47.9,48.53
+NCL,New Caledonia,forest_pct,2029,projected,48.16,47.84,48.79
+NCL,New Caledonia,forest_pct,2030,projected,48.21,47.78,49.08
+NZL,New Zealand,forest_pct,2015,observed,37.4,,
+NZL,New Zealand,forest_pct,2016,observed,37.49,,
+NZL,New Zealand,forest_pct,2017,observed,37.58,,
+NZL,New Zealand,forest_pct,2018,observed,37.67,,
+NZL,New Zealand,forest_pct,2019,observed,37.76,,
+NZL,New Zealand,forest_pct,2020,observed,37.85,,
+NZL,New Zealand,forest_pct,2021,observed,38.1,,
+NZL,New Zealand,forest_pct,2022,observed,38.36,,
+NZL,New Zealand,forest_pct,2023,observed,38.62,,
+NZL,New Zealand,forest_pct,2024,observed,38.87,,
+NZL,New Zealand,forest_pct,2025,projected,39.14,39.04,39.22
+NZL,New Zealand,forest_pct,2026,projected,39.4,39.17,39.59
+NZL,New Zealand,forest_pct,2027,projected,39.63,39.29,39.99
+NZL,New Zealand,forest_pct,2028,projected,39.88,39.38,40.41
+NZL,New Zealand,forest_pct,2029,projected,40.1,39.44,40.83
+NZL,New Zealand,forest_pct,2030,projected,40.32,39.47,41.22
+NER,Niger,forest_pct,2015,observed,0.9,,
+NER,Niger,forest_pct,2016,observed,0.89,,
+NER,Niger,forest_pct,2017,observed,0.88,,
+NER,Niger,forest_pct,2018,observed,0.87,,
+NER,Niger,forest_pct,2019,observed,0.86,,
+NER,Niger,forest_pct,2020,observed,0.85,,
+NER,Niger,forest_pct,2021,observed,0.85,,
+NER,Niger,forest_pct,2022,observed,0.84,,
+NER,Niger,forest_pct,2023,observed,0.84,,
+NER,Niger,forest_pct,2024,observed,0.84,,
+NER,Niger,forest_pct,2025,projected,0.83,0.82,0.84
+NER,Niger,forest_pct,2026,projected,0.83,0.82,0.84
+NER,Niger,forest_pct,2027,projected,0.83,0.81,0.84
+NER,Niger,forest_pct,2028,projected,0.82,0.8,0.85
+NER,Niger,forest_pct,2029,projected,0.82,0.79,0.85
+NER,Niger,forest_pct,2030,projected,0.82,0.78,0.86
+NGA,Nigeria,forest_pct,2015,observed,20.2,,
+NGA,Nigeria,forest_pct,2016,observed,20.06,,
+NGA,Nigeria,forest_pct,2017,observed,19.92,,
+NGA,Nigeria,forest_pct,2018,observed,19.78,,
+NGA,Nigeria,forest_pct,2019,observed,19.64,,
+NGA,Nigeria,forest_pct,2020,observed,19.5,,
+NGA,Nigeria,forest_pct,2021,observed,19.37,,
+NGA,Nigeria,forest_pct,2022,observed,19.23,,
+NGA,Nigeria,forest_pct,2023,observed,19.09,,
+NGA,Nigeria,forest_pct,2024,observed,18.95,,
+NGA,Nigeria,forest_pct,2025,projected,18.81,18.79,18.83
+NGA,Nigeria,forest_pct,2026,projected,18.67,18.63,18.7
+NGA,Nigeria,forest_pct,2027,projected,18.52,18.48,18.61
+NGA,Nigeria,forest_pct,2028,projected,18.39,18.33,18.54
+NGA,Nigeria,forest_pct,2029,projected,18.25,18.17,18.48
+NGA,Nigeria,forest_pct,2030,projected,18.12,18.0,18.45
+MKD,North Macedonia,forest_pct,2015,observed,39.43,,
+MKD,North Macedonia,forest_pct,2016,observed,39.81,,
+MKD,North Macedonia,forest_pct,2017,observed,40.19,,
+MKD,North Macedonia,forest_pct,2018,observed,40.57,,
+MKD,North Macedonia,forest_pct,2019,observed,40.95,,
+MKD,North Macedonia,forest_pct,2020,observed,41.33,,
+MKD,North Macedonia,forest_pct,2021,observed,41.2,,
+MKD,North Macedonia,forest_pct,2022,observed,41.07,,
+MKD,North Macedonia,forest_pct,2023,observed,40.94,,
+MKD,North Macedonia,forest_pct,2024,observed,40.81,,
+MKD,North Macedonia,forest_pct,2025,projected,40.71,40.6,40.88
+MKD,North Macedonia,forest_pct,2026,projected,40.64,40.43,40.93
+MKD,North Macedonia,forest_pct,2027,projected,40.53,40.18,41.04
+MKD,North Macedonia,forest_pct,2028,projected,40.5,39.91,41.23
+MKD,North Macedonia,forest_pct,2029,projected,40.45,39.69,41.58
+MKD,North Macedonia,forest_pct,2030,projected,40.47,39.52,41.79
+MNP,Northern Mariana Islands,forest_pct,2015,observed,52.96,,
+MNP,Northern Mariana Islands,forest_pct,2016,observed,52.96,,
+MNP,Northern Mariana Islands,forest_pct,2017,observed,52.96,,
+MNP,Northern Mariana Islands,forest_pct,2018,observed,52.96,,
+MNP,Northern Mariana Islands,forest_pct,2019,observed,52.96,,
+MNP,Northern Mariana Islands,forest_pct,2020,observed,52.96,,
+MNP,Northern Mariana Islands,forest_pct,2021,observed,52.96,,
+MNP,Northern Mariana Islands,forest_pct,2022,observed,52.96,,
+MNP,Northern Mariana Islands,forest_pct,2023,observed,53.3,,
+MNP,Northern Mariana Islands,forest_pct,2024,observed,53.3,,
+MNP,Northern Mariana Islands,forest_pct,2025,projected,53.38,53.33,53.41
+MNP,Northern Mariana Islands,forest_pct,2026,projected,53.49,53.4,53.56
+MNP,Northern Mariana Islands,forest_pct,2027,projected,53.58,53.46,53.68
+MNP,Northern Mariana Islands,forest_pct,2028,projected,53.66,53.48,53.82
+MNP,Northern Mariana Islands,forest_pct,2029,projected,53.74,53.51,53.92
+MNP,Northern Mariana Islands,forest_pct,2030,projected,53.82,53.53,54.08
+NOR,Norway,forest_pct,2015,observed,33.22,,
+NOR,Norway,forest_pct,2016,observed,33.22,,
+NOR,Norway,forest_pct,2017,observed,33.22,,
+NOR,Norway,forest_pct,2018,observed,33.21,,
+NOR,Norway,forest_pct,2019,observed,33.21,,
+NOR,Norway,forest_pct,2020,observed,33.27,,
+NOR,Norway,forest_pct,2021,observed,33.27,,
+NOR,Norway,forest_pct,2022,observed,33.26,,
+NOR,Norway,forest_pct,2023,observed,33.25,,
+NOR,Norway,forest_pct,2024,observed,33.25,,
+NOR,Norway,forest_pct,2025,projected,33.24,33.23,33.25
+NOR,Norway,forest_pct,2026,projected,33.23,33.22,33.25
+NOR,Norway,forest_pct,2027,projected,33.23,33.21,33.25
+NOR,Norway,forest_pct,2028,projected,33.23,33.21,33.25
+NOR,Norway,forest_pct,2029,projected,33.22,33.19,33.25
+NOR,Norway,forest_pct,2030,projected,33.22,33.19,33.26
+OMN,Oman,forest_pct,2015,observed,0.01,,
+OMN,Oman,forest_pct,2016,observed,0.01,,
+OMN,Oman,forest_pct,2017,observed,0.01,,
+OMN,Oman,forest_pct,2018,observed,0.01,,
+OMN,Oman,forest_pct,2019,observed,0.01,,
+OMN,Oman,forest_pct,2020,observed,0.01,,
+OMN,Oman,forest_pct,2021,observed,0.01,,
+OMN,Oman,forest_pct,2022,observed,0.01,,
+OMN,Oman,forest_pct,2023,observed,0.01,,
+OMN,Oman,forest_pct,2024,observed,0.01,,
+OMN,Oman,forest_pct,2025,projected,0.01,0.0,0.01
+OMN,Oman,forest_pct,2026,projected,0.01,0.0,0.02
+OMN,Oman,forest_pct,2027,projected,0.0,0.0,0.02
+OMN,Oman,forest_pct,2028,projected,0.0,0.0,0.02
+OMN,Oman,forest_pct,2029,projected,0.01,0.0,0.03
+OMN,Oman,forest_pct,2030,projected,0.01,0.0,0.04
+PAK,Pakistan,forest_pct,2015,observed,3.94,,
+PAK,Pakistan,forest_pct,2016,observed,3.95,,
+PAK,Pakistan,forest_pct,2017,observed,3.97,,
+PAK,Pakistan,forest_pct,2018,observed,3.98,,
+PAK,Pakistan,forest_pct,2019,observed,3.99,,
+PAK,Pakistan,forest_pct,2020,observed,4.01,,
+PAK,Pakistan,forest_pct,2021,observed,4.03,,
+PAK,Pakistan,forest_pct,2022,observed,4.06,,
+PAK,Pakistan,forest_pct,2023,observed,4.09,,
+PAK,Pakistan,forest_pct,2024,observed,4.11,,
+PAK,Pakistan,forest_pct,2025,projected,4.14,4.13,4.15
+PAK,Pakistan,forest_pct,2026,projected,4.17,4.15,4.19
+PAK,Pakistan,forest_pct,2027,projected,4.19,4.15,4.22
+PAK,Pakistan,forest_pct,2028,projected,4.21,4.17,4.26
+PAK,Pakistan,forest_pct,2029,projected,4.23,4.17,4.31
+PAK,Pakistan,forest_pct,2030,projected,4.25,4.17,4.36
+PLW,Palau,forest_pct,2015,observed,89.11,,
+PLW,Palau,forest_pct,2016,observed,89.3,,
+PLW,Palau,forest_pct,2017,observed,89.48,,
+PLW,Palau,forest_pct,2018,observed,89.67,,
+PLW,Palau,forest_pct,2019,observed,89.85,,
+PLW,Palau,forest_pct,2020,observed,90.24,,
+PLW,Palau,forest_pct,2021,observed,90.44,,
+PLW,Palau,forest_pct,2022,observed,90.63,,
+PLW,Palau,forest_pct,2023,observed,90.83,,
+PLW,Palau,forest_pct,2024,observed,90.83,,
+PLW,Palau,forest_pct,2025,projected,90.88,90.8,90.93
+PLW,Palau,forest_pct,2026,projected,90.96,90.79,91.05
+PLW,Palau,forest_pct,2027,projected,91.01,90.79,91.15
+PLW,Palau,forest_pct,2028,projected,91.07,90.76,91.31
+PLW,Palau,forest_pct,2029,projected,91.16,90.68,91.45
+PLW,Palau,forest_pct,2030,projected,91.24,90.59,91.59
+PAN,Panama,forest_pct,2015,observed,62.67,,
+PAN,Panama,forest_pct,2016,observed,62.62,,
+PAN,Panama,forest_pct,2017,observed,62.58,,
+PAN,Panama,forest_pct,2018,observed,62.49,,
+PAN,Panama,forest_pct,2019,observed,62.45,,
+PAN,Panama,forest_pct,2020,observed,62.41,,
+PAN,Panama,forest_pct,2021,observed,62.37,,
+PAN,Panama,forest_pct,2022,observed,62.33,,
+PAN,Panama,forest_pct,2023,observed,62.29,,
+PAN,Panama,forest_pct,2024,observed,62.25,,
+PAN,Panama,forest_pct,2025,projected,62.21,62.2,62.22
+PAN,Panama,forest_pct,2026,projected,62.17,62.15,62.18
+PAN,Panama,forest_pct,2027,projected,62.13,62.11,62.16
+PAN,Panama,forest_pct,2028,projected,62.08,62.06,62.13
+PAN,Panama,forest_pct,2029,projected,62.04,62.0,62.12
+PAN,Panama,forest_pct,2030,projected,62.01,61.96,62.1
+PNG,Papua New Guinea,forest_pct,2015,observed,75.42,,
+PNG,Papua New Guinea,forest_pct,2016,observed,75.37,,
+PNG,Papua New Guinea,forest_pct,2017,observed,75.32,,
+PNG,Papua New Guinea,forest_pct,2018,observed,75.28,,
+PNG,Papua New Guinea,forest_pct,2019,observed,75.23,,
+PNG,Papua New Guinea,forest_pct,2020,observed,75.18,,
+PNG,Papua New Guinea,forest_pct,2021,observed,75.18,,
+PNG,Papua New Guinea,forest_pct,2022,observed,75.17,,
+PNG,Papua New Guinea,forest_pct,2023,observed,75.16,,
+PNG,Papua New Guinea,forest_pct,2024,observed,75.15,,
+PNG,Papua New Guinea,forest_pct,2025,projected,75.14,75.13,75.15
+PNG,Papua New Guinea,forest_pct,2026,projected,75.13,75.12,75.14
+PNG,Papua New Guinea,forest_pct,2027,projected,75.13,75.11,75.14
+PNG,Papua New Guinea,forest_pct,2028,projected,75.12,75.1,75.14
+PNG,Papua New Guinea,forest_pct,2029,projected,75.11,75.08,75.15
+PNG,Papua New Guinea,forest_pct,2030,projected,75.1,75.07,75.15
+PRY,Paraguay,forest_pct,2015,observed,41.2,,
+PRY,Paraguay,forest_pct,2016,observed,40.57,,
+PRY,Paraguay,forest_pct,2017,observed,39.94,,
+PRY,Paraguay,forest_pct,2018,observed,39.31,,
+PRY,Paraguay,forest_pct,2019,observed,38.68,,
+PRY,Paraguay,forest_pct,2020,observed,38.05,,
+PRY,Paraguay,forest_pct,2021,observed,37.63,,
+PRY,Paraguay,forest_pct,2022,observed,37.34,,
+PRY,Paraguay,forest_pct,2023,observed,36.93,,
+PRY,Paraguay,forest_pct,2024,observed,36.52,,
+PRY,Paraguay,forest_pct,2025,projected,36.12,36.02,36.21
+PRY,Paraguay,forest_pct,2026,projected,35.7,35.55,35.87
+PRY,Paraguay,forest_pct,2027,projected,35.34,35.13,35.63
+PRY,Paraguay,forest_pct,2028,projected,34.97,34.62,35.43
+PRY,Paraguay,forest_pct,2029,projected,34.59,34.1,35.21
+PRY,Paraguay,forest_pct,2030,projected,34.24,33.58,35.17
+PER,Peru,forest_pct,2015,observed,54.34,,
+PER,Peru,forest_pct,2016,observed,54.2,,
+PER,Peru,forest_pct,2017,observed,54.06,,
+PER,Peru,forest_pct,2018,observed,53.92,,
+PER,Peru,forest_pct,2019,observed,53.78,,
+PER,Peru,forest_pct,2020,observed,53.64,,
+PER,Peru,forest_pct,2021,observed,53.4,,
+PER,Peru,forest_pct,2022,observed,53.17,,
+PER,Peru,forest_pct,2023,observed,52.94,,
+PER,Peru,forest_pct,2024,observed,52.7,,
+PER,Peru,forest_pct,2025,projected,52.47,52.42,52.52
+PER,Peru,forest_pct,2026,projected,52.24,52.17,52.33
+PER,Peru,forest_pct,2027,projected,52.02,51.89,52.18
+PER,Peru,forest_pct,2028,projected,51.81,51.62,52.04
+PER,Peru,forest_pct,2029,projected,51.61,51.36,51.97
+PER,Peru,forest_pct,2030,projected,51.42,51.05,51.84
+PHL,Philippines,forest_pct,2015,observed,23.52,,
+PHL,Philippines,forest_pct,2016,observed,23.67,,
+PHL,Philippines,forest_pct,2017,observed,23.81,,
+PHL,Philippines,forest_pct,2018,observed,23.95,,
+PHL,Philippines,forest_pct,2019,observed,24.09,,
+PHL,Philippines,forest_pct,2020,observed,24.24,,
+PHL,Philippines,forest_pct,2021,observed,24.38,,
+PHL,Philippines,forest_pct,2022,observed,24.52,,
+PHL,Philippines,forest_pct,2023,observed,24.66,,
+PHL,Philippines,forest_pct,2024,observed,24.81,,
+PHL,Philippines,forest_pct,2025,projected,24.94,24.9,24.97
+PHL,Philippines,forest_pct,2026,projected,25.08,24.98,25.16
+PHL,Philippines,forest_pct,2027,projected,25.21,25.03,25.35
+PHL,Philippines,forest_pct,2028,projected,25.34,25.05,25.56
+PHL,Philippines,forest_pct,2029,projected,25.47,25.1,25.82
+PHL,Philippines,forest_pct,2030,projected,25.6,25.14,26.02
+POL,Poland,forest_pct,2015,observed,30.77,,
+POL,Poland,forest_pct,2016,observed,30.79,,
+POL,Poland,forest_pct,2017,observed,30.82,,
+POL,Poland,forest_pct,2018,observed,30.85,,
+POL,Poland,forest_pct,2019,observed,30.89,,
+POL,Poland,forest_pct,2020,observed,30.92,,
+POL,Poland,forest_pct,2021,observed,30.94,,
+POL,Poland,forest_pct,2022,observed,30.96,,
+POL,Poland,forest_pct,2023,observed,30.96,,
+POL,Poland,forest_pct,2024,observed,31.0,,
+POL,Poland,forest_pct,2025,projected,31.03,31.02,31.04
+POL,Poland,forest_pct,2026,projected,31.06,31.04,31.08
+POL,Poland,forest_pct,2027,projected,31.08,31.04,31.12
+POL,Poland,forest_pct,2028,projected,31.11,31.05,31.16
+POL,Poland,forest_pct,2029,projected,31.13,31.05,31.22
+POL,Poland,forest_pct,2030,projected,31.16,31.05,31.27
+PRT,Portugal,forest_pct,2015,observed,36.15,,
+PRT,Portugal,forest_pct,2016,observed,36.2,,
+PRT,Portugal,forest_pct,2017,observed,36.25,,
+PRT,Portugal,forest_pct,2018,observed,36.3,,
+PRT,Portugal,forest_pct,2019,observed,36.35,,
+PRT,Portugal,forest_pct,2020,observed,36.4,,
+PRT,Portugal,forest_pct,2021,observed,36.46,,
+PRT,Portugal,forest_pct,2022,observed,36.52,,
+PRT,Portugal,forest_pct,2023,observed,36.58,,
+PRT,Portugal,forest_pct,2024,observed,36.65,,
+PRT,Portugal,forest_pct,2025,projected,36.71,36.69,36.72
+PRT,Portugal,forest_pct,2026,projected,36.77,36.73,36.8
+PRT,Portugal,forest_pct,2027,projected,36.83,36.76,36.88
+PRT,Portugal,forest_pct,2028,projected,36.88,36.79,36.96
+PRT,Portugal,forest_pct,2029,projected,36.94,36.8,37.05
+PRT,Portugal,forest_pct,2030,projected,36.99,36.82,37.14
+PRI,Puerto Rico (US),forest_pct,2015,observed,55.04,,
+PRI,Puerto Rico (US),forest_pct,2016,observed,54.45,,
+PRI,Puerto Rico (US),forest_pct,2017,observed,53.86,,
+PRI,Puerto Rico (US),forest_pct,2018,observed,53.27,,
+PRI,Puerto Rico (US),forest_pct,2019,observed,52.69,,
+PRI,Puerto Rico (US),forest_pct,2020,observed,52.1,,
+PRI,Puerto Rico (US),forest_pct,2021,observed,51.51,,
+PRI,Puerto Rico (US),forest_pct,2022,observed,50.92,,
+PRI,Puerto Rico (US),forest_pct,2023,observed,50.34,,
+PRI,Puerto Rico (US),forest_pct,2024,observed,49.75,,
+PRI,Puerto Rico (US),forest_pct,2025,projected,49.16,49.04,49.25
+PRI,Puerto Rico (US),forest_pct,2026,projected,48.55,48.41,48.71
+PRI,Puerto Rico (US),forest_pct,2027,projected,47.95,47.72,48.24
+PRI,Puerto Rico (US),forest_pct,2028,projected,47.38,47.05,47.78
+PRI,Puerto Rico (US),forest_pct,2029,projected,46.83,46.28,47.41
+PRI,Puerto Rico (US),forest_pct,2030,projected,46.26,45.52,46.98
+QAT,Qatar,forest_pct,2015,observed,0.12,,
+QAT,Qatar,forest_pct,2016,observed,0.12,,
+QAT,Qatar,forest_pct,2017,observed,0.12,,
+QAT,Qatar,forest_pct,2018,observed,0.12,,
+QAT,Qatar,forest_pct,2019,observed,0.12,,
+QAT,Qatar,forest_pct,2020,observed,0.12,,
+QAT,Qatar,forest_pct,2021,observed,0.12,,
+QAT,Qatar,forest_pct,2022,observed,0.12,,
+QAT,Qatar,forest_pct,2023,observed,0.12,,
+QAT,Qatar,forest_pct,2024,observed,0.12,,
+QAT,Qatar,forest_pct,2025,projected,0.12,0.12,0.13
+QAT,Qatar,forest_pct,2026,projected,0.12,0.11,0.13
+QAT,Qatar,forest_pct,2027,projected,0.12,0.11,0.14
+QAT,Qatar,forest_pct,2028,projected,0.12,0.1,0.14
+QAT,Qatar,forest_pct,2029,projected,0.13,0.09,0.15
+QAT,Qatar,forest_pct,2030,projected,0.13,0.09,0.16
+ROU,Romania,forest_pct,2015,observed,29.99,,
+ROU,Romania,forest_pct,2016,observed,30.02,,
+ROU,Romania,forest_pct,2017,observed,30.04,,
+ROU,Romania,forest_pct,2018,observed,30.07,,
+ROU,Romania,forest_pct,2019,observed,30.09,,
+ROU,Romania,forest_pct,2020,observed,30.12,,
+ROU,Romania,forest_pct,2021,observed,30.14,,
+ROU,Romania,forest_pct,2022,observed,30.16,,
+ROU,Romania,forest_pct,2023,observed,30.19,,
+ROU,Romania,forest_pct,2024,observed,30.21,,
+ROU,Romania,forest_pct,2025,projected,30.24,30.22,30.25
+ROU,Romania,forest_pct,2026,projected,30.26,30.23,30.28
+ROU,Romania,forest_pct,2027,projected,30.28,30.23,30.31
+ROU,Romania,forest_pct,2028,projected,30.3,30.23,30.37
+ROU,Romania,forest_pct,2029,projected,30.32,30.23,30.43
+ROU,Romania,forest_pct,2030,projected,30.34,30.24,30.49
+RUS,Russian Federation,forest_pct,2015,observed,50.27,,
+RUS,Russian Federation,forest_pct,2016,observed,50.33,,
+RUS,Russian Federation,forest_pct,2017,observed,50.39,,
+RUS,Russian Federation,forest_pct,2018,observed,50.46,,
+RUS,Russian Federation,forest_pct,2019,observed,50.52,,
+RUS,Russian Federation,forest_pct,2020,observed,50.59,,
+RUS,Russian Federation,forest_pct,2021,observed,50.64,,
+RUS,Russian Federation,forest_pct,2022,observed,50.69,,
+RUS,Russian Federation,forest_pct,2023,observed,50.74,,
+RUS,Russian Federation,forest_pct,2024,observed,50.79,,
+RUS,Russian Federation,forest_pct,2025,projected,50.84,50.82,50.85
+RUS,Russian Federation,forest_pct,2026,projected,50.89,50.85,50.92
+RUS,Russian Federation,forest_pct,2027,projected,50.94,50.86,50.98
+RUS,Russian Federation,forest_pct,2028,projected,50.98,50.88,51.07
+RUS,Russian Federation,forest_pct,2029,projected,51.03,50.9,51.16
+RUS,Russian Federation,forest_pct,2030,projected,51.08,50.91,51.22
+RWA,Rwanda,forest_pct,2015,observed,19.82,,
+RWA,Rwanda,forest_pct,2016,observed,20.41,,
+RWA,Rwanda,forest_pct,2017,observed,21.0,,
+RWA,Rwanda,forest_pct,2018,observed,21.59,,
+RWA,Rwanda,forest_pct,2019,observed,22.18,,
+RWA,Rwanda,forest_pct,2020,observed,22.77,,
+RWA,Rwanda,forest_pct,2021,observed,24.25,,
+RWA,Rwanda,forest_pct,2022,observed,24.86,,
+RWA,Rwanda,forest_pct,2023,observed,25.47,,
+RWA,Rwanda,forest_pct,2024,observed,26.09,,
+RWA,Rwanda,forest_pct,2025,projected,26.71,26.38,26.92
+RWA,Rwanda,forest_pct,2026,projected,27.28,26.56,27.68
+RWA,Rwanda,forest_pct,2027,projected,27.85,26.74,28.46
+RWA,Rwanda,forest_pct,2028,projected,28.45,26.67,29.39
+RWA,Rwanda,forest_pct,2029,projected,28.99,26.63,30.2
+RWA,Rwanda,forest_pct,2030,projected,29.34,26.63,30.92
+WSM,Samoa,forest_pct,2015,observed,58.15,,
+WSM,Samoa,forest_pct,2016,observed,57.98,,
+WSM,Samoa,forest_pct,2017,observed,58.85,,
+WSM,Samoa,forest_pct,2018,observed,58.68,,
+WSM,Samoa,forest_pct,2019,observed,58.5,,
+WSM,Samoa,forest_pct,2020,observed,58.33,,
+WSM,Samoa,forest_pct,2021,observed,58.16,,
+WSM,Samoa,forest_pct,2022,observed,57.99,,
+WSM,Samoa,forest_pct,2023,observed,57.81,,
+WSM,Samoa,forest_pct,2024,observed,57.64,,
+WSM,Samoa,forest_pct,2025,projected,57.49,57.38,57.63
+WSM,Samoa,forest_pct,2026,projected,57.33,57.08,57.63
+WSM,Samoa,forest_pct,2027,projected,57.25,56.81,57.71
+WSM,Samoa,forest_pct,2028,projected,57.19,56.57,57.76
+WSM,Samoa,forest_pct,2029,projected,57.04,56.3,57.78
+WSM,Samoa,forest_pct,2030,projected,57.02,56.04,57.92
+SMR,San Marino,forest_pct,2015,observed,16.67,,
+SMR,San Marino,forest_pct,2016,observed,16.67,,
+SMR,San Marino,forest_pct,2017,observed,16.67,,
+SMR,San Marino,forest_pct,2018,observed,16.67,,
+SMR,San Marino,forest_pct,2019,observed,16.67,,
+SMR,San Marino,forest_pct,2020,observed,16.67,,
+SMR,San Marino,forest_pct,2021,observed,16.67,,
+SMR,San Marino,forest_pct,2022,observed,16.34,,
+SMR,San Marino,forest_pct,2023,observed,16.34,,
+SMR,San Marino,forest_pct,2024,observed,16.34,,
+SMR,San Marino,forest_pct,2025,projected,16.33,16.29,16.4
+SMR,San Marino,forest_pct,2026,projected,16.33,16.27,16.46
+SMR,San Marino,forest_pct,2027,projected,16.32,16.22,16.53
+SMR,San Marino,forest_pct,2028,projected,16.34,16.2,16.61
+SMR,San Marino,forest_pct,2029,projected,16.34,16.16,16.76
+SMR,San Marino,forest_pct,2030,projected,16.36,16.12,16.87
+STP,Sao Tome and Principe,forest_pct,2015,observed,57.32,,
+STP,Sao Tome and Principe,forest_pct,2016,observed,57.34,,
+STP,Sao Tome and Principe,forest_pct,2017,observed,57.38,,
+STP,Sao Tome and Principe,forest_pct,2018,observed,57.4,,
+STP,Sao Tome and Principe,forest_pct,2019,observed,57.43,,
+STP,Sao Tome and Principe,forest_pct,2020,observed,57.45,,
+STP,Sao Tome and Principe,forest_pct,2021,observed,57.48,,
+STP,Sao Tome and Principe,forest_pct,2022,observed,57.5,,
+STP,Sao Tome and Principe,forest_pct,2023,observed,57.53,,
+STP,Sao Tome and Principe,forest_pct,2024,observed,57.55,,
+STP,Sao Tome and Principe,forest_pct,2025,projected,57.57,57.56,57.59
+STP,Sao Tome and Principe,forest_pct,2026,projected,57.6,57.57,57.61
+STP,Sao Tome and Principe,forest_pct,2027,projected,57.62,57.57,57.64
+STP,Sao Tome and Principe,forest_pct,2028,projected,57.64,57.57,57.68
+STP,Sao Tome and Principe,forest_pct,2029,projected,57.66,57.57,57.71
+STP,Sao Tome and Principe,forest_pct,2030,projected,57.67,57.56,57.74
+SAU,Saudi Arabia,forest_pct,2015,observed,1.29,,
+SAU,Saudi Arabia,forest_pct,2016,observed,1.29,,
+SAU,Saudi Arabia,forest_pct,2017,observed,1.29,,
+SAU,Saudi Arabia,forest_pct,2018,observed,1.29,,
+SAU,Saudi Arabia,forest_pct,2019,observed,1.29,,
+SAU,Saudi Arabia,forest_pct,2020,observed,1.29,,
+SAU,Saudi Arabia,forest_pct,2021,observed,1.29,,
+SAU,Saudi Arabia,forest_pct,2022,observed,1.29,,
+SAU,Saudi Arabia,forest_pct,2023,observed,1.29,,
+SAU,Saudi Arabia,forest_pct,2024,observed,1.29,,
+SAU,Saudi Arabia,forest_pct,2025,projected,1.29,1.28,1.3
+SAU,Saudi Arabia,forest_pct,2026,projected,1.29,1.28,1.3
+SAU,Saudi Arabia,forest_pct,2027,projected,1.29,1.27,1.31
+SAU,Saudi Arabia,forest_pct,2028,projected,1.29,1.27,1.32
+SAU,Saudi Arabia,forest_pct,2029,projected,1.3,1.27,1.33
+SAU,Saudi Arabia,forest_pct,2030,projected,1.3,1.26,1.35
+SEN,Senegal,forest_pct,2015,observed,45.73,,
+SEN,Senegal,forest_pct,2016,observed,45.65,,
+SEN,Senegal,forest_pct,2017,observed,45.57,,
+SEN,Senegal,forest_pct,2018,observed,45.49,,
+SEN,Senegal,forest_pct,2019,observed,45.41,,
+SEN,Senegal,forest_pct,2020,observed,45.33,,
+SEN,Senegal,forest_pct,2021,observed,45.25,,
+SEN,Senegal,forest_pct,2022,observed,45.17,,
+SEN,Senegal,forest_pct,2023,observed,45.09,,
+SEN,Senegal,forest_pct,2024,observed,45.01,,
+SEN,Senegal,forest_pct,2025,projected,44.92,44.91,44.94
+SEN,Senegal,forest_pct,2026,projected,44.84,44.82,44.86
+SEN,Senegal,forest_pct,2027,projected,44.76,44.73,44.81
+SEN,Senegal,forest_pct,2028,projected,44.68,44.63,44.76
+SEN,Senegal,forest_pct,2029,projected,44.61,44.53,44.71
+SEN,Senegal,forest_pct,2030,projected,44.53,44.42,44.66
+SRB,Serbia,forest_pct,2015,observed,35.2,,
+SRB,Serbia,forest_pct,2016,observed,35.65,,
+SRB,Serbia,forest_pct,2017,observed,36.11,,
+SRB,Serbia,forest_pct,2018,observed,36.56,,
+SRB,Serbia,forest_pct,2019,observed,37.01,,
+SRB,Serbia,forest_pct,2020,observed,37.41,,
+SRB,Serbia,forest_pct,2021,observed,37.86,,
+SRB,Serbia,forest_pct,2022,observed,38.32,,
+SRB,Serbia,forest_pct,2023,observed,38.77,,
+SRB,Serbia,forest_pct,2024,observed,39.22,,
+SRB,Serbia,forest_pct,2025,projected,39.67,39.51,39.78
+SRB,Serbia,forest_pct,2026,projected,40.11,39.79,40.32
+SRB,Serbia,forest_pct,2027,projected,40.51,39.93,41.01
+SRB,Serbia,forest_pct,2028,projected,40.89,40.04,41.66
+SRB,Serbia,forest_pct,2029,projected,41.3,40.07,42.35
+SRB,Serbia,forest_pct,2030,projected,41.66,40.13,43.11
+SYC,Seychelles,forest_pct,2015,observed,62.39,,
+SYC,Seychelles,forest_pct,2016,observed,61.91,,
+SYC,Seychelles,forest_pct,2017,observed,61.43,,
+SYC,Seychelles,forest_pct,2018,observed,60.98,,
+SYC,Seychelles,forest_pct,2019,observed,60.5,,
+SYC,Seychelles,forest_pct,2020,observed,60.02,,
+SYC,Seychelles,forest_pct,2021,observed,59.54,,
+SYC,Seychelles,forest_pct,2022,observed,59.45,,
+SYC,Seychelles,forest_pct,2023,observed,58.99,,
+SYC,Seychelles,forest_pct,2024,observed,58.51,,
+SYC,Seychelles,forest_pct,2025,projected,58.08,57.98,58.17
+SYC,Seychelles,forest_pct,2026,projected,57.62,57.42,57.77
+SYC,Seychelles,forest_pct,2027,projected,57.19,56.87,57.43
+SYC,Seychelles,forest_pct,2028,projected,56.78,56.27,57.1
+SYC,Seychelles,forest_pct,2029,projected,56.37,55.55,56.84
+SYC,Seychelles,forest_pct,2030,projected,55.98,54.68,56.6
+SLE,Sierra Leone,forest_pct,2015,observed,36.49,,
+SLE,Sierra Leone,forest_pct,2016,observed,36.21,,
+SLE,Sierra Leone,forest_pct,2017,observed,35.94,,
+SLE,Sierra Leone,forest_pct,2018,observed,35.67,,
+SLE,Sierra Leone,forest_pct,2019,observed,35.39,,
+SLE,Sierra Leone,forest_pct,2020,observed,35.12,,
+SLE,Sierra Leone,forest_pct,2021,observed,34.85,,
+SLE,Sierra Leone,forest_pct,2022,observed,34.57,,
+SLE,Sierra Leone,forest_pct,2023,observed,34.3,,
+SLE,Sierra Leone,forest_pct,2024,observed,34.03,,
+SLE,Sierra Leone,forest_pct,2025,projected,33.75,33.71,33.8
+SLE,Sierra Leone,forest_pct,2026,projected,33.48,33.41,33.57
+SLE,Sierra Leone,forest_pct,2027,projected,33.2,33.12,33.41
+SLE,Sierra Leone,forest_pct,2028,projected,32.93,32.81,33.28
+SLE,Sierra Leone,forest_pct,2029,projected,32.67,32.52,33.15
+SLE,Sierra Leone,forest_pct,2030,projected,32.41,32.19,32.99
+SGP,Singapore,forest_pct,2015,observed,23.25,,
+SGP,Singapore,forest_pct,2016,observed,23.07,,
+SGP,Singapore,forest_pct,2017,observed,22.77,,
+SGP,Singapore,forest_pct,2018,observed,22.53,,
+SGP,Singapore,forest_pct,2019,observed,22.27,,
+SGP,Singapore,forest_pct,2020,observed,22.03,,
+SGP,Singapore,forest_pct,2021,observed,22.01,,
+SGP,Singapore,forest_pct,2022,observed,21.87,,
+SGP,Singapore,forest_pct,2023,observed,21.84,,
+SGP,Singapore,forest_pct,2024,observed,21.8,,
+SGP,Singapore,forest_pct,2025,projected,21.76,21.72,21.8
+SGP,Singapore,forest_pct,2026,projected,21.72,21.65,21.81
+SGP,Singapore,forest_pct,2027,projected,21.66,21.57,21.78
+SGP,Singapore,forest_pct,2028,projected,21.63,21.52,21.79
+SGP,Singapore,forest_pct,2029,projected,21.59,21.4,21.85
+SGP,Singapore,forest_pct,2030,projected,21.54,21.3,21.92
+SXM,Sint Maarten (Dutch part),forest_pct,2015,observed,8.82,,
+SXM,Sint Maarten (Dutch part),forest_pct,2016,observed,8.82,,
+SXM,Sint Maarten (Dutch part),forest_pct,2017,observed,8.82,,
+SXM,Sint Maarten (Dutch part),forest_pct,2018,observed,8.82,,
+SXM,Sint Maarten (Dutch part),forest_pct,2019,observed,8.82,,
+SXM,Sint Maarten (Dutch part),forest_pct,2020,observed,8.82,,
+SXM,Sint Maarten (Dutch part),forest_pct,2021,observed,8.82,,
+SXM,Sint Maarten (Dutch part),forest_pct,2022,observed,8.82,,
+SXM,Sint Maarten (Dutch part),forest_pct,2023,observed,8.82,,
+SXM,Sint Maarten (Dutch part),forest_pct,2024,observed,8.82,,
+SXM,Sint Maarten (Dutch part),forest_pct,2025,projected,8.82,8.82,8.83
+SXM,Sint Maarten (Dutch part),forest_pct,2026,projected,8.82,8.81,8.84
+SXM,Sint Maarten (Dutch part),forest_pct,2027,projected,8.82,8.81,8.84
+SXM,Sint Maarten (Dutch part),forest_pct,2028,projected,8.82,8.8,8.85
+SXM,Sint Maarten (Dutch part),forest_pct,2029,projected,8.82,8.8,8.86
+SXM,Sint Maarten (Dutch part),forest_pct,2030,projected,8.83,8.79,8.88
+SVK,Slovak Republic,forest_pct,2015,observed,39.97,,
+SVK,Slovak Republic,forest_pct,2016,observed,40.01,,
+SVK,Slovak Republic,forest_pct,2017,observed,40.05,,
+SVK,Slovak Republic,forest_pct,2018,observed,40.09,,
+SVK,Slovak Republic,forest_pct,2019,observed,40.13,,
+SVK,Slovak Republic,forest_pct,2020,observed,40.17,,
+SVK,Slovak Republic,forest_pct,2021,observed,40.21,,
+SVK,Slovak Republic,forest_pct,2022,observed,40.24,,
+SVK,Slovak Republic,forest_pct,2023,observed,40.28,,
+SVK,Slovak Republic,forest_pct,2024,observed,40.32,,
+SVK,Slovak Republic,forest_pct,2025,projected,40.36,40.34,40.37
+SVK,Slovak Republic,forest_pct,2026,projected,40.4,40.37,40.41
+SVK,Slovak Republic,forest_pct,2027,projected,40.43,40.39,40.47
+SVK,Slovak Republic,forest_pct,2028,projected,40.47,40.39,40.53
+SVK,Slovak Republic,forest_pct,2029,projected,40.5,40.4,40.59
+SVK,Slovak Republic,forest_pct,2030,projected,40.54,40.41,40.65
+SVN,Slovenia,forest_pct,2015,observed,61.96,,
+SVN,Slovenia,forest_pct,2016,observed,61.92,,
+SVN,Slovenia,forest_pct,2017,observed,61.89,,
+SVN,Slovenia,forest_pct,2018,observed,61.85,,
+SVN,Slovenia,forest_pct,2019,observed,61.81,,
+SVN,Slovenia,forest_pct,2020,observed,61.77,,
+SVN,Slovenia,forest_pct,2021,observed,61.77,,
+SVN,Slovenia,forest_pct,2022,observed,61.76,,
+SVN,Slovenia,forest_pct,2023,observed,61.77,,
+SVN,Slovenia,forest_pct,2024,observed,61.77,,
+SVN,Slovenia,forest_pct,2025,projected,61.76,61.76,61.77
+SVN,Slovenia,forest_pct,2026,projected,61.76,61.75,61.78
+SVN,Slovenia,forest_pct,2027,projected,61.76,61.75,61.78
+SVN,Slovenia,forest_pct,2028,projected,61.76,61.74,61.78
+SVN,Slovenia,forest_pct,2029,projected,61.76,61.73,61.79
+SVN,Slovenia,forest_pct,2030,projected,61.76,61.72,61.8
+SLB,Solomon Islands,forest_pct,2015,observed,90.08,,
+SLB,Solomon Islands,forest_pct,2016,observed,90.05,,
+SLB,Solomon Islands,forest_pct,2017,observed,90.03,,
+SLB,Solomon Islands,forest_pct,2018,observed,90.0,,
+SLB,Solomon Islands,forest_pct,2019,observed,89.97,,
+SLB,Solomon Islands,forest_pct,2020,observed,89.95,,
+SLB,Solomon Islands,forest_pct,2021,observed,89.92,,
+SLB,Solomon Islands,forest_pct,2022,observed,89.89,,
+SLB,Solomon Islands,forest_pct,2023,observed,89.87,,
+SLB,Solomon Islands,forest_pct,2024,observed,89.84,,
+SLB,Solomon Islands,forest_pct,2025,projected,89.82,89.81,89.82
+SLB,Solomon Islands,forest_pct,2026,projected,89.79,89.78,89.81
+SLB,Solomon Islands,forest_pct,2027,projected,89.77,89.74,89.8
+SLB,Solomon Islands,forest_pct,2028,projected,89.74,89.71,89.79
+SLB,Solomon Islands,forest_pct,2029,projected,89.72,89.68,89.79
+SLB,Solomon Islands,forest_pct,2030,projected,89.7,89.64,89.79
+SOM,"Somalia, Fed. Rep.",forest_pct,2015,observed,9.53,,
+SOM,"Somalia, Fed. Rep.",forest_pct,2016,observed,9.29,,
+SOM,"Somalia, Fed. Rep.",forest_pct,2017,observed,9.04,,
+SOM,"Somalia, Fed. Rep.",forest_pct,2018,observed,8.79,,
+SOM,"Somalia, Fed. Rep.",forest_pct,2019,observed,8.55,,
+SOM,"Somalia, Fed. Rep.",forest_pct,2020,observed,8.3,,
+SOM,"Somalia, Fed. Rep.",forest_pct,2021,observed,8.18,,
+SOM,"Somalia, Fed. Rep.",forest_pct,2022,observed,8.06,,
+SOM,"Somalia, Fed. Rep.",forest_pct,2023,observed,7.94,,
+SOM,"Somalia, Fed. Rep.",forest_pct,2024,observed,7.82,,
+SOM,"Somalia, Fed. Rep.",forest_pct,2025,projected,7.7,7.66,7.74
+SOM,"Somalia, Fed. Rep.",forest_pct,2026,projected,7.58,7.52,7.67
+SOM,"Somalia, Fed. Rep.",forest_pct,2027,projected,7.47,7.36,7.6
+SOM,"Somalia, Fed. Rep.",forest_pct,2028,projected,7.37,7.22,7.61
+SOM,"Somalia, Fed. Rep.",forest_pct,2029,projected,7.26,7.06,7.61
+SOM,"Somalia, Fed. Rep.",forest_pct,2030,projected,7.15,6.89,7.66
+ZAF,South Africa,forest_pct,2015,observed,18.14,,
+ZAF,South Africa,forest_pct,2016,observed,18.21,,
+ZAF,South Africa,forest_pct,2017,observed,18.28,,
+ZAF,South Africa,forest_pct,2018,observed,18.36,,
+ZAF,South Africa,forest_pct,2019,observed,18.43,,
+ZAF,South Africa,forest_pct,2020,observed,18.5,,
+ZAF,South Africa,forest_pct,2021,observed,18.57,,
+ZAF,South Africa,forest_pct,2022,observed,18.65,,
+ZAF,South Africa,forest_pct,2023,observed,18.72,,
+ZAF,South Africa,forest_pct,2024,observed,18.79,,
+ZAF,South Africa,forest_pct,2025,projected,18.86,18.84,18.88
+ZAF,South Africa,forest_pct,2026,projected,18.93,18.88,18.97
+ZAF,South Africa,forest_pct,2027,projected,18.99,18.92,19.07
+ZAF,South Africa,forest_pct,2028,projected,19.06,18.94,19.17
+ZAF,South Africa,forest_pct,2029,projected,19.12,18.97,19.28
+ZAF,South Africa,forest_pct,2030,projected,19.18,19.01,19.37
+SSD,South Sudan,forest_pct,2015,observed,11.33,,
+SSD,South Sudan,forest_pct,2016,observed,11.32,,
+SSD,South Sudan,forest_pct,2017,observed,11.32,,
+SSD,South Sudan,forest_pct,2018,observed,11.32,,
+SSD,South Sudan,forest_pct,2019,observed,11.32,,
+SSD,South Sudan,forest_pct,2020,observed,11.32,,
+SSD,South Sudan,forest_pct,2021,observed,11.32,,
+SSD,South Sudan,forest_pct,2022,observed,11.32,,
+SSD,South Sudan,forest_pct,2023,observed,11.33,,
+SSD,South Sudan,forest_pct,2024,observed,11.33,,
+SSD,South Sudan,forest_pct,2025,projected,11.33,11.32,11.34
+SSD,South Sudan,forest_pct,2026,projected,11.33,11.32,11.34
+SSD,South Sudan,forest_pct,2027,projected,11.33,11.32,11.35
+SSD,South Sudan,forest_pct,2028,projected,11.34,11.31,11.36
+SSD,South Sudan,forest_pct,2029,projected,11.33,11.31,11.36
+SSD,South Sudan,forest_pct,2030,projected,11.34,11.3,11.38
+ESP,Spain,forest_pct,2015,observed,37.18,,
+ESP,Spain,forest_pct,2016,observed,37.35,,
+ESP,Spain,forest_pct,2017,observed,37.51,,
+ESP,Spain,forest_pct,2018,observed,37.67,,
+ESP,Spain,forest_pct,2019,observed,37.83,,
+ESP,Spain,forest_pct,2020,observed,38.0,,
+ESP,Spain,forest_pct,2021,observed,38.04,,
+ESP,Spain,forest_pct,2022,observed,38.11,,
+ESP,Spain,forest_pct,2023,observed,38.17,,
+ESP,Spain,forest_pct,2024,observed,38.23,,
+ESP,Spain,forest_pct,2025,projected,38.29,38.25,38.32
+ESP,Spain,forest_pct,2026,projected,38.35,38.27,38.42
+ESP,Spain,forest_pct,2027,projected,38.39,38.25,38.52
+ESP,Spain,forest_pct,2028,projected,38.44,38.21,38.62
+ESP,Spain,forest_pct,2029,projected,38.49,38.21,38.77
+ESP,Spain,forest_pct,2030,projected,38.57,38.2,38.92
+LKA,Sri Lanka,forest_pct,2015,observed,33.9,,
+LKA,Sri Lanka,forest_pct,2016,observed,34.05,,
+LKA,Sri Lanka,forest_pct,2017,observed,34.21,,
+LKA,Sri Lanka,forest_pct,2018,observed,34.37,,
+LKA,Sri Lanka,forest_pct,2019,observed,34.53,,
+LKA,Sri Lanka,forest_pct,2020,observed,34.68,,
+LKA,Sri Lanka,forest_pct,2021,observed,34.6,,
+LKA,Sri Lanka,forest_pct,2022,observed,34.52,,
+LKA,Sri Lanka,forest_pct,2023,observed,34.44,,
+LKA,Sri Lanka,forest_pct,2024,observed,34.36,,
+LKA,Sri Lanka,forest_pct,2025,projected,34.3,34.24,34.36
+LKA,Sri Lanka,forest_pct,2026,projected,34.26,34.14,34.36
+LKA,Sri Lanka,forest_pct,2027,projected,34.21,33.97,34.4
+LKA,Sri Lanka,forest_pct,2028,projected,34.18,33.82,34.45
+LKA,Sri Lanka,forest_pct,2029,projected,34.16,33.66,34.51
+LKA,Sri Lanka,forest_pct,2030,projected,34.17,33.57,34.61
+KNA,St. Kitts and Nevis,forest_pct,2015,observed,42.31,,
+KNA,St. Kitts and Nevis,forest_pct,2016,observed,42.31,,
+KNA,St. Kitts and Nevis,forest_pct,2017,observed,42.31,,
+KNA,St. Kitts and Nevis,forest_pct,2018,observed,42.31,,
+KNA,St. Kitts and Nevis,forest_pct,2019,observed,42.31,,
+KNA,St. Kitts and Nevis,forest_pct,2020,observed,42.31,,
+KNA,St. Kitts and Nevis,forest_pct,2021,observed,42.31,,
+KNA,St. Kitts and Nevis,forest_pct,2022,observed,42.31,,
+KNA,St. Kitts and Nevis,forest_pct,2023,observed,42.15,,
+KNA,St. Kitts and Nevis,forest_pct,2024,observed,42.15,,
+KNA,St. Kitts and Nevis,forest_pct,2025,projected,42.11,42.09,42.15
+KNA,St. Kitts and Nevis,forest_pct,2026,projected,42.07,42.02,42.13
+KNA,St. Kitts and Nevis,forest_pct,2027,projected,42.03,41.95,42.13
+KNA,St. Kitts and Nevis,forest_pct,2028,projected,42.0,41.85,42.14
+KNA,St. Kitts and Nevis,forest_pct,2029,projected,41.98,41.76,42.15
+KNA,St. Kitts and Nevis,forest_pct,2030,projected,41.95,41.69,42.17
+LCA,St. Lucia,forest_pct,2015,observed,52.56,,
+LCA,St. Lucia,forest_pct,2016,observed,52.74,,
+LCA,St. Lucia,forest_pct,2017,observed,52.9,,
+LCA,St. Lucia,forest_pct,2018,observed,53.08,,
+LCA,St. Lucia,forest_pct,2019,observed,53.25,,
+LCA,St. Lucia,forest_pct,2020,observed,53.43,,
+LCA,St. Lucia,forest_pct,2021,observed,53.51,,
+LCA,St. Lucia,forest_pct,2022,observed,53.59,,
+LCA,St. Lucia,forest_pct,2023,observed,53.67,,
+LCA,St. Lucia,forest_pct,2024,observed,53.75,,
+LCA,St. Lucia,forest_pct,2025,projected,53.84,53.79,53.87
+LCA,St. Lucia,forest_pct,2026,projected,53.91,53.81,53.98
+LCA,St. Lucia,forest_pct,2027,projected,53.98,53.79,54.09
+LCA,St. Lucia,forest_pct,2028,projected,54.05,53.77,54.21
+LCA,St. Lucia,forest_pct,2029,projected,54.14,53.78,54.36
+LCA,St. Lucia,forest_pct,2030,projected,54.22,53.79,54.53
+MAF,St. Martin (French part),forest_pct,2015,observed,24.8,,
+MAF,St. Martin (French part),forest_pct,2016,observed,24.8,,
+MAF,St. Martin (French part),forest_pct,2017,observed,24.8,,
+MAF,St. Martin (French part),forest_pct,2018,observed,24.8,,
+MAF,St. Martin (French part),forest_pct,2019,observed,24.8,,
+MAF,St. Martin (French part),forest_pct,2020,observed,24.8,,
+MAF,St. Martin (French part),forest_pct,2021,observed,24.8,,
+MAF,St. Martin (French part),forest_pct,2022,observed,23.4,,
+MAF,St. Martin (French part),forest_pct,2023,observed,23.4,,
+MAF,St. Martin (French part),forest_pct,2024,observed,23.4,,
+MAF,St. Martin (French part),forest_pct,2025,projected,23.33,23.16,23.63
+MAF,St. Martin (French part),forest_pct,2026,projected,23.33,23.04,23.84
+MAF,St. Martin (French part),forest_pct,2027,projected,23.26,22.83,24.07
+MAF,St. Martin (French part),forest_pct,2028,projected,23.32,22.67,24.58
+MAF,St. Martin (French part),forest_pct,2029,projected,23.24,22.46,24.97
+MAF,St. Martin (French part),forest_pct,2030,projected,23.34,22.19,25.48
+VCT,St. Vincent and the Grenadines,forest_pct,2015,observed,73.21,,
+VCT,St. Vincent and the Grenadines,forest_pct,2016,observed,73.21,,
+VCT,St. Vincent and the Grenadines,forest_pct,2017,observed,73.21,,
+VCT,St. Vincent and the Grenadines,forest_pct,2018,observed,73.23,,
+VCT,St. Vincent and the Grenadines,forest_pct,2019,observed,73.23,,
+VCT,St. Vincent and the Grenadines,forest_pct,2020,observed,73.23,,
+VCT,St. Vincent and the Grenadines,forest_pct,2021,observed,73.23,,
+VCT,St. Vincent and the Grenadines,forest_pct,2022,observed,73.42,,
+VCT,St. Vincent and the Grenadines,forest_pct,2023,observed,73.42,,
+VCT,St. Vincent and the Grenadines,forest_pct,2024,observed,73.42,,
+VCT,St. Vincent and the Grenadines,forest_pct,2025,projected,73.44,73.42,73.46
+VCT,St. Vincent and the Grenadines,forest_pct,2026,projected,73.46,73.42,73.48
+VCT,St. Vincent and the Grenadines,forest_pct,2027,projected,73.47,73.42,73.5
+VCT,St. Vincent and the Grenadines,forest_pct,2028,projected,73.49,73.4,73.52
+VCT,St. Vincent and the Grenadines,forest_pct,2029,projected,73.52,73.4,73.56
+VCT,St. Vincent and the Grenadines,forest_pct,2030,projected,73.53,73.38,73.59
+SDN,Sudan,forest_pct,2015,observed,12.7,,
+SDN,Sudan,forest_pct,2016,observed,12.61,,
+SDN,Sudan,forest_pct,2017,observed,12.51,,
+SDN,Sudan,forest_pct,2018,observed,12.42,,
+SDN,Sudan,forest_pct,2019,observed,12.33,,
+SDN,Sudan,forest_pct,2020,observed,12.23,,
+SDN,Sudan,forest_pct,2021,observed,12.14,,
+SDN,Sudan,forest_pct,2022,observed,12.05,,
+SDN,Sudan,forest_pct,2023,observed,11.95,,
+SDN,Sudan,forest_pct,2024,observed,11.86,,
+SDN,Sudan,forest_pct,2025,projected,11.77,11.75,11.79
+SDN,Sudan,forest_pct,2026,projected,11.67,11.65,11.71
+SDN,Sudan,forest_pct,2027,projected,11.58,11.54,11.63
+SDN,Sudan,forest_pct,2028,projected,11.49,11.44,11.6
+SDN,Sudan,forest_pct,2029,projected,11.4,11.34,11.56
+SDN,Sudan,forest_pct,2030,projected,11.31,11.23,11.52
+SUR,Suriname,forest_pct,2015,observed,92.45,,
+SUR,Suriname,forest_pct,2016,observed,92.36,,
+SUR,Suriname,forest_pct,2017,observed,92.27,,
+SUR,Suriname,forest_pct,2018,observed,92.17,,
+SUR,Suriname,forest_pct,2019,observed,92.08,,
+SUR,Suriname,forest_pct,2020,observed,91.99,,
+SUR,Suriname,forest_pct,2021,observed,91.88,,
+SUR,Suriname,forest_pct,2022,observed,91.76,,
+SUR,Suriname,forest_pct,2023,observed,91.65,,
+SUR,Suriname,forest_pct,2024,observed,91.54,,
+SUR,Suriname,forest_pct,2025,projected,91.42,91.4,91.45
+SUR,Suriname,forest_pct,2026,projected,91.31,91.27,91.36
+SUR,Suriname,forest_pct,2027,projected,91.2,91.13,91.28
+SUR,Suriname,forest_pct,2028,projected,91.09,90.99,91.21
+SUR,Suriname,forest_pct,2029,projected,90.99,90.82,91.14
+SUR,Suriname,forest_pct,2030,projected,90.89,90.66,91.08
+SWE,Sweden,forest_pct,2015,observed,68.69,,
+SWE,Sweden,forest_pct,2016,observed,68.67,,
+SWE,Sweden,forest_pct,2017,observed,68.65,,
+SWE,Sweden,forest_pct,2018,observed,68.63,,
+SWE,Sweden,forest_pct,2019,observed,68.61,,
+SWE,Sweden,forest_pct,2020,observed,68.59,,
+SWE,Sweden,forest_pct,2021,observed,68.59,,
+SWE,Sweden,forest_pct,2022,observed,68.59,,
+SWE,Sweden,forest_pct,2023,observed,68.59,,
+SWE,Sweden,forest_pct,2024,observed,68.59,,
+SWE,Sweden,forest_pct,2025,projected,68.59,68.58,68.6
+SWE,Sweden,forest_pct,2026,projected,68.59,68.58,68.6
+SWE,Sweden,forest_pct,2027,projected,68.59,68.58,68.6
+SWE,Sweden,forest_pct,2028,projected,68.59,68.56,68.61
+SWE,Sweden,forest_pct,2029,projected,68.59,68.56,68.62
+SWE,Sweden,forest_pct,2030,projected,68.59,68.54,68.62
+CHE,Switzerland,forest_pct,2015,observed,31.6,,
+CHE,Switzerland,forest_pct,2016,observed,31.65,,
+CHE,Switzerland,forest_pct,2017,observed,31.7,,
+CHE,Switzerland,forest_pct,2018,observed,31.74,,
+CHE,Switzerland,forest_pct,2019,observed,31.79,,
+CHE,Switzerland,forest_pct,2020,observed,31.84,,
+CHE,Switzerland,forest_pct,2021,observed,31.88,,
+CHE,Switzerland,forest_pct,2022,observed,31.93,,
+CHE,Switzerland,forest_pct,2023,observed,31.98,,
+CHE,Switzerland,forest_pct,2024,observed,32.02,,
+CHE,Switzerland,forest_pct,2025,projected,32.07,32.05,32.08
+CHE,Switzerland,forest_pct,2026,projected,32.11,32.08,32.14
+CHE,Switzerland,forest_pct,2027,projected,32.16,32.1,32.19
+CHE,Switzerland,forest_pct,2028,projected,32.2,32.12,32.25
+CHE,Switzerland,forest_pct,2029,projected,32.24,32.13,32.33
+CHE,Switzerland,forest_pct,2030,projected,32.28,32.14,32.39
+SYR,Syrian Arab Republic,forest_pct,2015,observed,2.87,,
+SYR,Syrian Arab Republic,forest_pct,2016,observed,2.87,,
+SYR,Syrian Arab Republic,forest_pct,2017,observed,2.87,,
+SYR,Syrian Arab Republic,forest_pct,2018,observed,2.87,,
+SYR,Syrian Arab Republic,forest_pct,2019,observed,2.87,,
+SYR,Syrian Arab Republic,forest_pct,2020,observed,2.87,,
+SYR,Syrian Arab Republic,forest_pct,2021,observed,2.87,,
+SYR,Syrian Arab Republic,forest_pct,2022,observed,2.87,,
+SYR,Syrian Arab Republic,forest_pct,2023,observed,2.87,,
+SYR,Syrian Arab Republic,forest_pct,2024,observed,2.87,,
+SYR,Syrian Arab Republic,forest_pct,2025,projected,2.87,2.87,2.88
+SYR,Syrian Arab Republic,forest_pct,2026,projected,2.88,2.86,2.89
+SYR,Syrian Arab Republic,forest_pct,2027,projected,2.88,2.86,2.89
+SYR,Syrian Arab Republic,forest_pct,2028,projected,2.88,2.85,2.89
+SYR,Syrian Arab Republic,forest_pct,2029,projected,2.88,2.85,2.9
+SYR,Syrian Arab Republic,forest_pct,2030,projected,2.88,2.84,2.91
+TJK,Tajikistan,forest_pct,2015,observed,3.04,,
+TJK,Tajikistan,forest_pct,2016,observed,3.04,,
+TJK,Tajikistan,forest_pct,2017,observed,3.04,,
+TJK,Tajikistan,forest_pct,2018,observed,3.04,,
+TJK,Tajikistan,forest_pct,2019,observed,3.05,,
+TJK,Tajikistan,forest_pct,2020,observed,3.05,,
+TJK,Tajikistan,forest_pct,2021,observed,3.05,,
+TJK,Tajikistan,forest_pct,2022,observed,3.05,,
+TJK,Tajikistan,forest_pct,2023,observed,3.05,,
+TJK,Tajikistan,forest_pct,2024,observed,3.06,,
+TJK,Tajikistan,forest_pct,2025,projected,3.06,3.05,3.06
+TJK,Tajikistan,forest_pct,2026,projected,3.06,3.05,3.07
+TJK,Tajikistan,forest_pct,2027,projected,3.06,3.05,3.08
+TJK,Tajikistan,forest_pct,2028,projected,3.06,3.04,3.09
+TJK,Tajikistan,forest_pct,2029,projected,3.07,3.05,3.1
+TJK,Tajikistan,forest_pct,2030,projected,3.07,3.04,3.1
+TZA,Tanzania,forest_pct,2015,observed,54.29,,
+TZA,Tanzania,forest_pct,2016,observed,53.76,,
+TZA,Tanzania,forest_pct,2017,observed,53.23,,
+TZA,Tanzania,forest_pct,2018,observed,52.7,,
+TZA,Tanzania,forest_pct,2019,observed,52.17,,
+TZA,Tanzania,forest_pct,2020,observed,51.75,,
+TZA,Tanzania,forest_pct,2021,observed,51.22,,
+TZA,Tanzania,forest_pct,2022,observed,50.69,,
+TZA,Tanzania,forest_pct,2023,observed,50.16,,
+TZA,Tanzania,forest_pct,2024,observed,49.63,,
+TZA,Tanzania,forest_pct,2025,projected,49.1,49.01,49.19
+TZA,Tanzania,forest_pct,2026,projected,48.54,48.42,48.68
+TZA,Tanzania,forest_pct,2027,projected,48.01,47.82,48.26
+TZA,Tanzania,forest_pct,2028,projected,47.52,47.25,47.88
+TZA,Tanzania,forest_pct,2029,projected,47.0,46.64,47.52
+TZA,Tanzania,forest_pct,2030,projected,46.51,46.04,47.31
+THA,Thailand,forest_pct,2015,observed,39.26,,
+THA,Thailand,forest_pct,2016,observed,39.37,,
+THA,Thailand,forest_pct,2017,observed,39.48,,
+THA,Thailand,forest_pct,2018,observed,39.59,,
+THA,Thailand,forest_pct,2019,observed,39.7,,
+THA,Thailand,forest_pct,2020,observed,39.81,,
+THA,Thailand,forest_pct,2021,observed,39.54,,
+THA,Thailand,forest_pct,2022,observed,39.27,,
+THA,Thailand,forest_pct,2023,observed,39.0,,
+THA,Thailand,forest_pct,2024,observed,38.73,,
+THA,Thailand,forest_pct,2025,projected,38.51,38.36,38.7
+THA,Thailand,forest_pct,2026,projected,38.3,38.02,38.73
+THA,Thailand,forest_pct,2027,projected,38.12,37.67,38.86
+THA,Thailand,forest_pct,2028,projected,37.99,37.23,38.97
+THA,Thailand,forest_pct,2029,projected,37.9,36.8,39.12
+THA,Thailand,forest_pct,2030,projected,37.79,36.46,39.13
+TLS,Timor-Leste,forest_pct,2015,observed,71.66,,
+TLS,Timor-Leste,forest_pct,2016,observed,71.56,,
+TLS,Timor-Leste,forest_pct,2017,observed,71.47,,
+TLS,Timor-Leste,forest_pct,2018,observed,71.38,,
+TLS,Timor-Leste,forest_pct,2019,observed,71.28,,
+TLS,Timor-Leste,forest_pct,2020,observed,71.19,,
+TLS,Timor-Leste,forest_pct,2021,observed,71.13,,
+TLS,Timor-Leste,forest_pct,2022,observed,71.07,,
+TLS,Timor-Leste,forest_pct,2023,observed,71.02,,
+TLS,Timor-Leste,forest_pct,2024,observed,70.96,,
+TLS,Timor-Leste,forest_pct,2025,projected,70.9,70.89,70.92
+TLS,Timor-Leste,forest_pct,2026,projected,70.84,70.82,70.87
+TLS,Timor-Leste,forest_pct,2027,projected,70.79,70.75,70.84
+TLS,Timor-Leste,forest_pct,2028,projected,70.74,70.69,70.82
+TLS,Timor-Leste,forest_pct,2029,projected,70.68,70.62,70.81
+TLS,Timor-Leste,forest_pct,2030,projected,70.63,70.54,70.79
+TGO,Togo,forest_pct,2015,observed,22.51,,
+TGO,Togo,forest_pct,2016,observed,22.45,,
+TGO,Togo,forest_pct,2017,observed,22.4,,
+TGO,Togo,forest_pct,2018,observed,22.34,,
+TGO,Togo,forest_pct,2019,observed,22.29,,
+TGO,Togo,forest_pct,2020,observed,22.23,,
+TGO,Togo,forest_pct,2021,observed,22.29,,
+TGO,Togo,forest_pct,2022,observed,22.34,,
+TGO,Togo,forest_pct,2023,observed,22.4,,
+TGO,Togo,forest_pct,2024,observed,22.46,,
+TGO,Togo,forest_pct,2025,projected,22.52,22.49,22.55
+TGO,Togo,forest_pct,2026,projected,22.58,22.52,22.68
+TGO,Togo,forest_pct,2027,projected,22.63,22.54,22.81
+TGO,Togo,forest_pct,2028,projected,22.68,22.55,22.93
+TGO,Togo,forest_pct,2029,projected,22.73,22.56,23.07
+TGO,Togo,forest_pct,2030,projected,22.78,22.57,23.23
+TON,Tonga,forest_pct,2015,observed,12.12,,
+TON,Tonga,forest_pct,2016,observed,12.12,,
+TON,Tonga,forest_pct,2017,observed,12.12,,
+TON,Tonga,forest_pct,2018,observed,12.12,,
+TON,Tonga,forest_pct,2019,observed,12.12,,
+TON,Tonga,forest_pct,2020,observed,12.12,,
+TON,Tonga,forest_pct,2021,observed,12.12,,
+TON,Tonga,forest_pct,2022,observed,12.12,,
+TON,Tonga,forest_pct,2023,observed,12.12,,
+TON,Tonga,forest_pct,2024,observed,12.12,,
+TON,Tonga,forest_pct,2025,projected,12.13,12.12,12.13
+TON,Tonga,forest_pct,2026,projected,12.12,12.11,12.14
+TON,Tonga,forest_pct,2027,projected,12.12,12.11,12.14
+TON,Tonga,forest_pct,2028,projected,12.12,12.1,12.15
+TON,Tonga,forest_pct,2029,projected,12.12,12.09,12.15
+TON,Tonga,forest_pct,2030,projected,12.12,12.09,12.17
+TTO,Trinidad and Tobago,forest_pct,2015,observed,44.89,,
+TTO,Trinidad and Tobago,forest_pct,2016,observed,44.81,,
+TTO,Trinidad and Tobago,forest_pct,2017,observed,44.73,,
+TTO,Trinidad and Tobago,forest_pct,2018,observed,44.64,,
+TTO,Trinidad and Tobago,forest_pct,2019,observed,44.56,,
+TTO,Trinidad and Tobago,forest_pct,2020,observed,44.48,,
+TTO,Trinidad and Tobago,forest_pct,2021,observed,44.4,,
+TTO,Trinidad and Tobago,forest_pct,2022,observed,44.31,,
+TTO,Trinidad and Tobago,forest_pct,2023,observed,44.25,,
+TTO,Trinidad and Tobago,forest_pct,2024,observed,44.16,,
+TTO,Trinidad and Tobago,forest_pct,2025,projected,44.08,44.07,44.1
+TTO,Trinidad and Tobago,forest_pct,2026,projected,44.0,43.98,44.03
+TTO,Trinidad and Tobago,forest_pct,2027,projected,43.93,43.89,43.97
+TTO,Trinidad and Tobago,forest_pct,2028,projected,43.85,43.81,43.94
+TTO,Trinidad and Tobago,forest_pct,2029,projected,43.78,43.71,43.91
+TTO,Trinidad and Tobago,forest_pct,2030,projected,43.7,43.61,43.88
+TUN,Tunisia,forest_pct,2015,observed,4.54,,
+TUN,Tunisia,forest_pct,2016,observed,4.53,,
+TUN,Tunisia,forest_pct,2017,observed,4.52,,
+TUN,Tunisia,forest_pct,2018,observed,4.51,,
+TUN,Tunisia,forest_pct,2019,observed,4.51,,
+TUN,Tunisia,forest_pct,2020,observed,4.5,,
+TUN,Tunisia,forest_pct,2021,observed,4.48,,
+TUN,Tunisia,forest_pct,2022,observed,4.47,,
+TUN,Tunisia,forest_pct,2023,observed,4.45,,
+TUN,Tunisia,forest_pct,2024,observed,4.44,,
+TUN,Tunisia,forest_pct,2025,projected,4.43,4.42,4.43
+TUN,Tunisia,forest_pct,2026,projected,4.41,4.4,4.43
+TUN,Tunisia,forest_pct,2027,projected,4.4,4.38,4.42
+TUN,Tunisia,forest_pct,2028,projected,4.39,4.36,4.42
+TUN,Tunisia,forest_pct,2029,projected,4.38,4.35,4.42
+TUN,Tunisia,forest_pct,2030,projected,4.37,4.33,4.43
+TUR,Turkiye,forest_pct,2015,observed,28.1,,
+TUR,Turkiye,forest_pct,2016,observed,28.26,,
+TUR,Turkiye,forest_pct,2017,observed,28.41,,
+TUR,Turkiye,forest_pct,2018,observed,28.56,,
+TUR,Turkiye,forest_pct,2019,observed,28.72,,
+TUR,Turkiye,forest_pct,2020,observed,28.87,,
+TUR,Turkiye,forest_pct,2021,observed,29.02,,
+TUR,Turkiye,forest_pct,2022,observed,29.18,,
+TUR,Turkiye,forest_pct,2023,observed,29.33,,
+TUR,Turkiye,forest_pct,2024,observed,29.48,,
+TUR,Turkiye,forest_pct,2025,projected,29.63,29.58,29.66
+TUR,Turkiye,forest_pct,2026,projected,29.77,29.64,29.84
+TUR,Turkiye,forest_pct,2027,projected,29.91,29.69,30.01
+TUR,Turkiye,forest_pct,2028,projected,30.04,29.73,30.25
+TUR,Turkiye,forest_pct,2029,projected,30.18,29.75,30.45
+TUR,Turkiye,forest_pct,2030,projected,30.3,29.76,30.66
+TKM,Turkmenistan,forest_pct,2015,observed,4.96,,
+TKM,Turkmenistan,forest_pct,2016,observed,4.96,,
+TKM,Turkmenistan,forest_pct,2017,observed,4.96,,
+TKM,Turkmenistan,forest_pct,2018,observed,4.96,,
+TKM,Turkmenistan,forest_pct,2019,observed,4.96,,
+TKM,Turkmenistan,forest_pct,2020,observed,4.96,,
+TKM,Turkmenistan,forest_pct,2021,observed,4.96,,
+TKM,Turkmenistan,forest_pct,2022,observed,4.96,,
+TKM,Turkmenistan,forest_pct,2023,observed,4.96,,
+TKM,Turkmenistan,forest_pct,2024,observed,4.96,,
+TKM,Turkmenistan,forest_pct,2025,projected,4.96,4.95,4.97
+TKM,Turkmenistan,forest_pct,2026,projected,4.96,4.95,4.97
+TKM,Turkmenistan,forest_pct,2027,projected,4.96,4.94,4.97
+TKM,Turkmenistan,forest_pct,2028,projected,4.96,4.94,4.98
+TKM,Turkmenistan,forest_pct,2029,projected,4.96,4.93,4.99
+TKM,Turkmenistan,forest_pct,2030,projected,4.96,4.92,5.0
+TCA,Turks and Caicos Islands,forest_pct,2015,observed,11.07,,
+TCA,Turks and Caicos Islands,forest_pct,2016,observed,11.07,,
+TCA,Turks and Caicos Islands,forest_pct,2017,observed,11.07,,
+TCA,Turks and Caicos Islands,forest_pct,2018,observed,11.07,,
+TCA,Turks and Caicos Islands,forest_pct,2019,observed,11.07,,
+TCA,Turks and Caicos Islands,forest_pct,2020,observed,11.07,,
+TCA,Turks and Caicos Islands,forest_pct,2021,observed,11.07,,
+TCA,Turks and Caicos Islands,forest_pct,2022,observed,11.09,,
+TCA,Turks and Caicos Islands,forest_pct,2023,observed,11.09,,
+TCA,Turks and Caicos Islands,forest_pct,2024,observed,11.09,,
+TCA,Turks and Caicos Islands,forest_pct,2025,projected,11.1,11.09,11.1
+TCA,Turks and Caicos Islands,forest_pct,2026,projected,11.1,11.08,11.11
+TCA,Turks and Caicos Islands,forest_pct,2027,projected,11.1,11.08,11.11
+TCA,Turks and Caicos Islands,forest_pct,2028,projected,11.1,11.08,11.12
+TCA,Turks and Caicos Islands,forest_pct,2029,projected,11.1,11.07,11.12
+TCA,Turks and Caicos Islands,forest_pct,2030,projected,11.11,11.06,11.14
+TUV,Tuvalu,forest_pct,2015,observed,34.33,,
+TUV,Tuvalu,forest_pct,2016,observed,34.33,,
+TUV,Tuvalu,forest_pct,2017,observed,34.33,,
+TUV,Tuvalu,forest_pct,2018,observed,34.33,,
+TUV,Tuvalu,forest_pct,2019,observed,34.33,,
+TUV,Tuvalu,forest_pct,2020,observed,34.33,,
+TUV,Tuvalu,forest_pct,2021,observed,34.33,,
+TUV,Tuvalu,forest_pct,2022,observed,39.62,,
+TUV,Tuvalu,forest_pct,2023,observed,39.62,,
+TUV,Tuvalu,forest_pct,2024,observed,39.62,,
+TUV,Tuvalu,forest_pct,2025,projected,40.21,39.65,40.66
+TUV,Tuvalu,forest_pct,2026,projected,40.77,39.5,41.38
+TUV,Tuvalu,forest_pct,2027,projected,41.12,38.91,41.89
+TUV,Tuvalu,forest_pct,2028,projected,41.54,38.67,42.55
+TUV,Tuvalu,forest_pct,2029,projected,42.23,38.39,43.48
+TUV,Tuvalu,forest_pct,2030,projected,42.38,38.09,44.31
+UGA,Uganda,forest_pct,2015,observed,13.21,,
+UGA,Uganda,forest_pct,2016,observed,13.07,,
+UGA,Uganda,forest_pct,2017,observed,12.93,,
+UGA,Uganda,forest_pct,2018,observed,12.79,,
+UGA,Uganda,forest_pct,2019,observed,12.65,,
+UGA,Uganda,forest_pct,2020,observed,12.51,,
+UGA,Uganda,forest_pct,2021,observed,12.37,,
+UGA,Uganda,forest_pct,2022,observed,12.23,,
+UGA,Uganda,forest_pct,2023,observed,12.09,,
+UGA,Uganda,forest_pct,2024,observed,11.95,,
+UGA,Uganda,forest_pct,2025,projected,11.81,11.79,11.85
+UGA,Uganda,forest_pct,2026,projected,11.67,11.64,11.78
+UGA,Uganda,forest_pct,2027,projected,11.52,11.48,11.68
+UGA,Uganda,forest_pct,2028,projected,11.39,11.33,11.66
+UGA,Uganda,forest_pct,2029,projected,11.25,11.15,11.57
+UGA,Uganda,forest_pct,2030,projected,11.12,10.99,11.55
+UKR,Ukraine,forest_pct,2015,observed,16.74,,
+UKR,Ukraine,forest_pct,2016,observed,16.81,,
+UKR,Ukraine,forest_pct,2017,observed,16.88,,
+UKR,Ukraine,forest_pct,2018,observed,16.95,,
+UKR,Ukraine,forest_pct,2019,observed,17.02,,
+UKR,Ukraine,forest_pct,2020,observed,17.09,,
+UKR,Ukraine,forest_pct,2021,observed,17.15,,
+UKR,Ukraine,forest_pct,2022,observed,17.22,,
+UKR,Ukraine,forest_pct,2023,observed,17.28,,
+UKR,Ukraine,forest_pct,2024,observed,17.35,,
+UKR,Ukraine,forest_pct,2025,projected,17.41,17.39,17.43
+UKR,Ukraine,forest_pct,2026,projected,17.48,17.44,17.51
+UKR,Ukraine,forest_pct,2027,projected,17.54,17.48,17.59
+UKR,Ukraine,forest_pct,2028,projected,17.6,17.51,17.68
+UKR,Ukraine,forest_pct,2029,projected,17.67,17.52,17.78
+UKR,Ukraine,forest_pct,2030,projected,17.72,17.54,17.89
+ARE,United Arab Emirates,forest_pct,2015,observed,4.52,,
+ARE,United Arab Emirates,forest_pct,2016,observed,4.53,,
+ARE,United Arab Emirates,forest_pct,2017,observed,4.53,,
+ARE,United Arab Emirates,forest_pct,2018,observed,4.54,,
+ARE,United Arab Emirates,forest_pct,2019,observed,4.54,,
+ARE,United Arab Emirates,forest_pct,2020,observed,4.55,,
+ARE,United Arab Emirates,forest_pct,2021,observed,4.55,,
+ARE,United Arab Emirates,forest_pct,2022,observed,4.56,,
+ARE,United Arab Emirates,forest_pct,2023,observed,4.56,,
+ARE,United Arab Emirates,forest_pct,2024,observed,4.57,,
+ARE,United Arab Emirates,forest_pct,2025,projected,4.57,4.56,4.58
+ARE,United Arab Emirates,forest_pct,2026,projected,4.57,4.56,4.59
+ARE,United Arab Emirates,forest_pct,2027,projected,4.58,4.56,4.59
+ARE,United Arab Emirates,forest_pct,2028,projected,4.58,4.56,4.6
+ARE,United Arab Emirates,forest_pct,2029,projected,4.59,4.56,4.62
+ARE,United Arab Emirates,forest_pct,2030,projected,4.59,4.55,4.63
+GBR,United Kingdom,forest_pct,2015,observed,13.04,,
+GBR,United Kingdom,forest_pct,2016,observed,13.09,,
+GBR,United Kingdom,forest_pct,2017,observed,13.14,,
+GBR,United Kingdom,forest_pct,2018,observed,13.19,,
+GBR,United Kingdom,forest_pct,2019,observed,13.24,,
+GBR,United Kingdom,forest_pct,2020,observed,13.29,,
+GBR,United Kingdom,forest_pct,2021,observed,13.34,,
+GBR,United Kingdom,forest_pct,2022,observed,13.39,,
+GBR,United Kingdom,forest_pct,2023,observed,13.45,,
+GBR,United Kingdom,forest_pct,2024,observed,13.5,,
+GBR,United Kingdom,forest_pct,2025,projected,13.55,13.54,13.56
+GBR,United Kingdom,forest_pct,2026,projected,13.6,13.57,13.63
+GBR,United Kingdom,forest_pct,2027,projected,13.64,13.6,13.7
+GBR,United Kingdom,forest_pct,2028,projected,13.69,13.61,13.76
+GBR,United Kingdom,forest_pct,2029,projected,13.74,13.65,13.85
+GBR,United Kingdom,forest_pct,2030,projected,13.78,13.66,13.93
+USA,United States,forest_pct,2015,observed,33.9,,
+USA,United States,forest_pct,2016,observed,33.88,,
+USA,United States,forest_pct,2017,observed,33.86,,
+USA,United States,forest_pct,2018,observed,33.84,,
+USA,United States,forest_pct,2019,observed,33.83,,
+USA,United States,forest_pct,2020,observed,33.81,,
+USA,United States,forest_pct,2021,observed,33.8,,
+USA,United States,forest_pct,2022,observed,33.79,,
+USA,United States,forest_pct,2023,observed,33.78,,
+USA,United States,forest_pct,2024,observed,33.78,,
+USA,United States,forest_pct,2025,projected,33.77,33.76,33.78
+USA,United States,forest_pct,2026,projected,33.76,33.75,33.77
+USA,United States,forest_pct,2027,projected,33.75,33.73,33.77
+USA,United States,forest_pct,2028,projected,33.75,33.72,33.77
+USA,United States,forest_pct,2029,projected,33.74,33.71,33.77
+USA,United States,forest_pct,2030,projected,33.73,33.69,33.77
+URY,Uruguay,forest_pct,2015,observed,10.48,,
+URY,Uruguay,forest_pct,2016,observed,10.59,,
+URY,Uruguay,forest_pct,2017,observed,10.7,,
+URY,Uruguay,forest_pct,2018,observed,10.82,,
+URY,Uruguay,forest_pct,2019,observed,10.93,,
+URY,Uruguay,forest_pct,2020,observed,11.04,,
+URY,Uruguay,forest_pct,2021,observed,11.14,,
+URY,Uruguay,forest_pct,2022,observed,11.25,,
+URY,Uruguay,forest_pct,2023,observed,11.35,,
+URY,Uruguay,forest_pct,2024,observed,11.46,,
+URY,Uruguay,forest_pct,2025,projected,11.56,11.52,11.6
+URY,Uruguay,forest_pct,2026,projected,11.66,11.58,11.72
+URY,Uruguay,forest_pct,2027,projected,11.77,11.63,11.85
+URY,Uruguay,forest_pct,2028,projected,11.86,11.66,12.0
+URY,Uruguay,forest_pct,2029,projected,11.95,11.69,12.17
+URY,Uruguay,forest_pct,2030,projected,12.04,11.73,12.33
+UZB,Uzbekistan,forest_pct,2015,observed,8.06,,
+UZB,Uzbekistan,forest_pct,2016,observed,8.12,,
+UZB,Uzbekistan,forest_pct,2017,observed,8.18,,
+UZB,Uzbekistan,forest_pct,2018,observed,8.25,,
+UZB,Uzbekistan,forest_pct,2019,observed,8.31,,
+UZB,Uzbekistan,forest_pct,2020,observed,8.37,,
+UZB,Uzbekistan,forest_pct,2021,observed,8.46,,
+UZB,Uzbekistan,forest_pct,2022,observed,8.56,,
+UZB,Uzbekistan,forest_pct,2023,observed,8.65,,
+UZB,Uzbekistan,forest_pct,2024,observed,8.79,,
+UZB,Uzbekistan,forest_pct,2025,projected,8.91,8.88,8.96
+UZB,Uzbekistan,forest_pct,2026,projected,9.04,8.98,9.18
+UZB,Uzbekistan,forest_pct,2027,projected,9.16,9.05,9.37
+UZB,Uzbekistan,forest_pct,2028,projected,9.27,9.09,9.62
+UZB,Uzbekistan,forest_pct,2029,projected,9.38,9.13,9.86
+UZB,Uzbekistan,forest_pct,2030,projected,9.49,9.16,10.13
+VUT,Vanuatu,forest_pct,2015,observed,76.4,,
+VUT,Vanuatu,forest_pct,2016,observed,76.2,,
+VUT,Vanuatu,forest_pct,2017,observed,76.01,,
+VUT,Vanuatu,forest_pct,2018,observed,75.81,,
+VUT,Vanuatu,forest_pct,2019,observed,75.61,,
+VUT,Vanuatu,forest_pct,2020,observed,75.42,,
+VUT,Vanuatu,forest_pct,2021,observed,75.22,,
+VUT,Vanuatu,forest_pct,2022,observed,75.03,,
+VUT,Vanuatu,forest_pct,2023,observed,74.84,,
+VUT,Vanuatu,forest_pct,2024,observed,74.64,,
+VUT,Vanuatu,forest_pct,2025,projected,74.44,74.42,74.48
+VUT,Vanuatu,forest_pct,2026,projected,74.25,74.21,74.32
+VUT,Vanuatu,forest_pct,2027,projected,74.06,73.99,74.17
+VUT,Vanuatu,forest_pct,2028,projected,73.88,73.79,74.05
+VUT,Vanuatu,forest_pct,2029,projected,73.69,73.56,73.92
+VUT,Vanuatu,forest_pct,2030,projected,73.5,73.32,73.82
+VEN,"Venezuela, RB",forest_pct,2015,observed,54.28,,
+VEN,"Venezuela, RB",forest_pct,2016,observed,54.16,,
+VEN,"Venezuela, RB",forest_pct,2017,observed,54.03,,
+VEN,"Venezuela, RB",forest_pct,2018,observed,53.91,,
+VEN,"Venezuela, RB",forest_pct,2019,observed,53.79,,
+VEN,"Venezuela, RB",forest_pct,2020,observed,53.66,,
+VEN,"Venezuela, RB",forest_pct,2021,observed,53.61,,
+VEN,"Venezuela, RB",forest_pct,2022,observed,53.55,,
+VEN,"Venezuela, RB",forest_pct,2023,observed,53.5,,
+VEN,"Venezuela, RB",forest_pct,2024,observed,53.44,,
+VEN,"Venezuela, RB",forest_pct,2025,projected,53.39,53.37,53.4
+VEN,"Venezuela, RB",forest_pct,2026,projected,53.33,53.3,53.36
+VEN,"Venezuela, RB",forest_pct,2027,projected,53.27,53.24,53.33
+VEN,"Venezuela, RB",forest_pct,2028,projected,53.22,53.15,53.31
+VEN,"Venezuela, RB",forest_pct,2029,projected,53.17,53.09,53.29
+VEN,"Venezuela, RB",forest_pct,2030,projected,53.11,53.02,53.28
+VNM,Viet Nam,forest_pct,2015,observed,44.87,,
+VNM,Viet Nam,forest_pct,2016,observed,45.26,,
+VNM,Viet Nam,forest_pct,2017,observed,45.65,,
+VNM,Viet Nam,forest_pct,2018,observed,46.04,,
+VNM,Viet Nam,forest_pct,2019,observed,46.44,,
+VNM,Viet Nam,forest_pct,2020,observed,46.83,,
+VNM,Viet Nam,forest_pct,2021,observed,46.9,,
+VNM,Viet Nam,forest_pct,2022,observed,46.97,,
+VNM,Viet Nam,forest_pct,2023,observed,47.04,,
+VNM,Viet Nam,forest_pct,2024,observed,47.12,,
+VNM,Viet Nam,forest_pct,2025,projected,47.17,47.06,47.28
+VNM,Viet Nam,forest_pct,2026,projected,47.25,47.06,47.41
+VNM,Viet Nam,forest_pct,2027,projected,47.28,46.94,47.57
+VNM,Viet Nam,forest_pct,2028,projected,47.33,46.79,47.72
+VNM,Viet Nam,forest_pct,2029,projected,47.41,46.68,48.01
+VNM,Viet Nam,forest_pct,2030,projected,47.52,46.63,48.25
+VIR,Virgin Islands (U.S.),forest_pct,2015,observed,54.74,,
+VIR,Virgin Islands (U.S.),forest_pct,2016,observed,55.17,,
+VIR,Virgin Islands (U.S.),forest_pct,2017,observed,55.6,,
+VIR,Virgin Islands (U.S.),forest_pct,2018,observed,56.03,,
+VIR,Virgin Islands (U.S.),forest_pct,2019,observed,56.46,,
+VIR,Virgin Islands (U.S.),forest_pct,2020,observed,56.89,,
+VIR,Virgin Islands (U.S.),forest_pct,2021,observed,57.31,,
+VIR,Virgin Islands (U.S.),forest_pct,2022,observed,58.07,,
+VIR,Virgin Islands (U.S.),forest_pct,2023,observed,58.51,,
+VIR,Virgin Islands (U.S.),forest_pct,2024,observed,58.94,,
+VIR,Virgin Islands (U.S.),forest_pct,2025,projected,59.42,59.27,59.55
+VIR,Virgin Islands (U.S.),forest_pct,2026,projected,59.86,59.58,60.1
+VIR,Virgin Islands (U.S.),forest_pct,2027,projected,60.3,59.78,60.68
+VIR,Virgin Islands (U.S.),forest_pct,2028,projected,60.73,60.01,61.3
+VIR,Virgin Islands (U.S.),forest_pct,2029,projected,61.16,60.11,62.13
+VIR,Virgin Islands (U.S.),forest_pct,2030,projected,61.54,60.21,62.91
+PSE,West Bank and Gaza,forest_pct,2015,observed,1.76,,
+PSE,West Bank and Gaza,forest_pct,2016,observed,1.77,,
+PSE,West Bank and Gaza,forest_pct,2017,observed,1.79,,
+PSE,West Bank and Gaza,forest_pct,2018,observed,1.81,,
+PSE,West Bank and Gaza,forest_pct,2019,observed,1.83,,
+PSE,West Bank and Gaza,forest_pct,2020,observed,1.84,,
+PSE,West Bank and Gaza,forest_pct,2021,observed,1.84,,
+PSE,West Bank and Gaza,forest_pct,2022,observed,1.84,,
+PSE,West Bank and Gaza,forest_pct,2023,observed,1.84,,
+PSE,West Bank and Gaza,forest_pct,2024,observed,1.84,,
+PSE,West Bank and Gaza,forest_pct,2025,projected,1.84,1.83,1.85
+PSE,West Bank and Gaza,forest_pct,2026,projected,1.84,1.83,1.86
+PSE,West Bank and Gaza,forest_pct,2027,projected,1.84,1.82,1.86
+PSE,West Bank and Gaza,forest_pct,2028,projected,1.84,1.81,1.88
+PSE,West Bank and Gaza,forest_pct,2029,projected,1.84,1.81,1.89
+PSE,West Bank and Gaza,forest_pct,2030,projected,1.85,1.8,1.91
+YEM,"Yemen, Rep.",forest_pct,2015,observed,1.04,,
+YEM,"Yemen, Rep.",forest_pct,2016,observed,1.04,,
+YEM,"Yemen, Rep.",forest_pct,2017,observed,1.04,,
+YEM,"Yemen, Rep.",forest_pct,2018,observed,1.04,,
+YEM,"Yemen, Rep.",forest_pct,2019,observed,1.04,,
+YEM,"Yemen, Rep.",forest_pct,2020,observed,1.04,,
+YEM,"Yemen, Rep.",forest_pct,2021,observed,1.04,,
+YEM,"Yemen, Rep.",forest_pct,2022,observed,1.04,,
+YEM,"Yemen, Rep.",forest_pct,2023,observed,1.04,,
+YEM,"Yemen, Rep.",forest_pct,2024,observed,1.04,,
+YEM,"Yemen, Rep.",forest_pct,2025,projected,1.04,1.03,1.05
+YEM,"Yemen, Rep.",forest_pct,2026,projected,1.04,1.03,1.05
+YEM,"Yemen, Rep.",forest_pct,2027,projected,1.04,1.02,1.05
+YEM,"Yemen, Rep.",forest_pct,2028,projected,1.04,1.02,1.06
+YEM,"Yemen, Rep.",forest_pct,2029,projected,1.04,1.01,1.07
+YEM,"Yemen, Rep.",forest_pct,2030,projected,1.04,1.0,1.08
+ZMB,Zambia,forest_pct,2015,observed,61.55,,
+ZMB,Zambia,forest_pct,2016,observed,61.44,,
+ZMB,Zambia,forest_pct,2017,observed,61.34,,
+ZMB,Zambia,forest_pct,2018,observed,61.23,,
+ZMB,Zambia,forest_pct,2019,observed,61.12,,
+ZMB,Zambia,forest_pct,2020,observed,61.02,,
+ZMB,Zambia,forest_pct,2021,observed,60.89,,
+ZMB,Zambia,forest_pct,2022,observed,60.76,,
+ZMB,Zambia,forest_pct,2023,observed,60.63,,
+ZMB,Zambia,forest_pct,2024,observed,60.5,,
+ZMB,Zambia,forest_pct,2025,projected,60.37,60.34,60.4
+ZMB,Zambia,forest_pct,2026,projected,60.23,60.2,60.31
+ZMB,Zambia,forest_pct,2027,projected,60.11,60.05,60.29
+ZMB,Zambia,forest_pct,2028,projected,59.98,59.91,60.26
+ZMB,Zambia,forest_pct,2029,projected,59.87,59.76,60.28
+ZMB,Zambia,forest_pct,2030,projected,59.75,59.6,60.31
+ZWE,Zimbabwe,forest_pct,2015,observed,36.97,,
+ZWE,Zimbabwe,forest_pct,2016,observed,36.83,,
+ZWE,Zimbabwe,forest_pct,2017,observed,36.69,,
+ZWE,Zimbabwe,forest_pct,2018,observed,36.55,,
+ZWE,Zimbabwe,forest_pct,2019,observed,36.41,,
+ZWE,Zimbabwe,forest_pct,2020,observed,36.27,,
+ZWE,Zimbabwe,forest_pct,2021,observed,36.13,,
+ZWE,Zimbabwe,forest_pct,2022,observed,36.0,,
+ZWE,Zimbabwe,forest_pct,2023,observed,35.86,,
+ZWE,Zimbabwe,forest_pct,2024,observed,35.72,,
+ZWE,Zimbabwe,forest_pct,2025,projected,35.59,35.57,35.61
+ZWE,Zimbabwe,forest_pct,2026,projected,35.44,35.42,35.48
+ZWE,Zimbabwe,forest_pct,2027,projected,35.31,35.27,35.37
+ZWE,Zimbabwe,forest_pct,2028,projected,35.18,35.11,35.26
+ZWE,Zimbabwe,forest_pct,2029,projected,35.03,34.95,35.17
+ZWE,Zimbabwe,forest_pct,2030,projected,34.9,34.8,35.07

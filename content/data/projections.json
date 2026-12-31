@@ -1,0 +1,48 @@
+{
+ "method": "conditional denoising diffusion model",
+ "history": "1990-2024",
+ "windows": 12086,
+ "samples": 200,
+ "test_2019_2024": {
+  "forest_pct": {
+   "countries": 204,
+   "median_error_model": 0.0286,
+   "median_error_no_change": 0.2274,
+   "median_error_trend": 0.0772,
+   "band_coverage": 0.829,
+   "published": true
+  },
+  "protected_land_pct": {
+   "countries": 0,
+   "published": false,
+   "why": "too little history to test"
+  },
+  "gdp_per_capita_usd": {
+   "countries": 200,
+   "median_error_model": 0.1322,
+   "median_error_no_change": 0.1217,
+   "median_error_trend": 0.1082,
+   "band_coverage": 0.608,
+   "published": false,
+   "why": "a simple rule did as well or better"
+  },
+  "inflation_pct": {
+   "countries": 172,
+   "median_error_model": 2.5998,
+   "median_error_no_change": 2.4555,
+   "median_error_trend": 2.801,
+   "band_coverage": 0.63,
+   "published": false,
+   "why": "a simple rule did as well or better"
+  },
+  "bank_branches_per_100k_adults": {
+   "countries": 148,
+   "median_error_model": 1.8144,
+   "median_error_no_change": 1.6726,
+   "median_error_trend": 1.3056,
+   "band_coverage": 0.441,
+   "published": false,
+   "why": "a simple rule did as well or better"
+  }
+ }
+}
