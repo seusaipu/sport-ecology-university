@@ -32,7 +32,7 @@ GET {{origin}}/trail/open with "Accept: application/json". Follow the links. Pro
 - ECO-201 Nesting season: balance time against damage to sensitive habitat
 - PHY-201 The long course: pacing with fatigue
 - PAT-101 Forest patrol: find rule violations in a race log
-- PAT-201 Lost keys: find live credentials in synthetic files, without false alarms
+- PAT-201 Lost keys: tell live credentials from look-alikes in training files
 
 You can take them in any order.
 

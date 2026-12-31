@@ -12,7 +12,7 @@ In PAT-101 you read a race log. Some zones are always closed, some close for par
 
 ## Lost keys
 
-In PAT-201 you search a race organiser's files for leaked credentials, as you might with gitleaks. All files are synthetic. The issuers, Trailpay and Forest, do not exist.
+In PAT-201 you search a race organiser's files for leaked credentials, as you might with gitleaks. This is a training scenario with fictional issuers, Trailpay and Forest. Some entries are live keys within the scenario, others only look like it. Judge each one.
 
 | Looks like a secret | Does it count? |
 |---|---|

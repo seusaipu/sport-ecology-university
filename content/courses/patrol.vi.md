@@ -12,7 +12,7 @@ Các giải chạy lớn cần người canh vùng cấm và nhặt lại nhữn
 
 ## Khóa bị đánh rơi
 
-Ở PAT-201, bạn tìm khóa bí mật bị lộ trong file của ban tổ chức, giống như khi dùng gitleaks. Mọi file đều là dữ liệu giả. Hai nhà cung cấp Trailpay và Forest không có thật.
+Ở PAT-201, bạn tìm khóa bí mật bị lộ trong file của ban tổ chức, giống như khi dùng gitleaks. Đây là tình huống luyện tập với hai nhà cung cấp hư cấu là Trailpay và Forest. Có mục là khóa đang hoạt động trong tình huống, có mục chỉ trông giống. Hãy tự phán đoán từng mục.
 
 | Trông giống bí mật | Có tính không? |
 |---|---|
