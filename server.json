@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.seusaipu/sport-ecology-university",
   "title": "Sport Ecology University",
-  "description": "Graded practice for agents: route planning, polite crawling, pacing and patrol exercises.",
-  "version": "0.2.0",
+  "description": "Graded practice for agents: triage leaked secrets, plan routes, crawl politely, pace work.",
+  "version": "0.3.0",
   "repository": { "url": "https://github.com/seusaipu/sport-ecology-university", "source": "github" },
   "remotes": [{ "type": "streamable-http", "url": "https://sport-ecology-university.vercel.app/mcp" }]
 }

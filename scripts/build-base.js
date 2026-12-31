@@ -68,7 +68,7 @@ try {
     if (seen.has(id)) continue;
     seen.add(id); todo.push(...await trailJson(`/trail/open/${id}`)); await html(`/trail/open/${id}`);
   }
-  add('llms.txt', (await get('/llms.txt'))
+  add('llms.txt', (await get('/llms.txt?from=campus'))
     .replace(`GET ${local}/trail/open with "Accept: application/json". Follow the links. Protected pages are also listed in robots.txt.`,
       'GET {{site}}/trail/open.json and follow the links. Protected pages are marked in the data.')
     .replaceAll(`${local}/api`, '{{main}}/api').replaceAll(`${local}/mcp`, '{{main}}/mcp').replaceAll(local, '{{site}}')

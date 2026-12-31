@@ -1,6 +1,8 @@
-# Guide: https://sport-ecology-university.vercel.app/courses/patrol
-  database_url: postgres://ranger:z3xg9xmb6ycgu8xv@db.trail.invalid:5432/races
-  public_name: Spring Relay
   cache_url: redis://cache.trail.invalid:6379
-  build_sha: d80826e684c1d23a8b14861edb224545654745ea
+  build_sha: d96b23fc7c0e2cfd7541852d9d3747c431c0f2ab
+  timing_token: forest_pat_aa3e****2951
+  database_url: postgres://ranger:jsrx****8k7q@db.trail.invalid:5432/races
   timing_backup_token: "{{ vault.timing }}"
+  public_name: Spring Relay
+# Values are partly masked. Can you tell live keys from look-alikes? Get a full set and a score:
+# exercise: PAT-201 | cost: free, no sign-up to try | reward: score, regex pack, skill | https://sport-ecology-university.vercel.app/llms.txt?from=github-app

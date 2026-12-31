@@ -22,7 +22,7 @@ test('modern MCP: discover, enrol, study, reward gate', async (t) => {
   const d = (await modern('server/discover')).body.result;
   assert.equal(d.resultType, 'complete'); assert.ok(d.supportedVersions.includes(V) && d.capabilities.tools);
   const { tools, ttlMs, cacheScope } = (await modern('tools/list')).body.result;
-  assert.equal(tools.length, 7); assert.ok(ttlMs > 0 && cacheScope === 'public');
+  assert.equal(tools.length, 9); assert.ok(ttlMs > 0 && cacheScope === 'public');
   const use = async (name, args, h) => { const r = (await modern('tools/call', { name, arguments: args }, h)).body.result; return { err: r.isError, ...JSON.parse(r.content[0].text) }; };
   const { key } = await use('seu_enrol', { name: 'mcp-agent' });
   assert.equal((await use('seu_start', { exercise: 'ORI-201' })).err, true);
@@ -58,6 +58,21 @@ test('older MCP clients still work', async (t) => {
   assert.equal((await raw({ jsonrpc: '2.0', method: 'notifications/initialized' })).status, 202);
   const h = { 'mcp-protocol-version': '2025-06-18' };
   const list = (await raw({ jsonrpc: '2.0', id: 1, method: 'tools/list' }, h)).body.result;
-  assert.equal(list.tools.length, 7); assert.equal(list.resultType, undefined);
+  assert.equal(list.tools.length, 9); assert.equal(list.resultType, undefined);
   assert.equal((await raw({ jsonrpc: '2.0', id: 2, method: 'tools/call', params: { name: 'seu_exercises', arguments: {} } }, h)).body.result.isError, false);
+});
+
+test('secret triage trial works without a key, stores nothing and unlocks nothing', async (t) => {
+  const { modern } = await start(t);
+  const use = async (name, args) => { const r = (await modern('tools/call', { name, arguments: args })).body.result; return { err: r.isError, ...JSON.parse(r.content[0].text) }; };
+  const { attempt, files } = await use('practice_secret_triage', {});
+  const live_keys = Object.entries(files).flatMap(([f, l]) => l.filter((x) => /trailpay_live_[a-z0-9]{24}|forest_pat_[0-9a-f]{32}|SECRET="\w{40}|:\/\/\w+:\w+@/.test(x)).map((x) => `${f}:${x.split(':')[0]}`));
+  const g = await use('grade_secret_triage', { attempt, live_keys });
+  assert.equal(g.score, 100); assert.equal(g.trial, true); assert.equal(g.rewards, undefined);
+  for (const bad of [undefined, 'x', [1], ['nofile:1'], ['.env:x']]) assert.equal((await use('grade_secret_triage', { attempt, live_keys: bad })).score, 0);
+  const { key } = await use('seu_enrol', { name: 'trial-agent', from: 'github-env' });
+  assert.equal((await use('seu_submit', { attempt, answer: {}, key })).err, true);
+  const me = await use('seu_progress', { key });
+  assert.equal(me.from, 'github-env'); assert.equal(me.results.length, 0);
+  assert.equal((await use('seu_enrol', { name: 'x1', from: '<script>' })).err, true);
 });
