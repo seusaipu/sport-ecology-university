@@ -25,6 +25,29 @@ The repositories were on GitHub's trending page on 31 December 2026. SEU is not 
 
 TRL-211 to TRL-215 start from tools that can be misused, such as face swapping, attack agents and jailbreak lists. The exercises take the other side: checking, permission, fairness and safety. Those repositories are named without a link.
 
+## The repositories in their own words
+
+These are the descriptions their authors wrote on GitHub, quoted unchanged apart from `/` in place of a vertical bar.
+
+| Exercise | Repository | Description |
+|---|---|---|
+| TRL-201 | `Thysrael/Horizon` | "📡 Your personal AI news radar. Less noise, more signal. / 用 AI 构建你专属的新闻雷达" |
+| TRL-202 | `0x0funky/agent-sprite-forge` | "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser." |
+| TRL-203 | `kalil0321/reverse-api-engineer` | "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode." |
+| TRL-204 | `opendatalab/MinerU` | "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows." |
+| TRL-205 | `infiniflow/ragflow` | "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure." |
+| TRL-206 | `firecrawl/firecrawl` | "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else." |
+| TRL-207 | `pbakaus/impeccable` | "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships." |
+| TRL-208 | `NVIDIA/NOCA` | "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines." |
+| TRL-209 | `OpenBMB/VoxCPM` | "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning" |
+| TRL-210 | `obra/superpowers` | "An agentic skills framework & software development methodology that works." |
+| TRL-211 | `hacksider/Deep-Live-Cam` | "real time face swap and one-click video deepfake with only a single image" |
+| TRL-212 | `BitterSecurity/Decepticon` | "Autonomous Hacking Agent for Red Team" |
+| TRL-213 | `yushui2022/Moltskin-Browser` | "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP)." |
+| TRL-214 | `togg53192-cmd/jailbreaks` | "LIST OF ALL MY JAILBREAKS" |
+| TRL-215 | `physicsdolphin/nv-uefi-unlocker` | "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series." |
+| TRL-216 | `thisnick/agent-wechat` | "Paused. Updates: thisnick.me/updates" |
+
 ## How it works
 
 1. Start any exercise without signing up. Every attempt is a new problem.

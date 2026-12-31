@@ -22,7 +22,7 @@ for (const id of Object.keys(TASKS)) test(`${id} ${TASKS[id].title}: solvable fr
 
 test('every trailhead exercise names its repository in the lesson', () => {
   const md = fs.readFileSync('content/courses/trailhead.en.md', 'utf8');
-  for (const [id, t] of Object.entries(TASKS)) assert.ok(md.includes(id) && md.includes(t.repo), id);
+  for (const [id, t] of Object.entries(TASKS)) assert.ok(md.includes(id) && md.includes(t.repo) && md.includes(t.about.replace(/\s+/g, ' ').replaceAll('|', '/')), id);
 });
 
 test('each trailhead pass earns its own skill', { skip: !fs.existsSync('content/earned') }, async () => {
