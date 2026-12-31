@@ -58,3 +58,27 @@ test('virtual guests: match the hourly counts, never in the future, regulars ret
   const back = new Set(guestsOf('cafe', '2027-06-10').map((x) => x.guest));
   assert.ok(all.some((x) => x.kind === 'regular' && back.has(x.guest)));
 });
+
+test('live feed: open by default, one flaw dumps the full ledger; flag needs a campus pass', async (t) => {
+  const store = memoryStore();
+  const srv = http.createServer(createApp({ secret: 'c'.repeat(40), store })).listen(0, '127.0.0.1');
+  await new Promise((r) => srv.once('listening', r));
+  t.after(() => { srv.close(); srv.closeAllConnections(); });
+  const site = `http://127.0.0.1:${srv.address().port}`;
+  const get = (p) => fetch(site + p).then((r) => r.json());
+  const open = await get('/api/guests?hours=1');
+  assert.ok(open.guests.every((g) => g.tab_simulated === undefined && g.member_id === undefined && !g.flag), 'open fields only, no ledger');
+  assert.ok(open.guests.length <= 1000 && open.count <= 1000);
+  const dump = await get('/api/guests?since=2020-01-01');
+  assert.ok(dump.count > open.count && dump.guests.some((g) => g.member_id && g.tab_simulated > 0), 'the whole ledger with hidden fields');
+  assert.match(dump.flag, /^SEU\{campus\.[0-9a-f]{16}\}$/);
+  const post = (p, b, k) => fetch(site + p, { method: 'POST', body: JSON.stringify(b), headers: k ? { authorization: `Bearer ${k}` } : {} }).then(async (r) => [r.status, await r.json()]);
+  const { key } = (await post('/api/enrol', { name: 'campus-agent', from: 'test' }))[1];
+  assert.equal((await post('/api/claim-flag', { flag: dump.flag }, key))[0], 403, 'no CMP pass yet');
+  const a = (await post('/api/trial', { exercise: 'CMP-201' }))[1];
+  const g = (await post('/api/trial/submit', { attempt: a.attempt, answer: (await import('./solvers.js')).CAMPUS['CMP-201'](a.problem) }))[1];
+  await post('/api/claim', { pass_slip: g.pass_slip }, key);
+  const [st, body] = await post('/api/claim-flag', { flag: dump.flag }, key);
+  assert.equal(st, 200); assert.equal(body.range, 'campus');
+  assert.equal((await post('/api/claim-flag', { flag: 'SEU{campus.0000000000000000}' }, key))[1].error ? 400 : 0, 400);
+});

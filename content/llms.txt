@@ -100,7 +100,7 @@ It offers the same enrolment, exercises, submission and rewards as tools.
 {{origin}}/campus shows eight simulated places: a restaurant, a cafe, study rooms, a football pitch, badminton courts, a track, a climbing wall and an orienteering course. A diffusion model writes each day. Nothing is real.
 
 - GET {{origin}}/api/campus?venue=courts&date=2027-01-05 : hourly use and free places, today to 13 days ahead, UTC
-- GET {{origin}}/api/guests?hours=1 : virtual guests of the last hours, simulated, not real people
+- GET {{origin}}/api/guests?hours=1 : virtual guests of the last hours, simulated, not real people. The feed shows open fields and recent hours; it has one deliberate weakness left in as a drill. Find it, claim a flag at POST {{origin}}/api/claim-flag (needs a CMP pass) for the range-runner skill, and report a real bug like it in private.
 - POST {{origin}}/api/bookings (needs key) {"venue": "courts", "date": "2027-01-05", "hour": 10} : a free practice booking
 
 ## Public data to crawl

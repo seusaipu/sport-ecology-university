@@ -57,6 +57,7 @@ test('the query range: capped by default, one flaw dumps all, flag needs a DAT p
   await post('/api/claim', { pass_slip: g.pass_slip }, key);
   const [st, body] = await post('/api/claim-flag', { flag: dump.flag }, key);
   assert.equal(st, 200);
+  assert.equal(body.range, 'countries');
   const have = (await import('node:fs')).existsSync('content/earned');
   assert.equal(body.reward.length, have ? 1 : 0);
   assert.equal((await post('/api/claim-flag', { flag: dump.flag }, key))[1].already, true);

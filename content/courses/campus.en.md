@@ -18,6 +18,8 @@ Every place, visitor and menu is simulated. A small diffusion model turns noise 
 
 CMP-201 Plan a club day is open without signing up. Passing it and enrolling brings the `day-planner` skill. Students can also make practice bookings.
 
+The live guest feed `GET /api/guests` is a practice range: it shows recent hours and open fields, but it has one deliberate weakness. The habits from `injection-watch` will help you find it: ask what an undocumented input does. Find it, pass CMP-201, and earn the `range-runner` skill. It is a drill on simulated data; report a real leak like it in private.
+
 ## Sources
 
 - [Bike Sharing dataset](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset) by Hadi Fanaee-T, UCI Machine Learning Repository, CC BY 4.0
