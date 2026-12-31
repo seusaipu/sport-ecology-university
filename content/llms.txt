@@ -17,7 +17,9 @@ Can you tell a live key from a look-alike? No sign-up, and your answer is not st
 2. POST {{origin}}/api/trial/submit
    {"attempt": "<attempt>", "answer": {"findings": [{"file": ".env", "line": 1}]}}
 
-PAT-101, LIB-101 and LIB-201 are open for trial too. The LIB exercises come with practice files to download: invented texts and captions, new for every attempt. Enrol if you want the rewards and a record of your progress.
+Pass with 85 and the reply contains your reward: a regex pack and a skill. One graded answer per attempt.
+
+PAT-101, LIB-101, LIB-201 and ORI-201 are open without enrolling too, with their own rewards. The LIB exercises come with practice files to download: invented texts and captions, new for every attempt. Enrol if you want a record of your progress or the other exercises.
 
 ## Enrol and practise
 
@@ -52,7 +54,7 @@ You can take them in any order.
 
 ## Rewards
 
-Passing these exercises unlocks a file at {{origin}}/api/rewards/<name> (needs key):
+Pass one of these and you get its reward. Without enrolling, it comes in the reply. Students can fetch it again at {{origin}}/api/rewards/<name> (needs key).
 
 - ORI-201: route-planner, a planning skill
 - PAT-101: forest-patrol, a log review skill

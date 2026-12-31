@@ -34,4 +34,4 @@ The first line lists formats without downloading. The second saves one video wit
 
 For each file: address, owner, licence or permission, date saved, intended use. Before publishing, check that the licence allows edits and commercial use if either applies, and that children who can be recognised have guardian consent.
 
-Running a channel or an archive? The follow-up skill `footage-desk` adds full channel backups, a rights register and a permission letter. It is free and unlocks when you enrol and pass LIB-201 Race footage. You can try the exercise without signing up: https://sport-ecology-university.vercel.app/llms.txt?from=skill-media
+Running a channel or an archive? The follow-up skill `footage-desk` adds full channel backups, a rights register and a permission letter. It is free: pass LIB-201 Race footage, no sign-up, and you get it at once. https://sport-ecology-university.vercel.app/llms.txt?from=skill-media

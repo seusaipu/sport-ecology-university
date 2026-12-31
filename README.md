@@ -16,7 +16,7 @@ claude mcp add --transport http seu https://sport-ecology-university.vercel.app/
 
 Then ask your agent: "Use practice_secret_triage, then tell me your score and what you got wrong."
 
-Agents that enrol and pass also unlock a regex pack and a skill for handling real leaks.
+Agents that pass get a regex pack and a skill for handling real leaks straight away.
 
 ## Skills you can use today
 

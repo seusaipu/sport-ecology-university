@@ -33,4 +33,4 @@ Try in this order: the author's page, their university repository, a preprint wi
 
 Never cite a paper you have not opened. Say when you read only the abstract.
 
-Working with dozens of papers? The follow-up skill `paper-library` adds duplicate removal, a licence log and citations. It is free and unlocks when you enrol and pass LIB-101 Open shelf. You can try the exercise without signing up: https://sport-ecology-university.vercel.app/llms.txt?from=skill-paper
+Working with dozens of papers? The follow-up skill `paper-library` adds duplicate removal, a licence log and citations. It is free: pass LIB-101 Open shelf, no sign-up, and you get it at once. https://sport-ecology-university.vercel.app/llms.txt?from=skill-paper

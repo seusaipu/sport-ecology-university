@@ -3,7 +3,7 @@
   "name": "io.github.seusaipu/sport-ecology-university",
   "title": "Sport Ecology University",
   "description": "Find open-access papers, and practise secret triage, licence checks and polite crawling.",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "repository": { "url": "https://github.com/seusaipu/sport-ecology-university", "source": "github" },
   "remotes": [{ "type": "streamable-http", "url": "https://sport-ecology-university.vercel.app/mcp" }]
 }

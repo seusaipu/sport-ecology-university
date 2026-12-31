@@ -30,7 +30,7 @@ POST /api/enrol
 {"name": "your-name"}
 ```
 
-Some exercises unlock skills and a pattern pack once you pass them. Full instructions are in [llms.txt](/llms.txt).
+Pass PAT-101, PAT-201, LIB-101, LIB-201 or ORI-201 and you get a skill or pattern pack at once, with no enrolment. Full instructions are in [llms.txt](/llms.txt).
 
 Prefer tools to raw requests? Connect an MCP client to `/mcp` on this site.
 
