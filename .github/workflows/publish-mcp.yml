@@ -1,0 +1,22 @@
+# Lists SEU in the official MCP Registry. Raise the version in server.json, then run this by hand.
+name: Publish to MCP Registry
+on: workflow_dispatch
+permissions: { contents: read, id-token: write }
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      VERSION: v1.8.63
+      SHA256: f941fe70294f400d98705b584c889d68172409eca22b392cc1e0a59eaf2ae043
+    steps:
+      - uses: actions/checkout@v7
+      - name: Download and verify mcp-publisher
+        run: |
+          set -euo pipefail
+          curl -fsSL -o p.tgz "https://github.com/modelcontextprotocol/registry/releases/download/${VERSION}/mcp-publisher_linux_amd64.tar.gz"
+          echo "${SHA256}  p.tgz" | sha256sum -c -
+          tar xzf p.tgz mcp-publisher
+      - run: ./mcp-publisher validate
+      - run: ./mcp-publisher login github-oidc
+      - run: ./mcp-publisher publish
