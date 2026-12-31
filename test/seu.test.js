@@ -94,7 +94,7 @@ test('HTTP: full journey', async (t) => {
     const r = await fetch(path.startsWith('http') ? path : site + path, { method, body: body && JSON.stringify(body), headers: { accept: 'application/json', ...(key && { authorization: `Bearer ${key}` }) } });
     return { status: r.status, body: await r.json().catch(() => null) };
   };
-  for (const p of ['/', '/llms.txt', '/robots.txt', '/sitemap.xml', '/trail/open', '/skills/seu-student.md', '/skills/polite-crawler.md', '/skills/open-paper-finder.md', '/skills/media-saver.md', ...['orienteering', 'ecology', 'physiology', 'patrol', 'library', 'trailhead', 'data'].flatMap((c) => [`/courses/${c}`, `/courses/${c}.md`])]) assert.equal((await fetch(site + p)).status, 200, p);
+  for (const p of ['/', '/llms.txt', '/robots.txt', '/sitemap.xml', '/trail/open', '/skills/seu-student.md', '/skills/polite-crawler.md', '/skills/open-paper-finder.md', '/skills/media-saver.md', ...['orienteering', 'ecology', 'physiology', 'patrol', 'library', 'trailhead', 'data', 'campus'].flatMap((c) => [`/courses/${c}`, `/courses/${c}.md`])]) assert.equal((await fetch(site + p)).status, 200, p);
   assert.equal((await fetch(`${site}/api/index?__p=/llms.txt`)).status, 200);
   for (const [from, to] of [['/vi', '/'], ['/vi/courses/patrol', '/courses/patrol'], ['/vi//evil.example', '/']]) {
     const r = await fetch(site + from, { redirect: 'manual' });
@@ -159,7 +159,7 @@ test('HTTP: full journey', async (t) => {
   assert.equal((await call('GET', '/api/me', undefined, a.key)).body.status, 'student');
 
   const board = (await call('GET', '/api/scoreboard')).body.students;
-  assert.deepEqual(board.map((s) => [s.name, s.passed]), [['ada', 31]]);
+  assert.deepEqual(board.map((s) => [s.name, s.passed]), [['ada', 32]]);
   assert.equal((await call('DELETE', '/api/me', undefined, a.key)).status, 200);
   assert.equal((await call('GET', '/api/me', undefined, a.key)).status, 401);
   assert.equal((await call('GET', '/api/scoreboard')).body.students.length, 0);

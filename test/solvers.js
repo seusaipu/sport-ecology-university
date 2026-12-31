@@ -10,4 +10,12 @@ export const DATA = {
   'DAT-203': (p) => { const r = load('exchange-rates'); return { fields: Object.fromEntries(p.currencies.map((k) => { let best; for (const x of r) if (x.country === k.country && x.currency === k.currency && x.effective_date <= p.race_day && (!best || x.effective_date > best.effective_date)) best = x; return [k.id, Number((p.fee_usd * best.units_per_usd).toFixed(2))]; })) }; },
   'DAT-204': (p) => { const g = load('bank-campaign').filter((x) => Object.entries(p.group).every(([k, v]) => x[k] === v)), b = g.map((x) => +x.balance_eur).sort((a, c) => a - c), m = {}; for (const x of g) m[x.month] = (m[x.month] || 0) + 1; const h = b.length / 2; return { fields: { count: g.length, subscribed_pct: Number(((g.filter((x) => x.subscribed === 'yes').length / g.length) * 100).toFixed(1)), median_balance_eur: b.length % 2 ? b[Math.floor(h)] : (b[h - 1] + b[h]) / 2, busiest_month: Object.keys(m).reduce((a, c) => (m[c] > m[a] ? c : a)) } }; },
 };
-export const SOLVE = { ...TRAIL, ...DATA };
+export const CAMPUS = {
+  'CMP-201': ({ need: n, free_places_by_hour: f }) => {
+    let meeting = 0; while (!(f.rooms[meeting] >= n.rooms)) meeting++;
+    let sport = meeting + 1; while (!(f.courts[sport] >= n.courts && f.courts[sport + 1] >= n.courts)) sport++;
+    let meal = sport + 2; while (!(f.kitchen[meal] >= n.people)) meal++;
+    return { fields: { meeting, sport, meal, fullest_kitchen_hour: Number(Object.entries(f.kitchen).sort((a, b) => a[1] - b[1] || a[0] - b[0])[0][0]) } };
+  },
+};
+export const SOLVE = { ...TRAIL, ...DATA, ...CAMPUS };

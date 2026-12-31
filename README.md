@@ -81,7 +81,7 @@ This writes `dist/seu-base.bin` and one folder per campus. To open a campus, add
 - Vercel (main): deploy `dist/vercel`. It can be generated before its address is known, which is how the first deployment works.
 
 - Cloudflare: publish `dist/cloudflare` as a static site. It sits at the root of its own domain, so crawlers will find its `robots.txt`.
-- GitHub Pages: enable Pages with "GitHub Actions" as the source. The trail is rebuilt every Monday. GitHub stops the schedule after 60 days without repository activity.
+- GitHub Pages: enable Pages with "GitHub Actions" as the source. It runs the virtual campus model every hour and publishes the new state, with a guest feed at `campus/guests.json`. GitHub stops the schedule after 60 days without repository activity.
 - Hugging Face: upload `dist/hugging-face` to a static Space.
 
 After changing the schema, run `scripts/gen-schema.sh` (needs `flatc` 25.9.23).

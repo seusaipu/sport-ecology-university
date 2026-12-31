@@ -4,10 +4,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
-import { randomBytes } from 'node:crypto';
+import { createHash } from 'node:crypto';
 import * as flatbuffers from 'flatbuffers';
 import { createApp } from '../lib/app.js';
 import { memoryStore } from '../lib/store.js';
+import { VENUES, recentGuests } from '../lib/campus.js';
 import { seu } from '../lib/campus-base.js';
 
 const OUT = process.argv[2] ?? 'dist/seu-base.bin';
@@ -30,7 +31,9 @@ if (campuses.length && !main) throw new Error('Satellites need the main campus a
 
 const campusList = campuses.map((c) => `- ${c.name}: ${c.site}/llms.txt\n`).join('');
 
-const srv = http.createServer(createApp({ secret: randomBytes(32).toString('hex'), store: memoryStore() })).listen(0, '127.0.0.1');
+// The open trail is not graded, so its seed may be public. It stays the same from Monday to Sunday.
+const trailSecret = createHash('sha256').update(`open-trail-${Math.floor((Date.now() / 86400000 + 3) / 7)}`).digest('hex');
+const srv = http.createServer(createApp({ secret: trailSecret, store: memoryStore() })).listen(0, '127.0.0.1');
 await new Promise((r) => srv.once('listening', r));
 const local = `http://127.0.0.1:${srv.address().port}`;
 const get = async (p, accept = 'text/html') => {
@@ -38,18 +41,19 @@ const get = async (p, accept = 'text/html') => {
   if (!r.ok) throw new Error(`${p}: ${r.status}`);
   return r.text();
 };
+const VENUE_PAGES = ['/campus', ...Object.keys(VENUES).map((v) => `/campus/${v}`)];
 const files = [];
 const add = (p, body) => {
   if (body.includes(local)) throw new Error(`${p} still contains a local address`);
   files.push(new seu.FileT(p.replace(/^\//, ''), body));
 };
-const place = (p) => (/^\/(api|data)/.test(p) ? `{{main}}${p}` : `{{site}}${p}${/\.\w+$/.test(p) || p === '/' ? '' : '/'}`);
+const place = (p) => (/^\/(api|data|campus\/\w+\/)/.test(p) ? `{{main}}${p}` : `{{site}}${p}${/\.\w+$/.test(p) || p === '/' ? '' : '/'}`);
 const html = async (p) => add(path.posix.join(p, 'index.html'),
   (await get(p)).replaceAll(`href="${local}/`, 'href="/').replace(/href="(\/[^"]*)"/g, (_, h) => `href="${place(h)}"`));
 
 try {
-  const courses = ['orienteering', 'ecology', 'physiology', 'patrol', 'library', 'trailhead', 'data'];
-  for (const p of ['/', '/trail/open', ...courses.map((c) => `/courses/${c}`)]) await html(p);
+  const courses = ['orienteering', 'ecology', 'physiology', 'patrol', 'library', 'trailhead', 'data', 'campus'];
+  for (const p of ['/', ...VENUE_PAGES, '/trail/open', ...courses.map((c) => `/courses/${c}`)]) await html(p);
   for (const c of courses) add(`/courses/${c}.md`, await get(`/courses/${c}.md`));
 
   for (const s of ['seu-student', 'polite-crawler', 'open-paper-finder', 'media-saver']) add(`/skills/${s}.md`, (await get(`/skills/${s}.md`)).replaceAll(local, '{{main}}'));
@@ -75,12 +79,13 @@ try {
     + `\n## Campuses\n\nThis is a satellite campus with lessons and the open trail. Enrolment and grading are at the main campus.\n\n- Main: {{main}}/llms.txt\n${campusList}`);
   add('robots.txt', (await get('/robots.txt')).replaceAll(local, '{{site}}').replaceAll('Disallow: /', 'Disallow: {{site_path}}/'));
   add('sitemap.xml', (await get('/sitemap.xml')).replace(/<loc>([^<]*)<\/loc>/g, (_, u) => `<loc>${place(new URL(u).pathname)}</loc>`));
+  add('campus/guests.json', JSON.stringify({ note: 'Virtual guests of the last 24 hours, simulated with a diffusion model. Not real people.', updated: new Date().toISOString(), guests: recentGuests(24) }));
   add('.nojekyll', '');
 } finally { srv.close(); srv.closeAllConnections(); }
 
 const mainFiles = [];
 const pack = (p, edit = (s) => s) => mainFiles.push(new seu.FileT(p, edit(fs.readFileSync(p, 'utf8'))));
-for (const p of ['api/index.js', 'vercel.json', 'public/.keep', ...['app', 'exercises', 'html', 'mcp', 'papers', 'store', 'trailhead', 'data', 'dashboard'].map((f) => `lib/${f}.js`)]) pack(p);
+for (const p of ['api/index.js', 'vercel.json', 'public/.keep', ...['app', 'exercises', 'html', 'mcp', 'papers', 'store', 'trailhead', 'data', 'dashboard', 'rng', 'campus', 'campus-pages'].map((f) => `lib/${f}.js`)]) pack(p);
 for (const f of fs.readdirSync('content', { recursive: true }).map((f) => f.replaceAll('\\', '/')).sort()) {
   if (f.startsWith('marketing') || fs.statSync(`content/${f}`).isDirectory()) continue;
   pack(`content/${f}`, (s) => (f === 'llms.txt' && campusList ? `${s}\n## Campuses\n\nThis is the main campus. Satellites carry the lessons and an open trail:\n\n${campusList}` : s));

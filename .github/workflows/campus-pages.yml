@@ -2,7 +2,7 @@
 name: GitHub Pages campus
 on:
   push: { branches: [main] }
-  schedule: [{ cron: '17 0 * * 1' }] # new open trail every Monday, UTC
+  schedule: [{ cron: '17 * * * *' }] # runs the campus model every hour, day and night
   workflow_dispatch:
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages }

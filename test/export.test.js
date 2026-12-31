@@ -23,7 +23,7 @@ test('campuses generated from the base: links resolve, API links go to the main 
       assert.ok(!s.includes('{{') && !s.includes('127.0.0.1'), `${id}/${f}: unfilled address`);
       assert.ok(!/href="\//.test(s), `${id}/${f}: root-relative link`);
       for (const [u] of s.matchAll(/https:\/\/(?:main|cf|gh|hf)\.example[^\s"<>,)]*/g)) {
-        if (u.startsWith(MAIN)) { assert.match(u, /^https:\/\/main\.example\/(api|mcp|data|llms\.txt|trail|courses|skills|$)/, f); continue; }
+        if (u.startsWith(MAIN)) { assert.match(u, /^https:\/\/main\.example\/(api|mcp|data|campus|llms\.txt|trail|courses|skills|$)/, f); continue; }
         if (!u.startsWith(site)) { assert.equal(f, 'llms.txt', `${id}/${f} -> ${u}`); continue; } // only llms.txt lists the other campuses
         const p = u.slice(site.length).replace(/\.$/, '');
         assert.ok(fs.existsSync(path.join(dir, p.endsWith('/') || !p ? `${p}/index.html` : p)), `${id}/${f} -> ${u}`); checked++;
