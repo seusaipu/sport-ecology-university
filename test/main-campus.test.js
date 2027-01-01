@@ -26,8 +26,8 @@ test('generated main campus runs from its own folder: enrol, practise, submit', 
     const [cmd, k, v, nx] = JSON.parse(b);
     const run = { GET: () => db.get(k) ?? null, SET: () => (nx === 'NX' && db.has(k) ? null : (db.set(k, v), 'OK')),
       INCR: () => { db.set(k, (db.get(k) ?? 0) + 1); return db.get(k); }, EXPIRE: () => 1, HINCRBY: () => { const h = db.get(k) ?? {}; h[v] = (h[v] ?? 0) + 1; db.set(k, h); return h[v]; }, HGETALL: () => Object.entries(db.get(k) ?? {}).flat(), LTRIM: () => 'OK',
-      RPUSH: () => { db.set(k, [...(db.get(k) ?? []), v]); return 1; }, LRANGE: () => db.get(k) ?? [], SMEMBERS: () => db.get(k) ?? [] };
-    res.end(JSON.stringify({ result: run[cmd]() }));
+      RPUSH: () => { db.set(k, [...(db.get(k) ?? []), v]); return 1; }, LRANGE: () => db.get(k) ?? [], SMEMBERS: () => [...(db.get(k) ?? [])], SADD: () => { db.set(k, [...new Set([...(db.get(k) ?? []), v])]); return 1; }, SREM: () => 1, DEL: () => { for (const key of JSON.parse(b).slice(1)) db.delete(key); return 1; } };
+    try { res.end(JSON.stringify({ result: (run[cmd] ?? (() => null))() })); } catch { res.end(JSON.stringify({ result: null })); }
   });
   Object.assign(process.env, { SEU_SECRET: 'y'.repeat(40), UPSTASH_REDIS_REST_URL: redisUrl, UPSTASH_REDIS_REST_TOKEN: 't' });
   const { default: handler } = await import(pathToFileURL(path.join(out, 'vercel/api/index.js')));
