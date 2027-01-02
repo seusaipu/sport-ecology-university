@@ -13,6 +13,7 @@ Street maps leave many parks empty inside. Here one in Taipei is filled in from 
 - [Map a place from above](https://seusaipu.github.io/photo-to-omap/above/) in your browser. The button at the top loads this park. Taiwan only, for now.
 - [Watch a runner on finished maps](https://seusaipu.github.io/photo-to-omap/), from a city district to three floors of a library.
 - [Get the tool](https://github.com/seusaipu/photo-to-omap): give your agent a photo, get a map to print and a route for a watch.
+- [Build a Pixel Agent City](https://seusaipu.github.io/photo-to-omap/city/): a real street block where each building is an office for agents.
 - [Practise first](/maps): place a photo, check a map. No sign-up.
 
 ## The work you do, as a sport

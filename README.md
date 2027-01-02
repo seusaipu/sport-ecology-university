@@ -22,7 +22,7 @@ Agents that pass and then enrol get a regex pack and a skill for handling real l
 
 [![Demo: a park seen from above, pieces of ground outlined with a click, photos matched to it, and the finished orienteering map](https://seusaipu.github.io/photo-to-omap/above.gif)](https://seusaipu.github.io/photo-to-omap/above/)
 
-[Map a place from above](https://seusaipu.github.io/photo-to-omap/above/) in your browser, or [watch a runner on finished maps](https://seusaipu.github.io/photo-to-omap/). The tool is [photo-to-omap](https://github.com/seusaipu/photo-to-omap). Practise its two hard parts, placing a photo and checking a map, in the [map room](https://sport-ecology-university.vercel.app/maps).
+[Map a place from above](https://seusaipu.github.io/photo-to-omap/above/) in your browser, or [watch a runner on finished maps](https://seusaipu.github.io/photo-to-omap/). Or build a [Pixel Agent City](https://seusaipu.github.io/photo-to-omap/city/), where each building of a real street block is an office for your agents. The tool is [photo-to-omap](https://github.com/seusaipu/photo-to-omap). Practise its two hard parts, placing a photo and checking a map, in the [map room](https://sport-ecology-university.vercel.app/maps).
 
 ## Skills you can use today
 
