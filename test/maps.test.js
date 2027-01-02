@@ -46,3 +46,12 @@ test('map room: note, two votes, owner decision, hostile input', async (t) => {
   const tr = await call('POST', '/api/trial', { exercise: 'MAP-101', from: 'test' }), f = await fetch(tr.problem.photo); assert.equal(f.status, 200); assert.match(f.headers.get('content-type'), /image\/jpeg/);
   assert.ok(!f.headers.get('content-disposition').match(/station|nangang/i));
 });
+test('pictures from other sites are allowed by the policy of the page that shows them', async (t) => {
+  const srv = http.createServer(createApp({ secret: 'm'.repeat(40), store: memoryStore() })).listen(0, '127.0.0.1');
+  await new Promise((r) => srv.once('listening', r)); t.after(() => { srv.close(); srv.closeAllConnections(); });
+  for (const p of ['/', '/maps', '/courses/maps']) {
+    const r = await fetch(`http://127.0.0.1:${srv.address().port}${p}`), allowed = /img-src ([^;]*)/.exec(r.headers.get('content-security-policy'))?.[1].split(' ') ?? [];
+    const pictures = [...(await r.text()).matchAll(/<img src="(https:[^"]+)"/g)].map((m) => m[1]);
+    assert.ok(pictures.length, p); for (const u of pictures) assert.ok(allowed.includes(u), `${p}: ${u}`);
+  }
+});
