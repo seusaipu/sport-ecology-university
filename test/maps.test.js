@@ -41,7 +41,7 @@ test('map room: note, two votes, owner decision, hostile input', async (t) => {
   assert.equal((await decide('applied')).s, 404); assert.equal((await decide('applied', 'o'.repeat(20))).s, 200); await decide('applied', 'o'.repeat(20));
   assert.equal((await call('GET', '/api/me', undefined, author)).map_corrections_used, 1);
   await decide('hidden', 'o'.repeat(20)); assert.equal((await call('GET', '/api/map-notes')).notes.length, 0);
-  for (const p of ['/maps', '/maps/nangang', '/maps/nangang.svg', '/maps/nangang.json', '/courses/maps']) assert.equal((await fetch(site + p)).status, 200, p);
+  for (const p of ['/maps', '/maps/nangang', '/maps/nangang.svg', '/maps/nangang.json', '/maps/nangang-guesses.svg', '/courses/maps']) assert.equal((await fetch(site + p)).status, 200, p);
   for (const p of ['/maps/nope', '/maps/constructor', '/maps/../package.json']) assert.equal((await fetch(site + p)).status, 404, p);
   const tr = await call('POST', '/api/trial', { exercise: 'MAP-101', from: 'test' }), f = await fetch(tr.problem.photo); assert.equal(f.status, 200); assert.match(f.headers.get('content-type'), /image\/jpeg/);
   assert.ok(!f.headers.get('content-disposition').match(/station|nangang/i));

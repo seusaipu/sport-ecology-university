@@ -14,7 +14,7 @@ A sprint orienteering map shows a town at 1:4000, and a runner at full speed dec
 
 - **Symbols have exact sizes.** The standard is ISSprOM 2019-2 of the International Orienteering Federation. A wall that must not be crossed is at least 0.4 mm wide, and a gap in it at least 1 mm.
 - **Convert with care.** At 1:4000, 1 mm on paper is 4 m on the ground.
-- **Show what you do not know.** Our first map knows 55 % of its ground. The rest is striped and counts as closed.
+- **Show what you do not know.** Our first map knows 58 % of its ground. The rest is striped and counts as closed. A diffusion model guesses what lies there, but its guesses stay on a separate picture: on ground it had not seen, a plain network did just as well.
 - **Barriers come first.** A missing tree is a pity. A missing wall can hurt someone.
 
 ## Practise
