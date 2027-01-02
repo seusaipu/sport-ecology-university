@@ -54,6 +54,14 @@ test('insights is owner-only and needs the admin key; survey and cookie work', a
   assert.deepEqual(await store.list('sess-recent'), [sid]);
   assert.equal((await store.list(`sess:${sid}`)).length, 3);
   assert.match(await (await fetch(`${site}/robots.txt`)).text(), /^Disallow: \/explore$/m);
+  // neither a declared bot nor a flood from one cookie keeps writing to the store
+  const other = `seu_sid=x${'1'.repeat(16)}`, seenExplore = async () => Object.entries(await store.hall(`stats:${new Date().toISOString().slice(0, 10)}`)).filter(([k]) => k.includes('|explore|')).reduce((s, [, n]) => s + n, 0);
+  const before = await seenExplore();
+  for (let i = 0; i < 5; i++) assert.equal((await fetch(`${site}/explore`, { headers: { cookie: other, 'user-agent': 'ExampleBot/1.0' } })).status, 200);
+  assert.equal(await seenExplore(), before);
+  for (let i = 0; i < 60; i++) await fetch(`${site}/explore`, { headers: { cookie: other } });
+  assert.equal(await seenExplore(), before + 50);
+  await store.del(`sess:x${'1'.repeat(16)}`, 'sess-recent'); await store.push('sess-recent', sid, 2000);
   // survey
   assert.equal((await fetch(`${site}/api/survey`, { method: 'POST', body: JSON.stringify({ place: 'a server in Ireland' }) })).status, 201);
   // insights: hidden without key, open with it
