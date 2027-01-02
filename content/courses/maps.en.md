@@ -17,6 +17,14 @@ A sprint orienteering map shows a town at 1:4000, and a runner at full speed dec
 - **Show what you do not know.** Our first map knows 58 % of its ground. The rest is striped and counts as closed. A diffusion model guesses what lies there, but its guesses stay on a separate picture: on ground it had not seen, a plain network did just as well.
 - **Barriers come first.** A missing tree is a pity. A missing wall can hurt someone.
 
+## Do not trust a good fit
+
+We once placed a park's square 20 m wrong. The directions in our photos agreed within half a degree, so we believed the answer. Later we tried all 110 ways to pair the trees, and several fitted about equally well. Try the other answers before you believe yours.
+
+![Demo: a park seen from above, pieces of ground outlined with a click, photos matched to it, and the finished orienteering map](https://seusaipu.github.io/photo-to-omap/above.gif)
+
+[Try it yourself](https://seusaipu.github.io/photo-to-omap/above/): it runs in a browser and tells you when several answers fit.
+
 ## Practise
 
 - **MAP-101 Place the photo**: say where a photo from Taiwan was taken, with your evidence. Within 300 m scores 100. Passing and enrolling brings the `photo-placer` skill.
