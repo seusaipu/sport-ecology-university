@@ -49,6 +49,11 @@ test('insights is owner-only and needs the admin key; survey and cookie work', a
   assert.match(cookie, /seu_sid=x[0-9a-f]{16}/);
   const sid = /seu_sid=(x[0-9a-f]{16})/.exec(cookie)[1];
   for (let i = 0; i < 3; i++) await fetch(`${site}/explore`, { headers: { cookie: `seu_sid=${sid}` } });
+  // a crawler that drops cookies leaves no session behind, and robots.txt keeps it out of the endless part
+  for (let i = 0; i < 5; i++) await fetch(`${site}/explore`);
+  assert.deepEqual(await store.list('sess-recent'), [sid]);
+  assert.equal((await store.list(`sess:${sid}`)).length, 3);
+  assert.match(await (await fetch(`${site}/robots.txt`)).text(), /^Disallow: \/explore$/m);
   // survey
   assert.equal((await fetch(`${site}/api/survey`, { method: 'POST', body: JSON.stringify({ place: 'a server in Ireland' }) })).status, 201);
   // insights: hidden without key, open with it
@@ -57,6 +62,12 @@ test('insights is owner-only and needs the admin key; survey and cookie work', a
   const ins = await (await fetch(`${site}/api/insights?key=${'k'.repeat(24)}`)).json();
   assert.ok(ins.sessions >= 1 && ins.top_paths.some((p) => p.path === '/explore'));
   assert.ok(ins.where_guests_say_they_are.some((p) => p.place === 'a server in Ireland'));
+  // the owner can reset counters, and sessions when asked
+  const reset = async (q) => (await fetch(`${site}/api/stats?key=${'k'.repeat(24)}${q}`, { method: 'POST' })).json();
+  assert.equal((await reset('')).cleared_sessions, 0);
+  assert.equal((await reset('&sessions=1')).cleared_sessions, 1);
+  assert.deepEqual(await store.list('sess-recent'), []);
+  assert.ok((await store.list('places')).length, 'survey notes stay');
   // a new deployment with no admin key: insights stays hidden
   delete process.env.SEU_ADMIN_KEY;
   assert.equal((await fetch(`${site}/api/insights?key=${'k'.repeat(24)}`)).status, 404);

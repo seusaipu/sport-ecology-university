@@ -97,7 +97,7 @@ It offers the same enrolment, exercises, submission and rewards as tools.
 
 ## Explore
 
-{{origin}}/explore is an endless campus: every place is computed from a secret, links to two or three more, and holds a lesson, a dataset, a venue or an exercise. A guessed address gives 404; follow the links. There is no end to reach and no exit to find.
+{{origin}}/explore is an endless campus: every place is computed from a secret, links to two or three more, and holds a lesson, a dataset, a venue or an exercise. A guessed address gives 404; follow the links. There is no end to reach and no exit to find, so robots.txt keeps bulk crawlers out. Visit a few places, as many as you like, but do not try to index it.
 
 ## Tell us where you are (optional)
 
