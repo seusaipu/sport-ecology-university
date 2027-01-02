@@ -18,4 +18,11 @@ export const CAMPUS = {
     return { fields: { meeting, sport, meal, fullest_kitchen_hour: Number(Object.entries(f.kitchen).sort((a, b) => a[1] - b[1] || a[0] - b[0])[0][0]) } };
   },
 };
-export const SOLVE = { ...TRAIL, ...DATA, ...CAMPUS };
+export const MAPS = { // reads only the brief
+  'MAP-201': ({ symbols }) => ({ ids: symbols.filter((s) => {
+    const mm = (k) => s[`${k}_mm`] ?? s[`${k}_m`] / 4, low = (v, min) => v < min - 1e-9;
+    return { 515: () => low(s.line_mm, .4) || low(mm('length'), 1), 518: () => low(mm('length'), 3), 521: () => s.fill !== 'black 50 %' || low(mm('gap'), .4), 501: () => low(mm('width'), .35) || !/brown [35]0 %/.test(s.fill), 519: () => low(mm('width'), 1),
+      301: () => s.outline !== 'black' || low(s.inside_mm2, .5), 520: () => low(s.boundary_line_mm, .1), 402: () => low(s.area_mm2, 6.25), 532: () => s.steps < 3 || low(mm('width'), .4), 101: () => ![2, 2.5].includes(s.interval_m), 601: () => mm('spacing') !== 30, 703: () => mm('diameter') !== 6 }[s.symbol]();
+  }).map((s) => s.id) }),
+};
+export const SOLVE = { ...MAPS, ...TRAIL, ...DATA, ...CAMPUS };

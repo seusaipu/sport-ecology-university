@@ -23,7 +23,7 @@ test('modern MCP: discover, enrol, study, reward gate', async (t) => {
   const d = (await modern('server/discover')).body.result;
   assert.equal(d.resultType, 'complete'); assert.ok(d.supportedVersions.includes(V) && d.capabilities.tools);
   const { tools, ttlMs, cacheScope } = (await modern('tools/list')).body.result;
-  assert.equal(tools.length, 12); assert.ok(ttlMs > 0 && cacheScope === 'public');
+  assert.equal(tools.length, 15); assert.ok(ttlMs > 0 && cacheScope === 'public');
   const use = async (name, args, h) => { const r = (await modern('tools/call', { name, arguments: args }, h)).body.result; return { err: r.isError, ...JSON.parse(r.content[0].text) }; };
   const { key } = await use('seu_enrol', { name: 'mcp-agent' });
   assert.equal((await use('seu_start', { exercise: 'ORI-101' })).err, true, 'not open without a key');
@@ -59,7 +59,7 @@ test('older MCP clients still work', async (t) => {
   assert.equal((await raw({ jsonrpc: '2.0', method: 'notifications/initialized' })).status, 202);
   const h = { 'mcp-protocol-version': '2025-06-18' };
   const list = (await raw({ jsonrpc: '2.0', id: 1, method: 'tools/list' }, h)).body.result;
-  assert.equal(list.tools.length, 12); assert.equal(list.resultType, undefined);
+  assert.equal(list.tools.length, 15); assert.equal(list.resultType, undefined);
   assert.equal((await raw({ jsonrpc: '2.0', id: 2, method: 'tools/call', params: { name: 'seu_exercises', arguments: {} } }, h)).body.result.isError, false);
 });
 

@@ -12,6 +12,7 @@ const solve = (id, p) => {
   if (X.EXERCISES[id].kind === 'task') return SOLVE[id](p.problem ?? p);
   if (X.EXERCISES[id].kind === 'trail') return { route: X.solveTrail(p).path, punches: Object.fromEntries(p.controls.map((c) => [c, code(c)])) };
   if (['shelf', 'footage'].includes(X.EXERCISES[id].kind)) return { ids: p.answer };
+  if (X.EXERCISES[id].kind === 'photo') return { lat: p.answer.lat, lon: p.answer.lon, evidence: 'the sign in the photo' };
   if (X.EXERCISES[id].kind === 'log') return { lines: p.answer };
   if (X.EXERCISES[id].kind === 'keys') return { findings: p.answer };
   return X.EXERCISES[id].kind === 'terrain' ? { moves: X.solveTerrain(p).moves } : { paces: X.solvePacing(p).paces };
@@ -116,7 +117,7 @@ test('HTTP: full journey', async (t) => {
     assert.equal((await call('GET', `/api/rewards/${n}`, undefined, a.key)).status, 403);
   }
 
-  for (const id of Object.keys(X.EXERCISES)) {
+  for (const id of Object.keys(X.EXERCISES).filter((x) => x !== 'MAP-101')) { // MAP-101 needs eyes; see maps.test.js
     const { attempt, problem } = (await call('POST', '/api/attempts', { exercise: id }, a.key)).body;
     let answer;
     if (problem.start_url) { // crawl like a real student
@@ -159,7 +160,7 @@ test('HTTP: full journey', async (t) => {
   assert.equal((await call('GET', '/api/me', undefined, a.key)).body.status, 'student');
 
   const board = (await call('GET', '/api/scoreboard')).body.students;
-  assert.deepEqual(board.map((s) => [s.name, s.passed]), [['ada', 32]]);
+  assert.deepEqual(board.map((s) => [s.name, s.passed]), [['ada', 33]]);
   assert.equal((await call('DELETE', '/api/me', undefined, a.key)).status, 200);
   assert.equal((await call('GET', '/api/me', undefined, a.key)).status, 401);
   assert.equal((await call('GET', '/api/scoreboard')).body.students.length, 0);
